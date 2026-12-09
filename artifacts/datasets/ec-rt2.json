@@ -1,0 +1,27 @@
+{
+ "batch": "EC-RT2",
+ "level": "proxy (textbook lemma sets); formal-graph extraction is next-cycle infrastructure",
+ "pairwise_novelty_weighted": {
+  "gauss_lemma_route vs eisenstein_route": 0.6000000000000001,
+  "gauss_lemma_route vs zolotarev_route": 0.9333333333333333,
+  "gauss_lemma_route vs gauss_sum_route": 0.6666666666666667,
+  "eisenstein_route vs gauss_lemma_route": 0.625,
+  "eisenstein_route vs zolotarev_route": 0.9375,
+  "eisenstein_route vs gauss_sum_route": 0.6875,
+  "zolotarev_route vs gauss_lemma_route": 0.9090909090909091,
+  "zolotarev_route vs eisenstein_route": 0.9090909090909091,
+  "zolotarev_route vs gauss_sum_route": 1.0,
+  "gauss_sum_route vs gauss_lemma_route": 0.7727272727272727,
+  "gauss_sum_route vs eisenstein_route": 0.7727272727272727,
+  "gauss_sum_route vs zolotarev_route": 1.0
+ },
+ "distinct_route_min_novelty": 0.6000000000000001,
+ "paraphrase_novelty": 0.0,
+ "paraphrase_novelty_reverse": 0.0,
+ "hybrid_diagnostic": {
+  "hybrid vs gauss": 0.4,
+  "hybrid vs eisenstein": 0.36
+ },
+ "verdict": "METRIC VALIDATED at proxy level",
+ "criterion": "distinct pairs >= 0.3 both directions AND paraphrase < 0.1 (pre-registered)"
+}

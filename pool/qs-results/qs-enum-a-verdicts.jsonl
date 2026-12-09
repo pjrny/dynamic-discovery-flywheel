@@ -1,0 +1,60 @@
+{"entry": "K3", "verdict": "INCUMBENT-SKIP", "q": null, "note": "incumbent cluster entry; never re-swept per protocol"}
+{"entry": "D1", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EB-5); stands, not re-scored"}
+{"entry": "ERD-01", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EA-1); stands, not re-scored"}
+{"entry": "ERD-05", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend exact r_3(N) to N=19-20 with the same B&B"}
+{"entry": "ERD-06", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend exact enumeration to F_13 subsets of size <=6"}
+{"entry": "ERD-07", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EB-3); stands, not re-scored"}
+{"entry": "ERD-08", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend subset range to [1..14], sizes <=8"}
+{"entry": "ERD-11", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend exhaustive check to n=7 delta>=3 graphs"}
+{"entry": "ERD-12", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend strong-colouring check to all graphs on 6 vertices"}
+{"entry": "ERD-13", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: compute ex(8,K_{2,3}) by the same descending search"}
+{"entry": "ERD-20", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "ERD-22", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: compute Shearer thresholds for P_10/C_10"}
+{"entry": "ERD-23", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend normalised-subset check to subsets of [0..12]"}
+{"entry": "ERD-24", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "ERD-25", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "ERD-26", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "NT-48", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: run the Turyn screen arithmetic for even lengths to 100 (desk check)"}
+{"entry": "GT-03", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EB-3); stands, not re-scored"}
+{"entry": "GT-04", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EB-3); stands, not re-scored"}
+{"entry": "GT-09", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EB-3); stands, not re-scored"}
+{"entry": "GT-10", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "GT-14", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EB-3); stands, not re-scored"}
+{"entry": "GT-15", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EB-3); stands, not re-scored"}
+{"entry": "GT-16", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "GT-17", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "GT-20", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EB-3); stands, not re-scored"}
+{"entry": "GT-22", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend even/odd Latin counts to n=5 via reduced-square symmetry classes"}
+{"entry": "GT-27", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EB-3); stands, not re-scored"}
+{"entry": "GT-28", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: compute cop numbers for all connected graphs on 6 vertices by the same retrograde analysis"}
+{"entry": "GT-29", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "GT-31", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend exact corner-free maximum to [5]^2"}
+{"entry": "GT-32", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "GT-40", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: compute ex(8,C_4) by descending edge search"}
+{"entry": "FIN-02", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "FIN-04", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "FIN-07", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "FIN-14", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "FIN-21", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: verify the (3,7) cage (McGee graph, 24 vertices) against its Moore bound gap"}
+{"entry": "FIN-28", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend Costas counts to n=9"}
+{"entry": "FIN-29", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend optimal-ruler proof to m=9 marks"}
+{"entry": "FIN-30", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "FIN-31", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend exact postage-stamp search to k=6 denominations"}
+{"entry": "LV-04", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "TP-03", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "TP-09", "verdict": "KILL", "q": 0, "note": "unknotting-number computation per knot requires diagram simplification / existing programmes (SnapPy-class) not present in the repo; no honest pure-stdlib G0 at S cost. Not executed."}
+{"entry": "ERD-31", "verdict": "PRIOR", "q": 0.5, "note": "already in pool/results.jsonl (batch EA-1); stands, not re-scored"}
+{"entry": "ERD-33", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: count 4-term unit-fraction representations with denominators <=200"}
+{"entry": "GT-42", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "GT-45", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "GT-46", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: attempt lambda_2(5) by the same DFS with memoisation"}
+{"entry": "EX-02", "verdict": "KILL", "q": 0, "note": "enumeration of simple perfect squared rectangles at orders 22-24 requires a dedicated graph-enumeration programme (plantri-class / electrical-network generation) not present in the repo; no honest S-cost G0. Not executed."}
+{"entry": "EX-08", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "351", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "352", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend the down-closed check to ground set n=5"}
+{"entry": "355", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "356", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: extend exact B_3 maxima to n=28"}
+{"entry": "358", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean, FLAT. Cheap next step: attempt n=6 (largest element 24) by the same DFS"}
+{"entry": "362", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "363", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}
+{"entry": "364", "verdict": "PARK", "q": 0.25, "note": "FLAT, partial/scoped G0 (capped or inconclusive by construction); no signal"}

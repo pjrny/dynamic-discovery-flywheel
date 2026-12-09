@@ -1,0 +1,100 @@
+{"id": "501", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "502", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "503", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "504", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP/Sage finite group computation (matrix approximations / finite quotients); evaluator to build"}
+{"id": "505", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "506", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP group-ring unit search over small coefficient rings; evaluator to build"}
+{"id": "507", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP element-order spectrum computation for finite simple groups; evaluator to build"}
+{"id": "508", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP generating-pair search in finite simple groups; evaluator to build"}
+{"id": "509", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP finite-quotient profile computation; evaluator to build"}
+{"id": "510", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "Sage/GAP algebra computation (radical-power intersections); evaluator to build"}
+{"id": "511", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "512", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP/QPA quiver-algebra computation (dominant dimension); evaluator to build"}
+{"id": "513", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP/QPA Ext-vanishing computation on quiver algebras; evaluator to build"}
+{"id": "514", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP/QPA projective-dimension computation; evaluator to build"}
+{"id": "515", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP/QPA self-injective dimension computation; evaluator to build"}
+{"id": "516", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP/QPA Ext computation over group/quiver algebras; evaluator to build"}
+{"id": "517", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "518", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP character-table / Morita invariant computation for blocks; evaluator to build"}
+{"id": "519", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "520", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP derived-equivalence invariant computation for blocks; evaluator to build"}
+{"id": "521", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP character-table count of simple modules per block; evaluator to build"}
+{"id": "522", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP character-table height-zero character count; evaluator to build"}
+{"id": "523", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP character counts over radical p-chains; evaluator to build"}
+{"id": "524", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP character-table k(B) computation; evaluator to build"}
+{"id": "525", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP character-table minimal-height computation; evaluator to build"}
+{"id": "526", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "GAP Galois-orbit counts on character tables; evaluator to build"}
+{"id": "527", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "528", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / constructive search for nonnegative-matrix spectra at n=5,6; evaluator to build"}
+{"id": "529", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "extremal search over {+1,-1} matrices with exact determinant evaluator; evaluator to build"}
+{"id": "530", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "numerical optimisation over polynomial families with exact certification of candidates; evaluator to build"}
+{"id": "531", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "bounded-length product search over 3x3 integer matrix sets; evaluator to build"}
+{"id": "532", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "Sage dimension computation for algebras from commuting matrix pairs; evaluator to build"}
+{"id": "533", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact search ruling out circulant Hadamard vectors per order; evaluator to build"}
+{"id": "534", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "535", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "factorisation search / lower-bound certificates for 5x5 completely positive matrices; evaluator to build"}
+{"id": "536", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "537", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT-search / exact-cover formulation for spectral vs tiling in F_2^9; evaluator to build"}
+{"id": "538", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "Gram-matrix / linear-independence numerics for Gabor systems; evaluator to build"}
+{"id": "539", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "540", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "541", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "542", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "543", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "544", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "numerical minimiser / level-set simulation for Allen-Cahn; evaluator to build"}
+{"id": "545", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "high-precision eigenvalue computation (FEM/boundary) vs Weyl term; evaluator to build"}
+{"id": "546", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "numerical overdetermined-eigenvalue tests on candidate domains; evaluator to build"}
+{"id": "547", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "high-resolution numerical simulation of SQG gradient growth; evaluator to build"}
+{"id": "548", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "numerical continuation / bifurcation search for limit cycles; evaluator to build"}
+{"id": "549", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "high-precision Mandelbrot boundary / parameter-ray computation; evaluator to build"}
+{"id": "550", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "551", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "Monte Carlo + SAT sampling on random 3-SAT near threshold; evaluator to build"}
+{"id": "552", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "Monte Carlo crossing probabilities vs Cardy formula; evaluator to build"}
+{"id": "553", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "targeted percolation simulation on non-Z^d transitive graphs; evaluator to build"}
+{"id": "554", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "random-walk simulation on critical percolation clusters; evaluator to build"}
+{"id": "555", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact enumeration of self-avoiding walks with series analysis; evaluator to build"}
+{"id": "556", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "large-scale first-passage percolation simulation (variance/wandering exponents); evaluator to build"}
+{"id": "557", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "growth-model simulation (Eden/ballistic deposition/directed polymers) in 2+1d; evaluator to build"}
+{"id": "558", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "exact chromatic-number solver (DSATUR branch-and-bound) on sampled G(n,1/2); evaluator to build"}
+{"id": "559", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "benchmark of independence-set heuristics on G(n,1/2); evaluator to build"}
+{"id": "560", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "belief-propagation / Monte Carlo reconstruction experiments on trees; evaluator to build"}
+{"id": "561", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "Wilson-algorithm LERW simulation in 3D; evaluator to build"}
+{"id": "562", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "Glauber-dynamics simulation at Tc (mixing-time scaling); evaluator to build"}
+{"id": "563", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "Parisi PDE discretisation cross-checked vs simulated annealing; evaluator to build"}
+{"id": "564", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "565", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; exponent bookkeeping, no evaluator exists"}
+{"id": "566", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "567", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "568", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "small-scale refutation-algorithm benchmarking (spectral/SDP refuters); evaluator to build"}
+{"id": "569", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "benchmark of spectral/low-degree detection tests on planted clique instances; evaluator to build"}
+{"id": "570", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exhaustive exact computation of Fourier entropy/influence for n<=5 Boolean functions; evaluator to build"}
+{"id": "571", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/exhaustive search over synchronizing DFAs for exact reset thresholds; evaluator to build"}
+{"id": "572", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "parity-game solver benchmarking on hard benchmark families; evaluator to build"}
+{"id": "573", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "574", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "575", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "canonical-labelling solver benchmarking (nauty/Traces) on hard instances; evaluator to build"}
+{"id": "576", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "577", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "exact LP/duality computation of optimal mechanisms for small discretised instances; evaluator to build"}
+{"id": "578", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "finite-field exhaustive/SAT search for arcs in PG(k-1,q); evaluator to build"}
+{"id": "579", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "search over explicit code families vs Gilbert-Varshamov curve; evaluator to build"}
+{"id": "580", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "Blahut-Arimoto numerical capacity bounding for deletion channel; evaluator to build"}
+{"id": "581", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "trace-reconstruction algorithm experiments / sample-count fitting; evaluator to build"}
+{"id": "582", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "density-evolution / Gaussian-approximation computation for polar-code scaling; evaluator to build"}
+{"id": "583", "family": "QEC", "evaluator_status": "buildable-S", "evaluator_ref": "stabilizer-code search over Clifford/stabilizer constructions for open [[n,k,d]] entries; evaluator to build"}
+{"id": "584", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP search for AME states / perfect tensors; evaluator to build"}
+{"id": "585", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "LP-based entropic inequality discovery over sampled polymatroids; evaluator to build"}
+{"id": "586", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "587", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "small-alphabet numerical comparison of Marton inner vs outer bounds; evaluator to build"}
+{"id": "588", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "finite-state Blahut-Arimoto capacity-bound computation for trapdoor channel; evaluator to build"}
+{"id": "589", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "numerical optimisation of KL-contraction coefficients for small channels; evaluator to build"}
+{"id": "590", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "small-n Fourier-learner experiments on random DNF; evaluator to build"}
+{"id": "591", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "benchmark of BKW / noisy Gaussian-elimination variants (LPN scaling); evaluator to build"}
+{"id": "592", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "gradient/tensor-method experiments on synthetic Gaussian data (ReLU learning); evaluator to build"}
+{"id": "593", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "SGD training experiments on Boolean targets of known leap index; evaluator to build"}
+{"id": "594", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact enumeration of Fourier weight profiles for monotone functions at n<=20; evaluator to build"}
+{"id": "595", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "596", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "597", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "numerical estimation of Gaussian permanent distribution / anti-concentration; evaluator to build"}
+{"id": "598", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "SDP relaxations at small copy numbers for Werner-state entanglement cost bounds; evaluator to build"}
+{"id": "599", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "NPA SDP hierarchy for I3322 quantum maximum; evaluator to build"}
+{"id": "600", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "intrinsic-information optimisation over channels vs achievable key rates; evaluator to build"}

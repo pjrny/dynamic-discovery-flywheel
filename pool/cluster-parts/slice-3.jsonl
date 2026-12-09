@@ -1,0 +1,100 @@
+{"id": "AN-03", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-04", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-05", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-06", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-07", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-08", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-09", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "discretised distance-set computation (to build)"}
+{"id": "AN-10", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-11", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-12", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-13", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-14", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "polynomial root/derivative computation for structured families (to build)"}
+{"id": "AN-15", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-16", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-17", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-18", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-19", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AN-20", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "finite Mobius correlation-sum computation (to build)"}
+{"id": "AN-21", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "finite orbit-correlation computation over simulated deterministic flows (to build)"}
+{"id": "CS-01", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-02", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-03", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-04", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-05", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-06", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-07", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-08", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-09", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-10", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-11", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-12", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-13", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "CS-14", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "QI-01", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "QI-02", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "QI-03", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "QI-04", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "numerical + algebraic search for MUB families (existing external programmes; in-repo evaluator to build)"}
+{"id": "QI-05", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "per-dimension SIC-POVM algebraic verification (to build)"}
+{"id": "QI-06", "family": "QEC", "evaluator_status": "buildable-S", "evaluator_ref": "degenerate-code construction search / capacity bound computation (to build)"}
+{"id": "QI-07", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "QI-08", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "QI-09", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "SDP self-testing robustness bound computation per protocol (to build)"}
+{"id": "QI-10", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "PH-01", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "SDPB conformal-bootstrap feasibility; navigator setup is the S-cost build"}
+{"id": "PH-02", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "SDPB feasibility per target (to build)"}
+{"id": "PH-03", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "PH-04", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "PH-05", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "retrospective evaluator over synthesis databases (buildable at S cost)"}
+{"id": "PH-06", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "DFT recomputation on samples, functional-sensitivity audit (to build)"}
+{"id": "PH-07", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "PH-08", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "LV-01", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "LV-02", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "LV-03", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "LV-04", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite-field Kakeya computation (to build)"}
+{"id": "LV-05", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "configuration search + SDP bounds (to build)"}
+{"id": "LV-06", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "slice-rank / search computation (to build)"}
+{"id": "LV-07", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "LV-08", "family": "GRAPHON", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/k2_detector_fix_w4.py"}
+{"id": "TP-01", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "TP-02", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "TP-03", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite search over presentation moves (to build)"}
+{"id": "TP-04", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "TP-05", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "TP-06", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "TP-07", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "TP-08", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "TP-09", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "unknotting-number computation per knot (existing external programmes; in-repo evaluator to build)"}
+{"id": "AG-01", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AG-02", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AG-03", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AG-04", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AG-05", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AG-06", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AG-07", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "AG-08", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "ERD-31", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite Sidon-property checker per instance (to build)"}
+{"id": "ERD-32", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "finite covering-system search / covering-set elimination (to build)"}
+{"id": "ERD-33", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite Egyptian-fraction search per restriction class (to build)"}
+{"id": "GT-41", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "independence-number / Lovasz theta-bound computation for powers of C_7 (to build)"}
+{"id": "GT-42", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "coordinate search for small planar graphs (to build)"}
+{"id": "GT-43", "family": "DP", "evaluator_status": "buildable-S", "evaluator_ref": "exact game DP per parameter set (to build)"}
+{"id": "GT-44", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "flag-algebra / finite extremal computation (to build)"}
+{"id": "GT-45", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite construction / density computation (to build)"}
+{"id": "GT-46", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact Davenport-Schinzel computation for small orders (to build)"}
+{"id": "GT-47", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT search per Van der Waerden value (to build)"}
+{"id": "GT-48", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT / partition search for Schur number S(5) (to build)"}
+{"id": "GT-49", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT / exact search per Rado equation (to build)"}
+{"id": "GT-50", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "EX-01", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Diophantine integer search (existing external programmes; in-repo evaluator to build)"}
+{"id": "EX-02", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "squared-square enumeration per order (existing external programmes; in-repo evaluator to build)"}
+{"id": "EX-03", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "constraint-programming exact optimisation per HP lattice sequence (to build)"}
+{"id": "EX-04", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "exact/heuristic optimisation per spin-glass instance with verifiable energies (to build)"}
+{"id": "EX-05", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "exact colouring / clique solvers per DIMACS instance (to build)"}
+{"id": "EX-06", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "branch-and-cut exact solving per TSPLIB instance (to build)"}
+{"id": "EX-07", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "SDPB feasibility per Gross-Neveu / fermionic CFT target (to build)"}
+{"id": "EX-08", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite verification per selected OEIS entry (evaluator built at intake)"}
+{"id": "EX-09", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "LV-09", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "LV-10", "family": "GRAPHON", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/k2_detector_fix_w4.py"}

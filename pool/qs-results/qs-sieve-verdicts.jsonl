@@ -1,0 +1,78 @@
+{"entry": "ERD-17", "verdict": "CONTINUE", "q": 0.5, "note": "CONTINUE: extend gap-ratio scan to 1e8 (segmented sieve, S cost)"}
+{"entry": "NT-03", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EA-2, gate G0); stands, not re-scored"}
+{"entry": "NT-04", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EA-2, gate G0); stands, not re-scored"}
+{"entry": "NT-05", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EA-2, gate G0); stands, not re-scored"}
+{"entry": "NT-06", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EA-2, gate G0); stands, not re-scored"}
+{"entry": "NT-07", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EA-2, gate G0); stands, not re-scored"}
+{"entry": "NT-08", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EA-2, gate G0); stands, not re-scored"}
+{"entry": "NT-09", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EA-2, gate G0); stands, not re-scored"}
+{"entry": "NT-10", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EA-2, gate G0); stands, not re-scored"}
+{"entry": "NT-14", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EA-2, gate G0); stands, not re-scored"}
+{"entry": "NT-15", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EB-2, gate G0); stands, not re-scored"}
+{"entry": "NT-17", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EB-2, gate G0); stands, not re-scored"}
+{"entry": "NT-18", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "NT-19", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EA-2, gate G0); stands, not re-scored"}
+{"entry": "NT-20", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EB-2, gate G0); stands, not re-scored"}
+{"entry": "NT-21", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EB-2, gate G0); stands, not re-scored"}
+{"entry": "NT-23", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EA-3, gate G0); stands, not re-scored"}
+{"entry": "NT-25", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "NT-27", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "NT-28", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EA-3, gate G0); stands, not re-scored"}
+{"entry": "NT-29", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EA-3, gate G0); stands, not re-scored"}
+{"entry": "NT-30", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EA-3, gate G0); stands, not re-scored"}
+{"entry": "NT-31", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EA-3, gate G0); stands, not re-scored"}
+{"entry": "NT-32", "verdict": "CONTINUE", "q": 0.5, "note": "CONTINUE: ratio 0.7026 at 1e7 (p>=1000); next step segmented scan to 1e8"}
+{"entry": "NT-33", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EB-2, gate G0); stands, not re-scored"}
+{"entry": "NT-34", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EB-2, gate G0); stands, not re-scored"}
+{"entry": "NT-35", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "NT-39", "verdict": "PRIOR", "q": 0.25, "note": "EC1-scored in pool/results.jsonl (batch EA-3, gate G0); stands, not re-scored"}
+{"entry": "NT-40", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EB-2, gate G0); stands, not re-scored"}
+{"entry": "NT-41", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EA-3, gate G0); stands, not re-scored"}
+{"entry": "NT-42", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EB-2, gate G0); stands, not re-scored"}
+{"entry": "NT-43", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "NT-44", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "NT-45", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "NT-58", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "NT-60", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "NT-64", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "NT-65", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EB-2, gate G0); stands, not re-scored"}
+{"entry": "NT-66", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EB-2, gate G0); stands, not re-scored"}
+{"entry": "FIN-34", "verdict": "KILL", "q": 0.0, "note": "family entry; per-conjecture intake required, none selected - stated sweep not executable as described"}
+{"entry": "FIN-35", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EA-3, gate G0); stands, not re-scored"}
+{"entry": "AN-20", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "LV-07", "verdict": "PRIOR", "q": 0.5, "note": "EC1-scored in pool/results.jsonl (batch EA-3, gate G0); stands, not re-scored"}
+{"entry": "ERD-32", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "EX-01", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "301", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "302", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "303", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "304", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "310", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "311", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "313", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "314", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "315", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "316", "verdict": "CONTINUE", "q": 0.5, "note": "CONTINUE: rho second look verified 14 terms and recovered 15th term 52662739; next step continue rho extension"}
+{"entry": "317", "verdict": "CONTINUE", "q": 0.5, "note": "CONTINUE: still {5,13,563} to 2e4; next step Wilson quotient scan to 1e5"}
+{"entry": "318", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "319", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "321", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "322", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "323", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT; second look given, still FLAT"}
+{"entry": "324", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "325", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "326", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "327", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "328", "verdict": "PARK", "q": 0.25, "note": "statement-fidelity correction logged in artefact; entry paraphrase is not the Redmond-Sun conjecture (prime-in-interval form); re-intake with correct statement"}
+{"entry": "329", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "330", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "331", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "337", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "347", "verdict": "PARK", "q": 0.5, "note": "ran FLAT at G0; no second-look signal"}
+{"entry": "348", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "350", "verdict": "CONTINUE", "q": 0.5, "note": "CONTINUE: no length-7 chain <=1e7; next step segmented search starts to 1e8"}
+{"entry": "378", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "379", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "389", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT; second look given, still FLAT"}
+{"entry": "390", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}
+{"entry": "391", "verdict": "PARK", "q": 0.25, "note": "scoped/partial G0 (range truncated by S cap or inconclusive by construction); ran FLAT"}

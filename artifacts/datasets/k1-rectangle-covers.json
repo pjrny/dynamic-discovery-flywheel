@@ -1,0 +1,74 @@
+{
+ "EQ2": {
+  "rank": 4,
+  "cover": 4,
+  "log2_cover": 2.0,
+  "maximal_rectangles": 4
+ },
+ "IP2": {
+  "rank": 3,
+  "cover": 3,
+  "log2_cover": 1.585,
+  "maximal_rectangles": 6
+ },
+ "GT2": {
+  "rank": 3,
+  "cover": 3,
+  "log2_cover": 1.585,
+  "maximal_rectangles": 3
+ },
+ "DISJ2": {
+  "rank": 4,
+  "cover": 4,
+  "log2_cover": 2.0,
+  "maximal_rectangles": 4
+ },
+ "AND2": {
+  "rank": 1,
+  "cover": 1,
+  "log2_cover": 0.0,
+  "maximal_rectangles": 1
+ },
+ "OR2": {
+  "rank": 2,
+  "cover": 2,
+  "log2_cover": 1.0,
+  "maximal_rectangles": 2
+ },
+ "EQ3": {
+  "rank": 8,
+  "cover": 8,
+  "log2_cover": 3.0,
+  "maximal_rectangles": 8
+ },
+ "IP3": {
+  "rank": 7,
+  "cover": 7,
+  "log2_cover": 2.807,
+  "maximal_rectangles": 35
+ },
+ "GT3": {
+  "rank": 7,
+  "cover": 7,
+  "log2_cover": 2.807,
+  "maximal_rectangles": 7
+ },
+ "DISJ3": {
+  "rank": 8,
+  "cover": 8,
+  "log2_cover": 3.0,
+  "maximal_rectangles": 8
+ },
+ "AND3": {
+  "rank": 1,
+  "cover": 1,
+  "log2_cover": 0.0,
+  "maximal_rectangles": 1
+ },
+ "OR3": {
+  "rank": 2,
+  "cover": 2,
+  "log2_cover": 1.0,
+  "maximal_rectangles": 2
+ }
+}

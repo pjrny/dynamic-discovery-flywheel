@@ -1,0 +1,166 @@
+{
+ "batch": "EB-5",
+ "D1": {
+  "note_counts": "bit-assignments double-count each distinct game twice (the empty-set bit is forced to 0); distinct games = totals / 2, the fraction is unaffected",
+  "boolean_games_3_players_grand_coalition_1": 128,
+  "games_where_sybil_split_strictly_profits": 32,
+  "fraction": 0.25,
+  "examples": [
+   {
+    "game_bits": 194,
+    "phi0": 0.3333333333333333,
+    "split_total": 0.5
+   },
+   {
+    "game_bits": 195,
+    "phi0": 0.3333333333333333,
+    "split_total": 0.5
+   },
+   {
+    "game_bits": 198,
+    "phi0": 0.16666666666666666,
+    "split_total": 0.3333333333333333
+   }
+  ]
+ },
+ "D4": {
+  "points": [
+   {
+    "point": 0,
+    "exact_change_norm": 0.022603417170007075,
+    "approx_change_norm": 0.006225045925484114,
+    "direction_cosine": -0.9240697880155825,
+    "rel_error": 1.2589001882485795
+   },
+   {
+    "point": 1,
+    "exact_change_norm": 0.0972469054599475,
+    "approx_change_norm": 0.030053828735716746,
+    "direction_cosine": -0.9133618793419737,
+    "rel_error": 1.28843030444647
+   },
+   {
+    "point": 2,
+    "exact_change_norm": 0.04678555948928764,
+    "approx_change_norm": 0.02113234705633021,
+    "direction_cosine": -0.9211342272752807,
+    "rel_error": 1.4269355446924474
+   },
+   {
+    "point": 3,
+    "exact_change_norm": 0.018567167688650126,
+    "approx_change_norm": 0.008491990523175659,
+    "direction_cosine": -0.943548152007374,
+    "rel_error": 1.439540637382608
+   },
+   {
+    "point": 4,
+    "exact_change_norm": 0.0074419072440662145,
+    "approx_change_norm": 0.0021757201249243976,
+    "direction_cosine": -0.9228855194131725,
+    "rel_error": 1.2747962072311145
+   },
+   {
+    "point": 5,
+    "exact_change_norm": 0.11530998175710226,
+    "approx_change_norm": 0.038638981835774286,
+    "direction_cosine": -0.9231117215019808,
+    "rel_error": 1.315648541703718
+   },
+   {
+    "point": 6,
+    "exact_change_norm": 0.19890574961509289,
+    "approx_change_norm": 0.04887816313083861,
+    "direction_cosine": -0.9640773594222232,
+    "rel_error": 1.2386288809641544
+   },
+   {
+    "point": 7,
+    "exact_change_norm": 0.024476048573597007,
+    "approx_change_norm": 0.009798359196531502,
+    "direction_cosine": -0.9064036721457038,
+    "rel_error": 1.3733064524851344
+   },
+   {
+    "point": 8,
+    "exact_change_norm": 0.007885611958236935,
+    "approx_change_norm": 0.0037519261342734028,
+    "direction_cosine": -0.98581068123147,
+    "rel_error": 1.471212190188432
+   },
+   {
+    "point": 9,
+    "exact_change_norm": 0.003095977580676047,
+    "approx_change_norm": 0.0016708389210876083,
+    "direction_cosine": -0.9892468364312389,
+    "rel_error": 1.535906862924461
+   }
+  ],
+  "median_rel_error": 1.3444774970944262,
+  "worst_rel_error": 1.535906862924461
+ },
+ "F3": {
+  "cusum_threshold": 5.0,
+  "runs_per_drift": 40,
+  "rows": [
+   {
+    "drift": 0.25,
+    "median_delay": 4.5,
+    "mean_delay": 9.5
+   },
+   {
+    "drift": 0.5,
+    "median_delay": 7.0,
+    "mean_delay": 8.1
+   },
+   {
+    "drift": 1.0,
+    "median_delay": 7.0,
+    "mean_delay": 7.75
+   }
+  ],
+  "reading": "measured median delays 4.5 / 7.0 / 7.0 steps for drifts 0.25 / 0.5 / 1.0 at threshold 5 - NOT the clean 1/drift scaling: the CUSUM statistic enters the change point pre-elevated by the pre-change walk, so at this threshold the delay is dominated by headroom, not drift size. Reported as measured; the naive scaling claim is withdrawn"
+ },
+ "E3": {
+  "true_eigs": [
+   "0.9",
+   "0.7"
+  ],
+  "rows": [
+   {
+    "dict_degree": 1,
+    "best_eig_error": 2.6645352591003757e-15
+   },
+   {
+    "dict_degree": 2,
+    "best_eig_error": 1.6653345369377348e-15
+   },
+   {
+    "dict_degree": 3,
+    "best_eig_error": 2.55351295663786e-15
+   }
+  ],
+  "note": "degree-1 EDMD is exact for a linear system (control); higher dictionaries test spurious-spectrum behaviour"
+ },
+ "GT-33": {
+  "thin_shell_width_x_sqrt_n": {
+   "2": 0.8919074296718533,
+   "5": 0.8986203449279822,
+   "10": 0.893551695482773,
+   "20": 0.892791661965702,
+   "40": 0.8913697580492493
+  },
+  "reading": "KLS/thin-shell: the rescaled width stays O(1) (bounded, slowly varying) across n - consistent with the post-2020 polylog picture at this resolution"
+ },
+ "R5": {
+  "object": "60 noisy points on the unit circle, Rips filtration (own Z/2 reduction)",
+  "h1_finite_bars_longer_than_0.3": 0,
+  "h1_infinite_bars": [
+   [
+    0.5945251687108992,
+    1
+   ]
+  ],
+  "control": "exactly one long H1 bar (the circle's loop) - it is the infinite bar, born at the loop-closing edge length"
+ }
+}

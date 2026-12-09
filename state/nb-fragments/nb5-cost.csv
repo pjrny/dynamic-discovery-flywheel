@@ -1,0 +1,2 @@
+date,batch,path,function,class,actual_usd,notes
+2026-12-09,NB-5,NB-5,M7 pilot: Enumo-style rule synthesis over binomial identities (EX-08 family) + controls,S,0,agent session only; stdlib python exact arithmetic; no external spend

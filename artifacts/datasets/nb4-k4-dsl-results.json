@@ -1,0 +1,1245 @@
+{
+ "controls": {
+  "n_sequences_opt_precomputed": {
+   "(3,2) len<=7": 3279,
+   "(4,3) len<=7": 21844
+  },
+  "C1_dsl_vs_original_per_seq_mismatches": 0,
+  "C1_worst_ratio_original": {
+   "LRU": 1.5,
+   "FIFO": 1.5,
+   "LIFO": 2.3333,
+   "FWF": 1.5
+  },
+  "C1_worst_ratio_dsl": {
+   "LRU": 1.5,
+   "FIFO": 1.5,
+   "LIFO": 2.3333,
+   "FWF": 1.5
+  },
+  "C1_pass": true,
+  "C2_belady_vs_dp_mismatches": 0,
+  "C2_opt_lower_bound_violations": 0,
+  "C2_pass": true,
+  "C3_worst_ratio_(4,3)_len<=7_dsl": {
+   "LRU": {
+    "worst_ratio": 1.5,
+    "seq": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "FIFO": {
+    "worst_ratio": 1.5,
+    "seq": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "LIFO": {
+    "worst_ratio": 1.75,
+    "seq": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     2
+    ]
+   },
+   "FWF": {
+    "worst_ratio": 1.5,
+    "seq": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ]
+   }
+  },
+  "C3_lru_(4,3)_worst_original": 1.5,
+  "C3_pass": true,
+  "C4_lookahead0_vs_baseline_mismatches": 0,
+  "C4_pass": true,
+  "ALL_PASS": true
+ },
+ "predictions": {
+  "P1_controls_pass": true,
+  "P2_tiebreak_inert_all_zero_delta": true,
+  "P3_no_online_improvement": true,
+  "P3_online_improvers": [
+   "LIFO direction=min"
+  ],
+  "P3_relabellings_of_incumbents": {
+   "LIFO direction=min": [
+    "FIFO"
+   ]
+  },
+  "P3_genuine_improvers": [],
+  "P4_lookahead_monotone_improving": true,
+  "P4_lookahead_worst_(3,2)": [
+   1.3333,
+   1.3333,
+   1.3333
+  ],
+  "P4_belady_worst_(3,2)": 1.0,
+  "P5_stutter_never_beats_pure_cycle_matched_length": true
+ },
+ "transcription": {
+  "dsl_fields": [
+   "key",
+   "direction",
+   "tiebreak",
+   "hit_update",
+   "fill",
+   "evict_mode",
+   "marking",
+   "lookahead"
+  ],
+  "incumbents": {
+   "LRU": {
+    "key": "last_used",
+    "direction": "min",
+    "tiebreak": "earliest_load",
+    "hit_update": "refresh",
+    "fill": "append",
+    "evict_mode": "single",
+    "marking": "off",
+    "lookahead": 0
+   },
+   "FIFO": {
+    "key": "load_time",
+    "direction": "min",
+    "tiebreak": "earliest_load",
+    "hit_update": "none",
+    "fill": "append",
+    "evict_mode": "single",
+    "marking": "off",
+    "lookahead": 0
+   },
+   "LIFO": {
+    "key": "load_time",
+    "direction": "max",
+    "tiebreak": "latest_load",
+    "hit_update": "none",
+    "fill": "append",
+    "evict_mode": "single",
+    "marking": "off",
+    "lookahead": 0
+   },
+   "FWF": {
+    "key": "load_time",
+    "direction": "min",
+    "tiebreak": "earliest_load",
+    "hit_update": "none",
+    "fill": "append",
+    "evict_mode": "flush_all",
+    "marking": "off",
+    "lookahead": 0
+   }
+  },
+  "hidden_parameters": {
+   "tie_break": "Inert for all four incumbents: every exposed key is injective over the cache (distinct load/request times), so no tie can arise. Becomes live only under a colliding key (freq).",
+   "hit_update": "The single bit separating LRU from FIFO: key=last_used + hit_update=none collapses to key=load_time. (key, hit_update) pairs are redundant: (last_used,none)==(load_time,*).",
+   "fill_position": "Invisible in the original code (always append after remove). Only affects list-order eviction (FIFO/LIFO); key-based eviction (LRU) is unaffected.",
+   "evict_mode": "FWF's flush-all is a mode, not a key: the whole key/tiebreak machinery is inert under flush_all.",
+   "marking": "No incumbent marks pages. Marking is a latent axis: evict-unmarked-by-key is a distinct algorithm family inside the same DSL (MARK).",
+   "lookahead": "No incumbent looks ahead. The DSL makes the online/offline boundary a parameter: h=0 online, h>0 bounded foresight, h=-1 Belady == OPT.",
+   "initial_cache": "Empty start is shared by all four (first k faults free); the DSL fixes it as a protocol constant, not a policy parameter.",
+   "adversary_stutter": "G1's evolved winners transcribe as cycle + s immediate repeats (s=0..5 observed); the stutter count is the adversary's hidden parameter.",
+   "adversary_alternation": "LIFO's G1 winner transcribes as resident-alternation: load k pages, then alternate one fresh page against the most-recently-loaded page (the other k-1 pages sit resident). A bare two-page alternation is NOT the pathology (ratio 1.0 \u2014 both pages fit); the resident prefix is load-bearing."
+  }
+ },
+ "reparameterisation": {
+  "baseline_worst": {
+   "(3,2)": {
+    "LRU": 1.5,
+    "FIFO": 1.5,
+    "LIFO": 2.3333,
+    "FWF": 1.5
+   },
+   "(4,3)": {
+    "LRU": 1.5,
+    "FIFO": 1.5,
+    "LIFO": 1.75,
+    "FWF": 1.5
+   }
+  },
+  "variants": {
+   "LRU tiebreak=lowest_page": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "FIFO tiebreak=lowest_page": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LIFO tiebreak=lowest_page": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.25,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LRU tiebreak=highest_page": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "FIFO tiebreak=highest_page": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LIFO tiebreak=highest_page": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.25,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LRU tiebreak=latest_load": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "FIFO tiebreak=latest_load": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LIFO tiebreak=latest_load": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.25,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LRU hit_update=none": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "FIFO hit_update=refresh": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LRU key=load_time": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "FIFO key=last_used": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LIFO key=last_used": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.25,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LRU direction=max": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.0,
+     "(4,3) L=16": 1.0,
+     "(4,3) L=24": 1.0
+    },
+    "delta_(3,2)_vs_incumbent": 0.8333,
+    "delta_(4,3)_vs_incumbent": 0.25
+   },
+   "FIFO direction=max": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.25,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.8333,
+    "delta_(4,3)_vs_incumbent": 0.25
+   },
+   "LIFO direction=min": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": -0.8333,
+    "delta_(4,3)_vs_incumbent": -0.25
+   },
+   "FIFO fill=victim_slot": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LIFO fill=victim_slot": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.25,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LRU fill=victim_slot": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LRU marking=mark": {
+    "worst_(3,2)": 2.0,
+    "arg_(3,2)": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     2,
+     1
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.5,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "FIFO marking=mark": {
+    "worst_(3,2)": 2.0,
+    "arg_(3,2)": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     2,
+     1
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.5,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "FWF marking=mark+single": {
+    "worst_(3,2)": 2.0,
+    "arg_(3,2)": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     2,
+     1
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.5,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "FWF evict_mode=single,key=last_used": {
+    "worst_(3,2)": 1.5,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.0,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LFU(freq,min) tiebreak=lowest_page": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     2,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1,
+     0
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.375,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.8333,
+    "delta_(4,3)_vs_incumbent": 0.25
+   },
+   "LFU(freq,min) tiebreak=highest_page": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.25,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.8333,
+    "delta_(4,3)_vs_incumbent": 0.25
+   },
+   "LFU(freq,min) tiebreak=earliest_load": {
+    "worst_(3,2)": 2.0,
+    "arg_(3,2)": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     2,
+     1
+    ],
+    "worst_(4,3)": 1.5,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.75,
+     "(4,3) L=16": 2.0,
+     "(4,3) L=24": 2.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.5,
+    "delta_(4,3)_vs_incumbent": 0.0
+   },
+   "LFU(freq,min) tiebreak=latest_load": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.25,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.4
+    },
+    "delta_(3,2)_vs_incumbent": 0.8333,
+    "delta_(4,3)_vs_incumbent": 0.25
+   },
+   "MFU(freq,max) tiebreak=lowest_page": {
+    "worst_(3,2)": 2.3333,
+    "arg_(3,2)": [
+     0,
+     2,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "worst_(4,3)": 1.75,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1,
+     0
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.125,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.3
+    },
+    "delta_(3,2)_vs_incumbent": 0.8333,
+    "delta_(4,3)_vs_incumbent": 0.25
+   },
+   "LRU lookahead h=1 [offline ref]": {
+    "worst_(3,2)": 1.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     2,
+     0
+    ],
+    "worst_(4,3)": 1.25,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.0,
+     "(4,3) L=16": 1.25,
+     "(4,3) L=24": 1.4
+    },
+    "delta_(3,2)_vs_incumbent": -0.1667,
+    "delta_(4,3)_vs_incumbent": -0.25
+   },
+   "LRU lookahead h=2 [offline ref]": {
+    "worst_(3,2)": 1.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     0
+    ],
+    "worst_(4,3)": 1.25,
+    "arg_(4,3)": [
+     0,
+     1,
+     2,
+     3,
+     0,
+     0,
+     1
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.0,
+     "(4,3) L=16": 1.0,
+     "(4,3) L=24": 1.0
+    },
+    "delta_(3,2)_vs_incumbent": -0.1667,
+    "delta_(4,3)_vs_incumbent": -0.25
+   },
+   "LRU lookahead h=3 [offline ref]": {
+    "worst_(3,2)": 1.3333,
+    "arg_(3,2)": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     0
+    ],
+    "worst_(4,3)": 1.0,
+    "arg_(4,3)": [
+     0
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.0,
+     "(4,3) L=16": 1.0,
+     "(4,3) L=24": 1.0
+    },
+    "delta_(3,2)_vs_incumbent": -0.1667,
+    "delta_(4,3)_vs_incumbent": -0.5
+   },
+   "Belady lookahead=inf [offline ref]": {
+    "worst_(3,2)": 1.0,
+    "arg_(3,2)": [
+     0
+    ],
+    "worst_(4,3)": 1.0,
+    "arg_(4,3)": [
+     0
+    ],
+    "cycle_ratios": {
+     "(3,2) L=14": 1.0,
+     "(4,3) L=16": 1.0,
+     "(4,3) L=24": 1.0
+    },
+    "delta_(3,2)_vs_incumbent": -0.5,
+    "delta_(4,3)_vs_incumbent": -0.5
+   }
+  }
+ },
+ "adversary": {
+  "(3,2) L=26 stutters=0": {
+   "LRU": {
+    "stuttered": 1.8571,
+    "pure_cycle_same_length": 1.8571
+   },
+   "FIFO": {
+    "stuttered": 1.8571,
+    "pure_cycle_same_length": 1.8571
+   },
+   "FWF": {
+    "stuttered": 1.8571,
+    "pure_cycle_same_length": 1.8571
+   }
+  },
+  "(3,2) L=26 stutters=1": {
+   "LRU": {
+    "stuttered": 1.7857,
+    "pure_cycle_same_length": 1.8571
+   },
+   "FIFO": {
+    "stuttered": 1.7857,
+    "pure_cycle_same_length": 1.8571
+   },
+   "FWF": {
+    "stuttered": 1.7857,
+    "pure_cycle_same_length": 1.8571
+   }
+  },
+  "(3,2) L=26 stutters=2": {
+   "LRU": {
+    "stuttered": 1.8462,
+    "pure_cycle_same_length": 1.8571
+   },
+   "FIFO": {
+    "stuttered": 1.8462,
+    "pure_cycle_same_length": 1.8571
+   },
+   "FWF": {
+    "stuttered": 1.8462,
+    "pure_cycle_same_length": 1.8571
+   }
+  },
+  "(3,2) L=26 stutters=3": {
+   "LRU": {
+    "stuttered": 1.7692,
+    "pure_cycle_same_length": 1.8571
+   },
+   "FIFO": {
+    "stuttered": 1.7692,
+    "pure_cycle_same_length": 1.8571
+   },
+   "FWF": {
+    "stuttered": 1.7692,
+    "pure_cycle_same_length": 1.8571
+   }
+  },
+  "(3,2) L=26 stutters=5": {
+   "LRU": {
+    "stuttered": 1.75,
+    "pure_cycle_same_length": 1.8571
+   },
+   "FIFO": {
+    "stuttered": 1.75,
+    "pure_cycle_same_length": 1.8571
+   },
+   "FWF": {
+    "stuttered": 1.75,
+    "pure_cycle_same_length": 1.8571
+   }
+  },
+  "(4,3) L=30 stutters=0": {
+   "LRU": {
+    "stuttered": 2.5,
+    "pure_cycle_same_length": 2.5
+   },
+   "FIFO": {
+    "stuttered": 2.5,
+    "pure_cycle_same_length": 2.5
+   },
+   "FWF": {
+    "stuttered": 2.5,
+    "pure_cycle_same_length": 2.5
+   }
+  },
+  "(4,3) L=30 stutters=1": {
+   "LRU": {
+    "stuttered": 2.4167,
+    "pure_cycle_same_length": 2.5
+   },
+   "FIFO": {
+    "stuttered": 2.4167,
+    "pure_cycle_same_length": 2.5
+   },
+   "FWF": {
+    "stuttered": 2.4167,
+    "pure_cycle_same_length": 2.5
+   }
+  },
+  "(4,3) L=30 stutters=2": {
+   "LRU": {
+    "stuttered": 2.3333,
+    "pure_cycle_same_length": 2.5
+   },
+   "FIFO": {
+    "stuttered": 2.3333,
+    "pure_cycle_same_length": 2.5
+   },
+   "FWF": {
+    "stuttered": 2.3333,
+    "pure_cycle_same_length": 2.5
+   }
+  },
+  "(4,3) L=30 stutters=3": {
+   "LRU": {
+    "stuttered": 2.4545,
+    "pure_cycle_same_length": 2.5
+   },
+   "FIFO": {
+    "stuttered": 2.4545,
+    "pure_cycle_same_length": 2.5
+   },
+   "FWF": {
+    "stuttered": 2.4545,
+    "pure_cycle_same_length": 2.5
+   }
+  },
+  "(4,3) L=30 stutters=5": {
+   "LRU": {
+    "stuttered": 2.2727,
+    "pure_cycle_same_length": 2.5
+   },
+   "FIFO": {
+    "stuttered": 2.2727,
+    "pure_cycle_same_length": 2.5
+   },
+   "FWF": {
+    "stuttered": 2.2727,
+    "pure_cycle_same_length": 2.5
+   }
+  },
+  "(3,2) resident-alternation L=28": {
+   "LIFO": 9.3333,
+   "LRU": 1.0,
+   "OPT": 3
+  },
+  "(3,2) bare-alternation L=28 (negative control)": {
+   "LIFO": 1.0,
+   "LRU": 1.0
+  },
+  "(4,3) resident-alternation L=31": {
+   "LIFO": 7.75,
+   "LRU": 1.0,
+   "OPT": 4
+  },
+  "(4,3) bare-alternation L=31 (negative control)": {
+   "LIFO": 1.0,
+   "LRU": 1.0
+  }
+ }
+}

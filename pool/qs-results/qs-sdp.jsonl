@@ -1,0 +1,13 @@
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "GT-30", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "FIN-12", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.3, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "FIN-13", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.25, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "FIN-16", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.3, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "QI-09", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "LV-05", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.3, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "GT-41", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "GT-44", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "420", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "421", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "497", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.3, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "598", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.25, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}
+{"date": "2026-12-09", "batch": "QS-SDP", "entry": "599", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.35, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-sdp.md"}

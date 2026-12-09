@@ -1,0 +1,516 @@
+{
+ "date": "2026-12-09",
+ "batch": "NB-1",
+ "tranche": [
+  "487",
+  "495",
+  "ERD-10",
+  "EX-01",
+  "NT-42",
+  "NT-60",
+  "QI-04",
+  "325",
+  "326",
+  "330",
+  "335",
+  "337",
+  "348",
+  "353",
+  "358"
+ ],
+ "priors": {
+  "487": {
+   "alpha": 3.0,
+   "beta": 9.0,
+   "mean": 0.25,
+   "std": 0.12009611535381536,
+   "q025": 0.06021773417290665,
+   "q975": 0.5177558523601726
+  },
+  "495": {
+   "alpha": 2.5,
+   "beta": 9.5,
+   "mean": 0.20833333333333334,
+   "std": 0.11263643199234345,
+   "q025": 0.039826943084991136,
+   "q975": 0.467243791022445
+  },
+  "ERD-10": {
+   "alpha": 3.0,
+   "beta": 9.0,
+   "mean": 0.25,
+   "std": 0.12009611535381536,
+   "q025": 0.06021773417290665,
+   "q975": 0.5177558523601726
+  },
+  "EX-01": {
+   "alpha": 3.5,
+   "beta": 8.5,
+   "mean": 0.2916666666666667,
+   "std": 0.12606384896985343,
+   "q025": 0.08348175983019415,
+   "q975": 0.5650954805017856
+  },
+  "NT-42": {
+   "alpha": 3.5,
+   "beta": 8.5,
+   "mean": 0.2916666666666667,
+   "std": 0.12606384896985343,
+   "q025": 0.08348175983019415,
+   "q975": 0.5650954805017856
+  },
+  "NT-60": {
+   "alpha": 3.0,
+   "beta": 9.0,
+   "mean": 0.25,
+   "std": 0.12009611535381536,
+   "q025": 0.06021773417290665,
+   "q975": 0.5177558523601726
+  },
+  "QI-04": {
+   "alpha": 3.0,
+   "beta": 9.0,
+   "mean": 0.25,
+   "std": 0.12009611535381536,
+   "q025": 0.06021773417290665,
+   "q975": 0.5177558523601726
+  },
+  "325": {
+   "alpha": 2.5,
+   "beta": 9.5,
+   "mean": 0.20833333333333334,
+   "std": 0.11263643199234345,
+   "q025": 0.039826943084991136,
+   "q975": 0.467243791022445
+  },
+  "326": {
+   "alpha": 2.5,
+   "beta": 9.5,
+   "mean": 0.20833333333333334,
+   "std": 0.11263643199234345,
+   "q025": 0.039826943084991136,
+   "q975": 0.467243791022445
+  },
+  "330": {
+   "alpha": 2.5,
+   "beta": 9.5,
+   "mean": 0.20833333333333334,
+   "std": 0.11263643199234345,
+   "q025": 0.039826943084991136,
+   "q975": 0.467243791022445
+  },
+  "335": {
+   "alpha": 2.0,
+   "beta": 10.0,
+   "mean": 0.16666666666666666,
+   "std": 0.10336227882434038,
+   "q025": 0.02283119829995966,
+   "q975": 0.4127799169883827
+  },
+  "337": {
+   "alpha": 3.0,
+   "beta": 9.0,
+   "mean": 0.25,
+   "std": 0.12009611535381536,
+   "q025": 0.06021773417290665,
+   "q975": 0.5177558523601726
+  },
+  "348": {
+   "alpha": 2.5,
+   "beta": 9.5,
+   "mean": 0.20833333333333334,
+   "std": 0.11263643199234345,
+   "q025": 0.039826943084991136,
+   "q975": 0.467243791022445
+  },
+  "353": {
+   "alpha": 3.0,
+   "beta": 9.0,
+   "mean": 0.25,
+   "std": 0.12009611535381536,
+   "q025": 0.06021773417290665,
+   "q975": 0.5177558523601726
+  },
+  "358": {
+   "alpha": 3.0,
+   "beta": 9.0,
+   "mean": 0.25,
+   "std": 0.12009611535381536,
+   "q025": 0.06021773417290665,
+   "q975": 0.5177558523601726
+  }
+ },
+ "best_candidate": "EX-01",
+ "best_q025": 0.0835,
+ "pruned": [],
+ "random_injections": [],
+ "arm_a": [
+  "487",
+  "ERD-10",
+  "EX-01",
+  "NT-42",
+  "NT-60",
+  "QI-04",
+  "325",
+  "326"
+ ],
+ "arm_b": [
+  "EX-01",
+  "NT-42",
+  "487",
+  "ERD-10",
+  "NT-60",
+  "QI-04",
+  "337",
+  "353"
+ ],
+ "arm_a_stats": {
+  "events": 8,
+  "budget_units": 8,
+  "yield_events_per_unit": 1.0,
+  "productive_events_q>=0.25": 8,
+  "productive_yield": 1.0,
+  "info_gain_total_std_reduction": 0.048,
+  "mean_q": 0.375,
+  "entries": [
+   "487",
+   "ERD-10",
+   "EX-01",
+   "NT-42",
+   "NT-60",
+   "QI-04",
+   "325",
+   "326"
+  ]
+ },
+ "arm_b_stats": {
+  "events": 8,
+  "budget_units": 8,
+  "yield_events_per_unit": 1.0,
+  "productive_events_q>=0.25": 8,
+  "productive_yield": 1.0,
+  "info_gain_total_std_reduction": 0.0416,
+  "mean_q": 0.4375,
+  "entries": [
+   "EX-01",
+   "NT-42",
+   "487",
+   "ERD-10",
+   "NT-60",
+   "QI-04",
+   "337",
+   "353"
+  ]
+ },
+ "hypothesis_info_gain_B_ge_A": false,
+ "brier": 0.034,
+ "climatology_q": 0.4,
+ "climatology_brier": 0.015,
+ "brier_skill": -1.2667,
+ "non_flat_readings": [],
+ "budget_excluded_both_arms": [
+  "330",
+  "348",
+  "358"
+ ],
+ "ineligible_q0": [
+  "495",
+  "335"
+ ],
+ "entries": {
+  "487": {
+   "arm": "AB",
+   "q": 0.5,
+   "declared_q": 0.25,
+   "on_target": true,
+   "posterior_after": {
+    "alpha": 4.0,
+    "beta": 10.0,
+    "mean": 0.2857,
+    "std": 0.1166
+   },
+   "std_reduction": 0.0035,
+   "detail": "7x7 grid: largest subset all pairwise distances integral, no 3 collinear = 4 by ILP (grid-bounded shadow only)",
+   "raw": {
+    "grid": "7x7",
+    "max_subset": 4,
+    "witness": [
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      6
+     ]
+    ]
+   }
+  },
+  "ERD-10": {
+   "arm": "AB",
+   "q": 0.5,
+   "declared_q": 0.25,
+   "on_target": true,
+   "posterior_after": {
+    "alpha": 4.0,
+    "beta": 10.0,
+    "mean": 0.2857,
+    "std": 0.1166
+   },
+   "std_reduction": 0.0035,
+   "detail": "8-point no-convex-pentagon set FOUND and exactly verified: [(8, 4), (0, 1), (2, 6), (1, 10), (9, 0), (2, 5), (10, 10), (8, 2)]",
+   "raw": {
+    "witness_8pts_no_convex_pentagon": [
+     [
+      8,
+      4
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      8,
+      2
+     ]
+    ],
+    "verified_exact": true
+   }
+  },
+  "EX-01": {
+   "arm": "AB",
+   "q": 0.5,
+   "declared_q": 0.2917,
+   "on_target": true,
+   "posterior_after": {
+    "alpha": 4.5,
+    "beta": 9.5,
+    "mean": 0.3214,
+    "std": 0.1206
+   },
+   "std_reduction": 0.0055,
+   "detail": "Euler bricks edges<=5000: 69 (smallest (44, 117, 240, False)); perfect cuboids: 0",
+   "raw": {
+    "euler_bricks_edges_le_5000": 69,
+    "smallest": "(44, 117, 240, False)",
+    "perfect_cuboids_found": 0,
+    "control_2000": "(23, 0)"
+   }
+  },
+  "NT-42": {
+   "arm": "AB",
+   "q": 0.5,
+   "declared_q": 0.2917,
+   "on_target": true,
+   "posterior_after": {
+    "alpha": 4.5,
+    "beta": 9.5,
+    "mean": 0.3214,
+    "std": 0.1206
+   },
+   "std_reduction": 0.0055,
+   "detail": "Lehmer: composite n<=1e7 with phi(n)|(n-1): []",
+   "raw": {
+    "searched_composites_le_1e7": 9335420,
+    "examples_found": []
+   }
+  },
+  "NT-60": {
+   "arm": "AB",
+   "q": 0.25,
+   "declared_q": 0.25,
+   "on_target": true,
+   "posterior_after": {
+    "alpha": 3.5,
+    "beta": 10.5,
+    "mean": 0.25,
+    "std": 0.1118
+   },
+   "std_reduction": 0.0083,
+   "detail": "point search den<=120: y^2=x^3-2: 2 pts, y^2=x^3-x: 3 pts, y^2=x^3-2x: 5 pts; rank>=30 records still not S-executable",
+   "raw": {
+    "points_y2=x3-2_den_le_120": [
+     [
+      "3/1",
+      "5"
+     ],
+     [
+      "129/100",
+      "383000/1000000"
+     ]
+    ],
+    "points_y2=x3-x_den_le_120": [
+     [
+      "-1/1",
+      "0"
+     ],
+     [
+      "0/1",
+      "0"
+     ],
+     [
+      "1/1",
+      "0"
+     ]
+    ],
+    "points_y2=x3-2x_den_le_120": [
+     [
+      "-1/1",
+      "1"
+     ],
+     [
+      "0/1",
+      "0"
+     ],
+     [
+      "2/1",
+      "2"
+     ],
+     [
+      "9/4",
+      "168/64"
+     ],
+     [
+      "-8/9",
+      "756/729"
+     ]
+    ],
+    "counts": "(2, 3, 5)"
+   }
+  },
+  "QI-04": {
+   "arm": "AB",
+   "q": 0.25,
+   "declared_q": 0.25,
+   "on_target": true,
+   "posterior_after": {
+    "alpha": 3.5,
+    "beta": 10.5,
+    "mean": 0.25,
+    "std": 0.1118
+   },
+   "std_reduction": 0.0083,
+   "detail": "(I,F6) unbiased exactly (all 36 |overlap|^2 = 1/6 in Q(zeta6)); 3rd-basis annealing 6000 steps seed 11 best max overlap 0.4931 vs threshold 0.4082 (EC1 best 0.4871)",
+   "raw": {
+    "exact_I_F6_overlap_sq": "1/6 for all 36 pairs (Q(zeta6) exact)",
+    "annealing_best_max_overlap": 0.4931112393955645,
+    "ec1_best_max_overlap": 0.4870519840569668,
+    "unbiased_threshold": 0.4082482904638631
+   }
+  },
+  "325": {
+   "arm": "A",
+   "q": 0.25,
+   "declared_q": 0.2083,
+   "on_target": true,
+   "posterior_after": {
+    "alpha": 3.0,
+    "beta": 11.0,
+    "mean": 0.2143,
+    "std": 0.1059
+   },
+   "std_reduction": 0.0067,
+   "detail": "unitary perfect <=1e6: [6, 60, 90, 87360] (5th known ~1.5e23 out of range; range truncated by S cap)",
+   "raw": {
+    "unitary_perfect_le_1e6": [
+     6,
+     60,
+     90,
+     87360
+    ]
+   }
+  },
+  "326": {
+   "arm": "A",
+   "q": 0.25,
+   "declared_q": 0.2083,
+   "on_target": true,
+   "posterior_after": {
+    "alpha": 3.0,
+    "beta": 11.0,
+    "mean": 0.2143,
+    "std": 0.1059
+   },
+   "std_reduction": 0.0067,
+   "detail": "Erdos-Moser: no solutions m<=2000, k=2..20 (published lower bound on m astronomically larger)",
+   "raw": {
+    "solutions_m_le_2000_k_2_20": null
+   }
+  },
+  "337": {
+   "arm": "B",
+   "q": 0.5,
+   "declared_q": 0.25,
+   "on_target": true,
+   "posterior_after": {
+    "alpha": 4.0,
+    "beta": 10.0,
+    "mean": 0.2857,
+    "std": 0.1166
+   },
+   "std_reduction": 0.0035,
+   "detail": "Linnik shadow q<=1000: max log p/log q = 1.8295 (q=5, a=4, p=19); 304191 classes covered",
+   "raw": {
+    "max_logp/logq_q_le_1000": [
+     1.8295,
+     5,
+     4,
+     19
+    ],
+    "classes_covered": 304191,
+    "control_q_le_300": [
+     1.8295,
+     5,
+     4,
+     19
+    ]
+   }
+  },
+  "353": {
+   "arm": "B",
+   "q": 0.5,
+   "declared_q": 0.25,
+   "on_target": true,
+   "posterior_after": {
+    "alpha": 4.0,
+    "beta": 10.0,
+    "mean": 0.2857,
+    "std": 0.1166
+   },
+   "std_reduction": 0.0035,
+   "detail": "ex(6, K4^(3)) = 14 by exhaustive scan over 2^20 3-graphs on 6 vertices (K4^(3)-free checked against all 15 tetras)",
+   "raw": {
+    "ex(6,K4^(3))": 14,
+    "control_ex(5)": 7
+   }
+  }
+ }
+}

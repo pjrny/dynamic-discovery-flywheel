@@ -1,0 +1,5 @@
+date,batch,path,function,class,actual_usd,notes
+2026-12-09,QS-OPT,OPT,shared exact-solver evaluator build (qs_opt.py) + 4 controls vs independent brute force,S,0,local scipy/numpy only; no installs; no external spend
+2026-12-09,QS-OPT,OPT,G0 sweep of 69 new entries (witness-first + exact solve; 8 PRIOR + 0 incumbents excluded),S,0,agent session only; wall ~10 s compute
+2026-12-09,QS-OPT,OPT,EBBI second looks x13 (max-uncertainty + Beta-quantile prune + 2 random),S,0,agent session only; no external spend
+2026-12-09,QS-OPT,OPT,artefact + results/verdicts/cost files,S,0,agent session only

@@ -1,0 +1,15 @@
+date,batch,path,function,class,actual_usd,notes
+2026-12-09,NB-2,controls,14 known-answer control cases (primary + second implementation),S,0,14/14 pass; false-disagreement rate 0/14
+2026-12-09,NB-2,487,dual-evaluator verification (agree=True),S,0,primary ILP 7x7 max=4 witness=[(3, 2), (3, 6), (6, 2), (6, 6)]; secondary DFS 5-set exists=False (nodes=524); witness exactly valid=True
+2026-12-09,NB-2,ERD-10,dual-evaluator verification (agree=True),S,0,primary SA witness [(8, 4), (0, 1), (2, 6), (1, 10), (9, 0), (2, 5), (10, 10), (8, 2)]; secondary Jarvis-hull check: no convex pentagon=True, general position=T
+2026-12-09,NB-2,EX-01,dual-evaluator verification (agree=True),S,0,primary partner-method (69, 0); secondary Euclid-formula (69, 0); third-method QS-direct (69, 0)
+2026-12-09,NB-2,NT-42,dual-evaluator verification (agree=True),S,0,primary numpy phi-sieve []; secondary linear-sieve phi []
+2026-12-09,NB-2,NT-60,dual-evaluator verification (agree=False),S,0,primary counts (2, 3, 5); secondary Fraction-search counts (2, 3, 5)
+2026-12-09,NB-2,QI-04,dual-evaluator verification (agree=True),S,0,primary exact (I,F6) unbiased + annealing best 0.4931; secondary numpy overlap 0.408248290464 (target 0.408248290464); EC1 annealing best 0.4871; both searches 
+2026-12-09,NB-2,325,dual-evaluator verification (agree=True),S,0,primary spf-sieve [6, 60, 90, 87360]; secondary linear-sieve spf [6, 60, 90, 87360]
+2026-12-09,NB-2,326,dual-evaluator verification (agree=True),S,0,primary incremental None; secondary direct-accumulate None
+2026-12-09,NB-2,337,dual-evaluator verification (agree=True),S,0,primary [1.8295, 5, 4, 19] classes=304191; secondary [1.8295, 5, 4, 19] classes=304191; argmax triple trial-checked=True
+2026-12-09,NB-2,353,dual-evaluator verification (agree=True),S,0,primary bitmask ex(6)=14; secondary ILP ex(6)=14
+2026-12-09,NB-2,330,dual-evaluator verification (agree=True),S,0,primary n-outer DP (37, 223); secondary coin-outer DP (37, 223); QS anchor (37, 223)
+2026-12-09,NB-2,348,dual-evaluator verification (agree=True),S,0,primary smallest-root table == secondary largest-root table: True; values in QS range [0.77, 1.33] band: True; max=1.329 min=0.773
+2026-12-09,NB-2,358,dual-evaluator verification (agree=True),S,0,primary DFS {1: (True, None), 2: (True, False), 3: (True, False), 4: (True, False), 5: (True, False)}; secondary brute-force {1: (True, None), 2: (True, False),

@@ -1,0 +1,140 @@
+{
+ "controls": {
+  "maxcut_C5": {
+   "got": 4,
+   "known": 4,
+   "pass": true
+  },
+  "maxcut_Q3": {
+   "got": 12,
+   "known": 12,
+   "pass": true
+  },
+  "theta_C5": {
+   "alpha_C5_sq": 5,
+   "lo_sqrt_alpha": 2.23606797749979,
+   "hi_umbrella": 2.2360679774997902,
+   "known": 2.23606797749979,
+   "pass": true
+  },
+  "seconds": 0.0
+ },
+ "entries": {
+  "GT-30": {
+   "fano_lines": 7,
+   "fano_structure_ok": true,
+   "ex_6_exact_vacuous": 20,
+   "note": "exact only for n<=6; flag-algebra SDP is the real evaluator, absent",
+   "seconds": 0.0
+  },
+  "FIN-12": {
+   "kissing_dim2_exact": 6,
+   "hexagon_min_gap_deg": 60.0,
+   "icosahedron_points": 12,
+   "icosa_min_angle_deg": 63.4349,
+   "delsarte_LP_bound_A_3_60deg": 13.244,
+   "note": "LB 12 exact-geometric; LP bound not tight (known); dims 5-7 need SDP",
+   "seconds": 0.0
+  },
+  "FIN-13": {
+   "hex_density_dim2": 0.9069,
+   "known_hex_density": 0.9069,
+   "note": "dims 5-7 packing bounds are Cohn-Elkies LP/SDP; no solver -> scoped only",
+   "seconds": 0.0
+  },
+  "FIN-16": {
+   "pentagon_size": 5,
+   "distinct_distances": [
+    1.175570505,
+    1.902113033
+   ],
+   "n_distances": 2,
+   "note": "LB=known R^2 max (5); higher-dim SDP bounds absent",
+   "seconds": 0.0
+  },
+  "QI-09": {
+   "CHSH_classical_exact": 2,
+   "CHSH_quantum_known": 2.828427,
+   "note": "robustness bounds per protocol are SDPs (NPA-like); absent -> scoped",
+   "seconds": 0.0
+  },
+  "LV-05": {
+   "greedy_kissing_dim12_LB_witness": 120,
+   "note": "random-greedy witness, far below frontier; SDP bound side absent",
+   "seconds": 1.97
+  },
+  "GT-41": {
+   "alpha_C7_exact": 3,
+   "alpha_C7_strong_sq_exact": 10,
+   "theta_C7_lo": 3.1623,
+   "theta_C7_hi_fractional": 3.5,
+   "note": "known theta(C7) in (3.3176, 3.3272); exact-power shadow consistent, not tight",
+   "seconds": 0.3
+  },
+  "GT-44": {
+   "z_3_3_C4free_exact": 6,
+   "z_4_4_C4free_exact": 9,
+   "note": "bipartite shadow only; K_{3,3,3} frontier is flag-algebra SDP, absent",
+   "seconds": 0.14
+  },
+  "420": {
+   "min_triangles_n5_e7_exact": 2,
+   "min_triangles_n6_e10_exact": 3,
+   "note": "exact small-n shadow; asymptotic/exact general case needs flag SDP",
+   "seconds": 0.02
+  },
+  "421": {
+   "incidence_vertices": 21,
+   "incidence_edges": 36,
+   "max_common_neighbours": 1,
+   "C4_free": true,
+   "note": "C4-free => cube-free LB witness ex(21,Q8)>=36; order needs flag/SDP, absent",
+   "seconds": 0.0
+  },
+  "497": {
+   "A_circle_60deg_exact": 6,
+   "A_3_90deg_LB": 6,
+   "octahedron_max_cos": 0.0,
+   "delsarte_LP_bound_A_3_60deg": 13.244,
+   "note": "Delsarte/Schrijver SDP side absent; LP shadow only",
+   "seconds": 0.0
+  },
+  "598": {
+   "EoF_Werner_p0.5": 0.117619,
+   "EoF_Werner_p0.75": 0.498973,
+   "EoF_Werner_p1": 1.0,
+   "note": "Wootters EoF exact (single-copy); entanglement cost = regularisation, SDP lower-bound side absent -> scoped",
+   "seconds": 0.0
+  },
+  "599": {
+   "I3322_classical_exact": 0.0,
+   "I3322_quantum_LB_from_below": 0.25,
+   "known_quantum_max": 0.250875,
+   "note": "NPA SDP upper side absent; LB strategy + exact classical side only",
+   "seconds": 3.46
+  }
+ },
+ "second_looks": {
+  "pool_top_uncertainty": [
+   "599",
+   "LV-05",
+   "FIN-16",
+   "FIN-12",
+   "497",
+   "FIN-13"
+  ],
+  "picks": [
+   "FIN-13",
+   "FIN-12"
+  ],
+  "FIN-13": {
+   "MC_hex_coverage": 0.9117,
+   "exact_density": 0.9069,
+   "consistent": true
+  },
+  "FIN-12": {
+   "delsarte_K10_finer_grid": 13.158,
+   "consistent": true
+  }
+ }
+}

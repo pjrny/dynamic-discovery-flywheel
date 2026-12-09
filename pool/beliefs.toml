@@ -1,0 +1,4308 @@
+# pool/beliefs.toml - GENERATED VIEW by harness/pool_updater.py from pool/results.jsonl.
+# Never hand-edit. Priors + coupling: docs/risk-reward-layer.md §2. lambda = 0.3 [PARAM].
+# Decision score = 0.7 * entry mean + 0.3 * slice fertility mean.
+
+[fertility.?]
+alpha = 44.15
+beta = 110.45
+mean = 0.286
+
+[fertility.A]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+
+[fertility.AG]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+
+[fertility.AN]
+alpha = 2.75
+beta = 9.65
+mean = 0.222
+
+[fertility.B]
+alpha = 2.15
+beta = 8.45
+mean = 0.203
+
+[fertility.CS]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+
+[fertility.D]
+alpha = 2.60
+beta = 8.60
+mean = 0.232
+
+[fertility.E]
+alpha = 2.30
+beta = 8.30
+mean = 0.217
+
+[fertility.ERD]
+alpha = 8.45
+beta = 17.15
+mean = 0.330
+
+[fertility.EX]
+alpha = 3.80
+beta = 11.00
+mean = 0.257
+
+[fertility.F]
+alpha = 2.30
+beta = 8.30
+mean = 0.217
+
+[fertility.FIN]
+alpha = 9.20
+beta = 21.20
+mean = 0.303
+
+[fertility.GT]
+alpha = 9.20
+beta = 19.40
+mean = 0.322
+
+[fertility.K]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+
+[fertility.LV]
+alpha = 3.35
+beta = 10.25
+mean = 0.246
+
+[fertility.NT]
+alpha = 13.10
+beta = 25.70
+mean = 0.338
+
+[fertility.PH]
+alpha = 2.60
+beta = 9.80
+mean = 0.210
+
+[fertility.QI]
+alpha = 2.75
+beta = 9.65
+mean = 0.222
+
+[fertility.R]
+alpha = 2.60
+beta = 8.60
+mean = 0.232
+
+[fertility.S]
+alpha = 2.15
+beta = 8.45
+mean = 0.203
+
+[fertility.TP]
+alpha = 2.15
+beta = 9.05
+mean = 0.192
+
+[entries.K1]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+score = 0.200
+events = 0
+
+[entries.K2]
+alpha = 3.00
+beta = 7.00
+mean = 0.300
+score = 0.270
+events = 0
+
+[entries.K3]
+alpha = 3.00
+beta = 7.00
+mean = 0.300
+score = 0.270
+events = 0
+
+[entries.K4]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+score = 0.200
+events = 0
+
+[entries.K5]
+alpha = 3.50
+beta = 6.50
+mean = 0.350
+score = 0.305
+events = 0
+
+[entries.R1]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+score = 0.210
+events = 0
+
+[entries.R2]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.175
+events = 0
+
+[entries.R3]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+score = 0.210
+events = 0
+
+[entries.R4]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.245
+events = 1
+
+[entries.R5]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.245
+events = 1
+
+[entries.A1]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.A2]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.A3]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.B1]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.166
+events = 0
+
+[entries.B2]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.207
+events = 1
+
+[entries.B3]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.166
+events = 0
+
+[entries.B4]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.166
+events = 0
+
+[entries.D1]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.245
+events = 1
+
+[entries.D3]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.175
+events = 0
+
+[entries.D4]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.245
+events = 1
+
+[entries.S1]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.166
+events = 0
+
+[entries.S2]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.166
+events = 0
+
+[entries.S3]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.207
+events = 1
+
+[entries.E3]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.240
+events = 1
+
+[entries.E4]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.170
+events = 0
+
+[entries.F3]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.240
+events = 1
+
+[entries.ERD-01]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.362
+events = 1
+
+[entries.ERD-02]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.204
+events = 0
+
+[entries.ERD-03]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.204
+events = 0
+
+[entries.ERD-04]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.204
+events = 0
+
+[entries.ERD-05]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-06]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-07]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-08]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-09]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.204
+events = 0
+
+[entries.ERD-10]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-11]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-12]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-13]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-14]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.303
+events = 1
+
+[entries.ERD-15]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.204
+events = 0
+
+[entries.ERD-16]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-17]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-18]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.303
+events = 1
+
+[entries.ERD-19]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-20]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.245
+events = 1
+
+[entries.ERD-21]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.303
+events = 1
+
+[entries.ERD-22]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.303
+events = 1
+
+[entries.ERD-23]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-24]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.245
+events = 1
+
+[entries.ERD-25]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.245
+events = 1
+
+[entries.ERD-26]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.245
+events = 1
+
+[entries.ERD-27]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.216
+events = 1
+
+[entries.ERD-28]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.204
+events = 0
+
+[entries.ERD-29]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-30]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.204
+events = 0
+
+[entries.NT-01]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-02]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-03]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-04]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-05]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-06]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-07]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-08]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-09]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-10]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-11]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-12]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-13]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-14]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-15]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.247
+events = 1
+
+[entries.NT-16]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-17]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.247
+events = 1
+
+[entries.NT-18]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-19]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-20]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-21]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-22]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-23]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.393
+events = 1
+
+[entries.NT-24]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-25]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-26]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-27]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+events = 1
+
+[entries.NT-28]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-29]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-30]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-31]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.335
+events = 1
+
+[entries.NT-32]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-33]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+events = 1
+
+[entries.NT-34]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+events = 1
+
+[entries.NT-35]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.247
+events = 1
+
+[entries.NT-36]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-37]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-38]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.247
+events = 1
+
+[entries.NT-39]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+events = 1
+
+[entries.NT-40]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-41]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.364
+events = 1
+
+[entries.NT-42]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+events = 1
+
+[entries.NT-43]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-44]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-45]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+events = 1
+
+[entries.NT-46]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-47]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-48]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+events = 1
+
+[entries.NT-49]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.247
+events = 1
+
+[entries.NT-50]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.247
+events = 1
+
+[entries.NT-51]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-52]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-53]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.218
+events = 1
+
+[entries.NT-54]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-55]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-56]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-57]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.218
+events = 1
+
+[entries.NT-58]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.247
+events = 1
+
+[entries.NT-59]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-60]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-61]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.276
+events = 1
+
+[entries.NT-62]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-63]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.206
+events = 0
+
+[entries.NT-64]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+events = 1
+
+[entries.NT-65]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+events = 1
+
+[entries.NT-66]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+events = 1
+
+[entries.GT-01]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-02]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-03]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-04]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-05]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-06]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-07]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-08]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-09]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-10]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-11]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-12]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-13]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-14]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.301
+events = 1
+
+[entries.GT-15]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-16]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-17]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-18]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-19]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-20]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-21]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-22]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-23]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-24]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-25]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-26]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-27]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-28]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-29]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-30]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-31]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-32]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-33]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.GT-34]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-35]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-36]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-37]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-38]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.GT-39]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-40]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.272
+events = 1
+
+[entries.FIN-01]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.353
+events = 1
+
+[entries.FIN-02]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.295
+events = 1
+
+[entries.FIN-03]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-04]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.295
+events = 1
+
+[entries.FIN-05]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.353
+events = 1
+
+[entries.FIN-06]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.295
+events = 1
+
+[entries.FIN-07]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.295
+events = 1
+
+[entries.FIN-08]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.295
+events = 1
+
+[entries.FIN-09]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-10]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-11]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.196
+events = 0
+
+[entries.FIN-12]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.295
+events = 1
+
+[entries.FIN-13]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.266
+events = 1
+
+[entries.FIN-14]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.266
+events = 1
+
+[entries.FIN-15]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-16]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.295
+events = 1
+
+[entries.FIN-17]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-18]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.266
+events = 1
+
+[entries.FIN-19]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-20]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.196
+events = 0
+
+[entries.FIN-21]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-22]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.382
+events = 1
+
+[entries.FIN-23]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.382
+events = 1
+
+[entries.FIN-24]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.266
+events = 1
+
+[entries.FIN-25]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.266
+events = 1
+
+[entries.FIN-26]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.295
+events = 1
+
+[entries.FIN-27]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-28]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-29]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-30]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.295
+events = 1
+
+[entries.FIN-31]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-32]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.266
+events = 1
+
+[entries.FIN-33]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.324
+events = 1
+
+[entries.FIN-34]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.237
+events = 1
+
+[entries.FIN-35]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.382
+events = 1
+
+[entries.FIN-36]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.266
+events = 1
+
+[entries.AN-01]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-02]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-03]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-04]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-05]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-06]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-07]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-08]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-09]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.212
+events = 1
+
+[entries.AN-10]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-11]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-12]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-13]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-14]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.212
+events = 1
+
+[entries.AN-15]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-16]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-17]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-18]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-19]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.AN-20]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.212
+events = 1
+
+[entries.AN-21]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.242
+events = 1
+
+[entries.CS-01]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-02]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-03]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-04]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-05]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-06]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-07]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-08]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-09]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-10]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-11]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-12]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-13]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.CS-14]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.QI-01]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.QI-02]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.QI-03]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.QI-04]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.242
+events = 1
+
+[entries.QI-05]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.242
+events = 1
+
+[entries.QI-06]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.212
+events = 1
+
+[entries.QI-07]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.QI-08]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.QI-09]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.212
+events = 1
+
+[entries.QI-10]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.172
+events = 0
+
+[entries.PH-01]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.238
+events = 1
+
+[entries.PH-02]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.238
+events = 1
+
+[entries.PH-03]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.168
+events = 0
+
+[entries.PH-04]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.168
+events = 0
+
+[entries.PH-05]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.238
+events = 1
+
+[entries.PH-06]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.238
+events = 1
+
+[entries.PH-07]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.168
+events = 0
+
+[entries.PH-08]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.168
+events = 0
+
+[entries.LV-01]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+score = 0.214
+events = 0
+
+[entries.LV-02]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.179
+events = 0
+
+[entries.LV-03]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.179
+events = 0
+
+[entries.LV-04]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.220
+events = 1
+
+[entries.LV-05]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.278
+events = 1
+
+[entries.LV-06]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.249
+events = 1
+
+[entries.LV-07]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.366
+events = 1
+
+[entries.LV-08]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.249
+events = 1
+
+[entries.TP-01]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.163
+events = 0
+
+[entries.TP-02]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.163
+events = 0
+
+[entries.TP-03]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.203
+events = 1
+
+[entries.TP-04]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.163
+events = 0
+
+[entries.TP-05]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.163
+events = 0
+
+[entries.TP-06]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.163
+events = 0
+
+[entries.TP-07]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.163
+events = 0
+
+[entries.TP-08]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.163
+events = 0
+
+[entries.TP-09]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.233
+events = 1
+
+[entries.AG-01]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.AG-02]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.AG-03]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.AG-04]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.AG-05]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.AG-06]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.AG-07]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.AG-08]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.165
+events = 0
+
+[entries.ERD-31]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.391
+events = 1
+
+[entries.ERD-32]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.274
+events = 1
+
+[entries.ERD-33]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.303
+events = 1
+
+[entries.GT-41]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-42]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-43]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.330
+events = 1
+
+[entries.GT-44]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-45]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.242
+events = 1
+
+[entries.GT-46]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.301
+events = 1
+
+[entries.GT-47]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.330
+events = 1
+
+[entries.GT-48]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.301
+events = 1
+
+[entries.GT-49]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.330
+events = 1
+
+[entries.GT-50]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.202
+events = 0
+
+[entries.EX-01]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.281
+events = 1
+
+[entries.EX-02]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.252
+events = 1
+
+[entries.EX-03]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.310
+events = 1
+
+[entries.EX-04]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.310
+events = 1
+
+[entries.EX-05]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.310
+events = 1
+
+[entries.EX-06]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.310
+events = 1
+
+[entries.EX-07]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.252
+events = 1
+
+[entries.EX-08]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.252
+events = 1
+
+[entries.EX-09]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+score = 0.217
+events = 0
+
+[entries.LV-09]
+alpha = 2.00
+beta = 8.00
+mean = 0.200
+score = 0.214
+events = 0
+
+[entries.LV-10]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.220
+events = 1
+
+[entries.301]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.302]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.303]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.304]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.305]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.306]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.307]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.308]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.309]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.310]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.311]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.312]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.313]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.314]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.315]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.316]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.317]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.318]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.319]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.320]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.321]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.322]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.323]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.324]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.325]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.326]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.327]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.328]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.329]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.330]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.331]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.332]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.333]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.334]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.335]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.336]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.337]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.338]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.339]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.340]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.341]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.342]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.343]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.344]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.345]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.346]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.347]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.348]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.349]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.350]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.351]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.352]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.353]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.354]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.355]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.356]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.357]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.358]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.359]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.377
+events = 1
+
+[entries.360]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.361]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.362]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.363]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.364]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.365]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.366]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.367]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.377
+events = 1
+
+[entries.368]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.377
+events = 1
+
+[entries.369]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.377
+events = 1
+
+[entries.370]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.371]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.372]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.373]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.374]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.375]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.376]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.377]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.378]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.379]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.380]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.381]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.382]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.383]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.384]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.385]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.386]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.387]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.388]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.377
+events = 1
+
+[entries.389]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.390]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.391]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.392]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.393]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.394]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.395]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.396]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.397]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.398]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.399]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.400]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.401]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.402]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.403]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.404]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.405]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.406]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.407]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.408]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.409]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.410]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.411]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.412]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.413]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.414]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.415]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.416]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.417]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.418]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.419]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.420]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.421]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.422]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.423]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.424]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.425]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.426]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.427]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.428]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.429]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.430]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.431]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.432]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.433]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.434]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.435]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.436]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.437]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.438]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.439]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.440]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.441]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.442]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.443]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.444]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.445]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.446]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.447]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.448]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.449]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.450]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.451]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.452]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.453]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.454]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.455]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.456]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.457]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.458]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.459]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.460]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.461]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.462]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.463]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.464]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.465]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.466]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.467]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.468]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.469]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.470]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.471]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.472]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.473]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.474]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.475]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.476]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.477]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.478]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.479]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.480]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.377
+events = 1
+
+[entries.481]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.482]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.483]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.484]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.485]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.486]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.487]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.488]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.489]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.490]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.491]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.492]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.493]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.494]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.495]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.496]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.497]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.498]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.499]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.500]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.501]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.502]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.503]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.504]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.505]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.506]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.507]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.508]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.509]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.510]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.511]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.512]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.513]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.514]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.515]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.516]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.517]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.518]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.519]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.520]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.521]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.522]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.523]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.524]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.525]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.526]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.527]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.528]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.529]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.290
+events = 1
+
+[entries.530]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.531]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.532]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.533]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.534]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.535]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.536]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.537]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.538]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.539]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.540]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.541]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.542]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.543]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.544]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.545]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.546]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.547]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.548]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.549]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.550]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.551]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.552]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.553]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.554]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.555]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.556]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.557]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.558]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.559]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.560]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.561]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.562]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.563]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.564]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.565]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.566]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.567]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.568]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.569]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.570]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.571]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.572]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.573]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.574]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.575]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.576]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.577]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.578]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.579]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.580]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.581]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.582]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.583]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.348
+events = 1
+
+[entries.584]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.585]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.586]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.587]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.588]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.589]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.590]
+alpha = 1.50
+beta = 10.50
+mean = 0.125
+score = 0.173
+events = 1
+
+[entries.591]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.592]
+alpha = 2.00
+beta = 10.00
+mean = 0.167
+score = 0.202
+events = 1
+
+[entries.593]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.594]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.595]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.596]
+alpha = 1.50
+beta = 8.50
+mean = 0.150
+score = 0.191
+events = 0
+
+[entries.597]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1
+
+[entries.598]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.261
+events = 1
+
+[entries.599]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.319
+events = 1
+
+[entries.600]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.232
+events = 1

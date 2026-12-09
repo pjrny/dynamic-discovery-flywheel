@@ -1,0 +1,100 @@
+{"id": "301", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "prime-range primitive-root density counter (to build)"}
+{"id": "302", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "continued-fraction bounded-partial-quotient search per denominator (to build)"}
+{"id": "303", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "lattice/continued-fraction search over q ranges (to build)"}
+{"id": "304", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Markov-tree exact integer enumeration (to build)"}
+{"id": "305", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "306", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "307", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "308", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "309", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "310", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "high-precision continued-fraction expansion tracker for algebraic numbers (to build)"}
+{"id": "311", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "high-precision pi continued-fraction tracker (to build)"}
+{"id": "312", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "313", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "314", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "315", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Mills prime-chain / prime-representing constant computation (to build)"}
+{"id": "316", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Euclid-Mullin sequence extension with factoring of Euclid products (to build)"}
+{"id": "317", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Wilson-quotient prime search (to build)"}
+{"id": "318", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Wolstenholme-prime binomial congruence search (to build)"}
+{"id": "319", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Wagstaff-number primality-proving evaluator (to build)"}
+{"id": "320", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "non-Wieferich prime counting vs heuristic density, statistical gate (to build)"}
+{"id": "321", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "palindromic-prime generation plus primality test (to build)"}
+{"id": "322", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "primorial p# +/- 1 primality evaluator (to build)"}
+{"id": "323", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "quasiperfect-number modular-constraint sieve (to calibrate)"}
+{"id": "324", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "odd abundant/weird candidate search with subset-sum check (to build)"}
+{"id": "325", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "unitary divisor-sum sigma* search (to calibrate)"}
+{"id": "326", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Erdos-Moser modular-constraint computation chain (to build)"}
+{"id": "327", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Brocard n!+1 perfect-square exact integer test (to build)"}
+{"id": "328", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "powerful-number/perfect-power enumeration up to bound (to build)"}
+{"id": "329", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "partition p(n) mod 2 recurrence evaluator (to build)"}
+{"id": "330", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "sum-of-kth-powers representation evaluator for Waring G(k) (to build)"}
+{"id": "331", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Goldbach-type finite verification on prime tables (to build)"}
+{"id": "332", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP zero-sum-free sequence search for Davenport constant (to build)"}
+{"id": "333", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "334", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "zeta-zero pair-correlation statistics vs GUE prediction (to calibrate)"}
+{"id": "335", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "Maass-form eigenvalue spectral computation (to calibrate)"}
+{"id": "336", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "337", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "least prime in arithmetic progressions search (to build)"}
+{"id": "338", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "339", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "real cyclotomic class-number computation (to build)"}
+{"id": "340", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "Stark-unit L-value/regulator verification (to calibrate)"}
+{"id": "341", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "342", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "343", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "344", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk-watch"}
+{"id": "345", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "modular-curve rational-point / torsion-group computation (to calibrate)"}
+{"id": "346", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "genus-2 Frobenius trace distribution vs Sato-Tate measure (to build)"}
+{"id": "347", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "least quadratic nonresidue Legendre-symbol scan over primes (to build)"}
+{"id": "348", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "character-sum maximum computation (to calibrate)"}
+{"id": "349", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "fundamental unit + class number of Q(sqrt(p)), AAC congruence check (to build)"}
+{"id": "350", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Cunningham-chain prime search (to build)"}
+{"id": "351", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact brute-force f(n,k,s) small-case check (to build)"}
+{"id": "352", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "down-closed family enumeration, full-star check (to build)"}
+{"id": "353", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "exhaustive/ILP ex(n, K_4^(3)) search (to build)"}
+{"id": "354", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk/numerical watch only, no exact cheap evaluator for the general statement"}
+{"id": "355", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "subset search over [N] scoring flat representation counts (to build)"}
+{"id": "356", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "backtracking exact maximum B_h subsets (to build)"}
+{"id": "357", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact maximum sum-free subsets of F_p^n (to build)"}
+{"id": "358", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "optimised distinct-subset-sum set search (to build)"}
+{"id": "359", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT 2-colouring search for 3-uniform hypergraph Ramsey bounds (to build)"}
+{"id": "360", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - desk watch, no cheap gate for the general claim"}
+{"id": "361", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT colouring search avoiding monochromatic x+y=z^2 (to build)"}
+{"id": "362", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exhaustive k-uniform family delta-system search (to build)"}
+{"id": "363", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "symmetry-reduced Dedekind antichain counter (to build)"}
+{"id": "364", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "Latin-square count enumeration with isotopy pruning (to build)"}
+{"id": "365", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "Redelmeier lattice-animal transfer enumeration (to build)"}
+{"id": "366", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite-lattice exact enumeration of self-avoiding walks (to build)"}
+{"id": "367", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "local-search covering-design construction plus coverage check (to build)"}
+{"id": "368", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "heuristic lotto-design search plus exact verification (to build)"}
+{"id": "369", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "branch-and-bound/SAT maximum packing search (to build)"}
+{"id": "370", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/exact-cover Steiner system S(2,5,65) search (to build)"}
+{"id": "371", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact linear-extension counting for small posets (to build)"}
+{"id": "372", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact poset dimension / removable-pair exhaustive check (to build)"}
+{"id": "373", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact dimension computation for poset products (to build)"}
+{"id": "374", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "matching-based symmetric chain decomposition search (to build)"}
+{"id": "375", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "transfer-matrix grid antichain enumeration (to build)"}
+{"id": "376", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "integer-programming exact discrepancy computation (to build)"}
+{"id": "377", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "numerical sign-assignment optimisation on random/structured instances (to build)"}
+{"id": "378", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "long sequence generation plus discrepancy tracking (to build)"}
+{"id": "379", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "block/glue-sequence recursion, first-occurrence tracking (to build)"}
+{"id": "380", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "insertion-encoding exact enumeration of the pattern class (to build)"}
+{"id": "381", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/backtracking word-avoidance threshold search (to build)"}
+{"id": "382", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/backtracking square-free list-choice construction (to build)"}
+{"id": "383", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "nonlinear optimisation + interval-verification packing evaluator (to build)"}
+{"id": "384", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact squared-square dissection search (to build)"}
+{"id": "385", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "Kasteleyn-determinant exact tiling counts (to build)"}
+{"id": "386", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "exact descent-polynomial computation for Coxeter groups (to build)"}
+{"id": "387", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "cubical-polytope census f-vector enumeration (to build)"}
+{"id": "388", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/local-search covering-array construction plus coverage check (to build)"}
+{"id": "389", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Recaman sequence bitset generation to large range (to build)"}
+{"id": "390", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "Ulam-number sieve computation (to build)"}
+{"id": "391", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "greedy progression-free sequence generation / periodicity test (to build)"}
+{"id": "392", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact enumeration plus Berlekamp-Massey generating-function guessing (to build)"}
+{"id": "393", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "exact optimisation over Boolean lattices with biased measures (to build)"}
+{"id": "394", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "matching/flow chain-partition search over small posets (to build)"}
+{"id": "395", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "clique search for maximum intersecting k-subspace families (to build)"}
+{"id": "396", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "heuristic/SAT 4-uniform Ramsey colouring search (to build)"}
+{"id": "397", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/exact-cover Howell design search (to build)"}
+{"id": "398", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none - status audit / desk-watch until a specific unproved refined identity is fixed"}
+{"id": "399", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "Kronecker-coefficient computation via character tables (GAP/Sage) (to build)"}
+{"id": "400", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP maximum partial-transversal search in Latin squares (to build)"}

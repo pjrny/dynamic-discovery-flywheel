@@ -1,0 +1,47 @@
+{
+ "batch": "EA-1",
+ "ERD-01": {
+  "range": "2..2000",
+  "decomposed": 1999,
+  "failures": []
+ },
+ "ERD-31": {
+  "max_sidon_in_[0,n)": {
+   "1": 1,
+   "2": 2,
+   "3": 2,
+   "4": 3,
+   "5": 3,
+   "6": 3,
+   "7": 4,
+   "8": 4,
+   "9": 4,
+   "10": 4,
+   "11": 4,
+   "12": 5,
+   "13": 5,
+   "14": 5,
+   "20": 6,
+   "25": 6,
+   "30": 7,
+   "35": 8,
+   "40": 8,
+   "44": 8
+  },
+  "control": "ILP optimum == exhaustive brute force for all n<=14"
+ },
+ "FIN-22": {
+  "<2,3,3>": {
+   "flattening_bound": 9,
+   "als_rank15": 0.002110670375183315,
+   "als_rank14": 0.23584947314153873,
+   "literature": "rank = 15 over F2 (Hopcroft-Kerr LB + 15-mult algorithm over every field); over Q rank in {14,15} (Blaser LB 14)"
+  }
+ },
+ "FIN-23": {
+  "flattening_bound": 16,
+  "als_rank49": 0.19748487402040904,
+  "als_rank48": 0.2567594913726479,
+  "literature": "47 over F2 (AlphaTensor); <=49 classical over C; rank-48 over Z[i] claimed by AlphaEvolve (Oct 2026, certified per Toledo draft, not peer-reviewed)"
+ }
+}

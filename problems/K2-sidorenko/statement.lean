@@ -1,0 +1,3 @@
+-- PLACEHOLDER. No statement lives here until it has passed the human
+-- statement-fidelity gate (see the statement-fidelity gate in docs/phase2-design.md). Do not treat any
+-- formalisation of K2 — Sidorenko's conjecture as checked until a signed review exists.

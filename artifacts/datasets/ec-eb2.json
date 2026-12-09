@@ -1,0 +1,136 @@
+{
+ "batch": "EB-2",
+ "NT-20": {
+  "searched_primes_le_1e6": 78498,
+  "wieferich_found": [
+   1093,
+   3511
+  ]
+ },
+ "NT-21": {
+  "searched_primes_le_2e5": 17984,
+  "wall_sun_sun_found": []
+ },
+ "NT-15": {
+  "mersenne_prime_exponents_le_127": [
+   2,
+   3,
+   5,
+   7,
+   13,
+   17,
+   19,
+   31,
+   61,
+   89,
+   107,
+   127
+  ]
+ },
+ "NT-40": {
+  "census_n_le_1000": {
+   "terminates": 960,
+   "perfect-cycle": 19,
+   "cycle": 3,
+   "open-at-cap": 17
+  },
+  "open_at_cap_smallest": [
+   276,
+   306,
+   396,
+   552,
+   564,
+   660,
+   696,
+   702,
+   720,
+   780
+  ],
+  "note": "276 must appear open-at-cap (its sequence is famously unresolved)"
+ },
+ "NT-42": {
+  "searched_composites_le_1e6": 921501,
+  "examples_found": []
+ },
+ "NT-65": {
+  "untouchable_count_le_2000": 257,
+  "odd_untouchables_shadow": [
+   5
+  ],
+  "preimage_bound": "m <= 1e6",
+  "first_untouchables": [
+   2,
+   5,
+   52,
+   88,
+   96,
+   120,
+   124,
+   146,
+   162,
+   188,
+   206,
+   210
+  ]
+ },
+ "NT-17": {
+  "odd_perfect_le_1e5": [],
+  "evaluator_control_even_perfects": [
+   6,
+   28,
+   496,
+   8128
+  ],
+  "note": "range shadow only; literature bound is 10^1500 (Ochem-Rao)"
+ },
+ "NT-66": {
+  "giuga_le_1e5": [
+   30,
+   858,
+   1722,
+   66198
+  ]
+ },
+ "NT-33": {
+  "k": 78557,
+  "covering_set": [
+   3,
+   5,
+   7,
+   13,
+   19,
+   37,
+   73
+  ],
+  "period_lcm": 36,
+  "all_residues_covered": true,
+  "covered": 36
+ },
+ "NT-34": {
+  "k": 509203,
+  "covering_set_as_recalled": [
+   3,
+   5,
+   7,
+   13,
+   37,
+   73
+  ],
+  "period_lcm": 36,
+  "all_residues_covered": false,
+  "covered": 33,
+  "completed_covering_set": [
+   3,
+   5,
+   7,
+   13,
+   17,
+   37,
+   73,
+   241
+  ],
+  "completed_period_lcm": 72,
+  "completed_all_covered": true,
+  "completed_covered": 72
+ }
+}

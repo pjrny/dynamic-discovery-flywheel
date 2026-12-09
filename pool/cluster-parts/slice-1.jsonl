@@ -1,0 +1,100 @@
+{"id": "K1", "family": "ALG", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/k1p3_covers.py"}
+{"id": "K2", "family": "GRAPHON", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/k2_detector_fix_w4.py"}
+{"id": "K3", "family": "ENUM", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/k3_compute.py"}
+{"id": "K4", "family": "DP", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/k4_eval.py"}
+{"id": "K5", "family": "ALG", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_k5_transcription.py"}
+{"id": "R1", "family": "DP", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/bench_r1_r3_spots.py"}
+{"id": "R2", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "R3", "family": "ALG", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/bench_r1_r3_spots.py"}
+{"id": "R4", "family": "QEC", "evaluator_status": "exists-in-repo", "evaluator_ref": "bench/R4-qec-threshold"}
+{"id": "R5", "family": "TDA", "evaluator_status": "exists-in-repo", "evaluator_ref": "bench/R5-persistence"}
+{"id": "A1", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "A2", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "A3", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "B1", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "B2", "family": "OTHER", "evaluator_status": "buildable-S", "evaluator_ref": "candidate-scheme verification game is exact by definition but fits no listed family and no evaluator exists in repo"}
+{"id": "B3", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "B4", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "D1", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite combinatorial enumeration evaluator"}
+{"id": "D3", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "D4", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: small-model LOO retraining oracle"}
+{"id": "S1", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "S2", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "S3", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: coherence-metric computation from the paper framework"}
+{"id": "E3", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: spectral/resolvent computation on benchmark systems"}
+{"id": "E4", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "F3", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: sequential-detection simulation evaluator"}
+{"id": "ERD-01", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: unit-fraction search per n"}
+{"id": "ERD-02", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "ERD-03", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "ERD-04", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "ERD-05", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite extremal search / construction records"}
+{"id": "ERD-06", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite-range sum-product growth computation"}
+{"id": "ERD-07", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite counterexample search on small graphs"}
+{"id": "ERD-08", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite-range sum-product growth computation"}
+{"id": "ERD-09", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "ERD-10", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: SAT/search for small point sets"}
+{"id": "ERD-11", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite checks on small graphs"}
+{"id": "ERD-12", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite checks / bound computation on small graphs"}
+{"id": "ERD-13", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite extremal computation for small parameters"}
+{"id": "ERD-14", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: incidence-matrix search / ILP"}
+{"id": "ERD-15", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "ERD-16", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: exact search / ILP for small n"}
+{"id": "ERD-17", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: prime-gap record / primorial construction computation"}
+{"id": "ERD-18", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite group computation for small groups"}
+{"id": "ERD-19", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite covering search / LP relaxation"}
+{"id": "ERD-20", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite configuration computation"}
+{"id": "ERD-21", "family": "DP", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite game search / game-DP on small boards"}
+{"id": "ERD-22", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite dependency-graph computation"}
+{"id": "ERD-23", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite small-doubling case analysis"}
+{"id": "ERD-24", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite extremal hypergraph search"}
+{"id": "ERD-25", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite hypergraph checks"}
+{"id": "ERD-26", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite checks on small graphs"}
+{"id": "ERD-27", "family": "GRAPHON", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/k2_detector_fix_w4.py"}
+{"id": "ERD-28", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "ERD-29", "family": "GRAPHON", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/k2_detector_fix_w4.py"}
+{"id": "ERD-30", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "NT-01", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "NT-02", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "NT-03", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-04", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-05", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-06", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-07", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-08", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-09", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-10", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-11", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "NT-12", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite counting vs predicted constants (statistical evaluator)"}
+{"id": "NT-13", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "NT-14", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-15", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: Lucas-Lehmer search for new exponents"}
+{"id": "NT-16", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "NT-17", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: factor-chain / constraint search"}
+{"id": "NT-18", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: amicable-pair search ranges"}
+{"id": "NT-19", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-20", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: modular search ranges"}
+{"id": "NT-21", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: Fibonacci-entry-point search ranges"}
+{"id": "NT-22", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "NT-23", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: exact abc-triple quality computation / search"}
+{"id": "NT-24", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "NT-25", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: bounded-height integer search"}
+{"id": "NT-26", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "NT-27", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: finite case resolution for small bases/exponents"}
+{"id": "NT-28", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-29", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: primorial-range primality verification"}
+{"id": "NT-30", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-31", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-32", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "NT-33", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: covering-set elimination of remaining k"}
+{"id": "NT-34", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: covering-set elimination of remaining k"}
+{"id": "NT-35", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: Pepin-test / factorisation search for Fermat numbers"}
+{"id": "NT-36", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: class-number / Bernoulli computation ranges"}
+{"id": "NT-37", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "none"}
+{"id": "NT-38", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: class-group statistics computation (statistical evaluator)"}
+{"id": "NT-39", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: Collatz trajectory computation ranges"}
+{"id": "NT-40", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: aliquot-sequence / factorisation computation"}
+{"id": "NT-41", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: totient-multiplicity computation ranges"}
+{"id": "NT-42", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: structured totient search"}
+{"id": "NT-43", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: Ramanujan tau computation ranges"}
+{"id": "NT-44", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "buildable: bounded search for near-misses"}

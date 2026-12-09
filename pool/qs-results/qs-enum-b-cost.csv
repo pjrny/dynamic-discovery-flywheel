@@ -1,0 +1,1 @@
+2026-12-09,QS-ENUM-B,ALL-ENUM-B (60 entries),shared finite-enumeration evaluator artifacts/datasets/qs_enum_b.py: 6 controls + 45 entry checks + 9 EBBI second looks; full run 115s local python,S,0,agent session only; local python stdlib; no external spend

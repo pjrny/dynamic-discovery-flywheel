@@ -1,0 +1,1 @@
+{"date": "2026-12-08", "batch": "B3", "gate": "G0", "q": 0.5, "w": 2, "artefact": "artifacts/gap-probes-b3.md", "reading": "NO-SIGNAL-YET", "notes": "Gap probe: NO log-rank / communication-complexity formalisation found in formal-conjectures (searches: logRank 0 hits; communication hits all unrelated). XL tail now visible at G0; Week-2 posture: defer or re-scope."}

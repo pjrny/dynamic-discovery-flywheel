@@ -1,0 +1,100 @@
+{"id": "NT-45", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "integer-parameter finite-case search"}
+{"id": "NT-46", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "NT-47", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "polynomial search / resultant computation"}
+{"id": "NT-48", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "combinatorial search by length/parity classes"}
+{"id": "NT-49", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "point-counting statistics vs predicted constants"}
+{"id": "NT-50", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "point-counting statistics vs predicted constants"}
+{"id": "NT-51", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "NT-52", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "NT-53", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "rank statistics over twist families (statistical evaluator)"}
+{"id": "NT-54", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "NT-55", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "NT-56", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "NT-57", "family": "OTHER", "evaluator_status": "buildable-S", "evaluator_ref": "explicit-estimate computation for zero-free regions; no listed family fits"}
+{"id": "NT-58", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "sieve computation / admissible-tuple records"}
+{"id": "NT-59", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "NT-60", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "point search on high-rank elliptic-curve families"}
+{"id": "NT-61", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "Tunnell-criterion computation + descent for specific n"}
+{"id": "NT-62", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "NT-63", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "NT-64", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "finite case resolution of integer equation"}
+{"id": "NT-65", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "sigma-computation ranges"}
+{"id": "NT-66", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "finite verification / structured integer search"}
+{"id": "GT-01", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-02", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "finite unit-distance graph search / SAT formulation"}
+{"id": "GT-03", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite-case verification on set families + entropy-bound computation"}
+{"id": "GT-04", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite digraph checks"}
+{"id": "GT-05", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-06", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-07", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-08", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-09", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite counterexample search (orientations)"}
+{"id": "GT-10", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "graph generation + Hamiltonicity check"}
+{"id": "GT-11", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-12", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-13", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-14", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "labelling search on trees"}
+{"id": "GT-15", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "deck computation for small graphs"}
+{"id": "GT-16", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "drawing search / lower-bound computation"}
+{"id": "GT-17", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "drawing search / records"}
+{"id": "GT-18", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-19", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-20", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite verification for fixed runner counts"}
+{"id": "GT-21", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-22", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "Latin-square enumeration / sign computation for small n"}
+{"id": "GT-23", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-24", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-25", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-26", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "finite checks / SAT colouring search"}
+{"id": "GT-27", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite checks on small graphs"}
+{"id": "GT-28", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "cop-number computation on graph families"}
+{"id": "GT-29", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "pebbling-number computation for specific graphs"}
+{"id": "GT-30", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "flag-algebra / finite extremal computation"}
+{"id": "GT-31", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite corner-free set search / density records"}
+{"id": "GT-32", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite density computation for small parameters"}
+{"id": "GT-33", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "sampling/localisation computation on benchmark bodies"}
+{"id": "GT-34", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "lattice computation in fixed dimension"}
+{"id": "GT-35", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-36", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-37", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-38", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "GT-39", "family": "OTHER", "evaluator_status": "buildable-S", "evaluator_ref": "volume-product computation on symmetric convex bodies; no listed family fits"}
+{"id": "GT-40", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite extremal constructions"}
+{"id": "FIN-01", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT / colouring search"}
+{"id": "FIN-02", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "construction search"}
+{"id": "FIN-03", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT / construction search per value"}
+{"id": "FIN-04", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "colouring search"}
+{"id": "FIN-05", "family": "OPT", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_fin05_solver.py"}
+{"id": "FIN-06", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT / partition search"}
+{"id": "FIN-07", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "construction search (Williamson / Goethals-Seberry)"}
+{"id": "FIN-08", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "incidence-matrix search"}
+{"id": "FIN-09", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "incidence search per parameter set"}
+{"id": "FIN-10", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "exact-cover search per n"}
+{"id": "FIN-11", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "FIN-12", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "LP/SDP bounds + configuration search"}
+{"id": "FIN-13", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "LP/SDP bound computation"}
+{"id": "FIN-14", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "lattice enumeration / theta-series computation"}
+{"id": "FIN-15", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "spectral bound computation + configuration search"}
+{"id": "FIN-16", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "SDP bounds + search"}
+{"id": "FIN-17", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "code construction search + LP bounds"}
+{"id": "FIN-18", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP search per dimension"}
+{"id": "FIN-19", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "exact enumeration / ILP per q"}
+{"id": "FIN-20", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "FIN-21", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "graph search per pair"}
+{"id": "FIN-22", "family": "ALG", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_k5_transcription.py"}
+{"id": "FIN-23", "family": "ALG", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_k5_transcription.py"}
+{"id": "FIN-24", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "border-rank computation / degeneration search"}
+{"id": "FIN-25", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "spectral-point computation per tensor"}
+{"id": "FIN-26", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "finite rank-perturbation checks per candidate family"}
+{"id": "FIN-27", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT encoding"}
+{"id": "FIN-28", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "backtracking search with symmetry breaking"}
+{"id": "FIN-29", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "backtracking search"}
+{"id": "FIN-30", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "symmetry-reduced enumeration"}
+{"id": "FIN-31", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "exact search per n"}
+{"id": "FIN-32", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "machine simulation / decider pipeline"}
+{"id": "FIN-33", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "constraint search per parameter set"}
+{"id": "FIN-34", "family": "SIEVE", "evaluator_status": "buildable-S", "evaluator_ref": "finite verification per selected OEIS conjecture"}
+{"id": "FIN-35", "family": "SIEVE", "evaluator_status": "exists-in-repo", "evaluator_ref": "artifacts/datasets/ec_sieve.py"}
+{"id": "FIN-36", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "construction verification (number-field constructions)"}
+{"id": "AN-01", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}
+{"id": "AN-02", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch"}

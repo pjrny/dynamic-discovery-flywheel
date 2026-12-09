@@ -1,0 +1,8 @@
+{
+ "entry": "FIN-05",
+ "solver": "numpy min-conflicts (standalone)",
+ "colouring_found": false,
+ "violated_APs_exact_recount": 1,
+ "steps": 100000,
+ "colouring": null
+}

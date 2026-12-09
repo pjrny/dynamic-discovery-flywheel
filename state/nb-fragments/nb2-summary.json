@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-09",
+ "batch": "NB-2",
+ "controls": {
+  "n": 14,
+  "passed": 14,
+  "false_disagreements": 0,
+  "precision": 1.0,
+  "false_flag_rate": 0.0,
+  "cases": [
+   {
+    "name": "C-S1 unitary-perfect<=2e5",
+    "pass": true,
+    "detail": "primary=[6, 60, 90, 87360] secondary=[6, 60, 90, 87360] known=[6, 60, 90, 87360]"
+   },
+   {
+    "name": "C-S2 wilson<=5000",
+    "pass": true,
+    "detail": "primary=[5, 13, 563] secondary=[5, 13, 563] known=[5, 13, 563]"
+   },
+   {
+    "name": "C-S3 pi(1e6)",
+    "pass": true,
+    "detail": "primary=78498 secondary=78498 known=78498"
+   },
+   {
+    "name": "C-O1 ex(5,K4^(3))",
+    "pass": true,
+    "detail": "primary=7 secondary=7 known=7"
+   },
+   {
+    "name": "C-O2 487 grid 5x5 max",
+    "pass": true,
+    "detail": "primary=4 secondary=4 known=4"
+   },
+   {
+    "name": "C-O3 487 grid 6x6 max",
+    "pass": true,
+    "detail": "primary=4 secondary=4 known=4"
+   },
+   {
+    "name": "C-E1 distinct-subset-sums n<=5",
+    "pass": true,
+    "detail": "primary={1: (True, None), 2: (True, False), 3: (True, False), 4: (True, False), 5: (True, False)} secondary={1: (True, None), 2: (True, False), 3: (True, False), 4: (True, False), 5: (True, False)} known={1: (True, None), 2: (True, False), 3: (True, False), 4: (True, False), 5: (True, False)}"
+   },
+   {
+    "name": "C-A1 (I,F6) overlap",
+    "pass": true,
+    "detail": "primary=1/6 secondary=0.166666666667 known=1/6"
+   },
+   {
+    "name": "C-G1 ES(4) witness no-convex-quad",
+    "pass": true,
+    "detail": "primary=False secondary=False known=False"
+   },
+   {
+    "name": "C-N1 lehmer<=1e6",
+    "pass": true,
+    "detail": "primary=[] secondary=[] known=[]"
+   },
+   {
+    "name": "C-X1 euler-bricks<=2000",
+    "pass": true,
+    "detail": "primary=(23, 0) secondary=(23, 0) known=(23, 0)"
+   },
+   {
+    "name": "C-L1 linnik q<=300",
+    "pass": true,
+    "detail": "primary=([1.8295, 5, 4, 19], 27397) secondary=([1.8295, 5, 4, 19], 27397) known=([1.8295, 5, 4, 19], 27397)"
+   },
+   {
+    "name": "C-W1 waring n<=20000",
+    "pass": true,
+    "detail": "primary=(37, 223) secondary=(37, 223) known=(37, 223)"
+   },
+   {
+    "name": "C-M1 erdos-moser m<=500",
+    "pass": true,
+    "detail": "primary=None secondary=None known=None"
+   }
+  ]
+ },
+ "live": {
+  "n": 13,
+  "disagreements": 1,
+  "escalations": 0,
+  "precision": 0.9231,
+  "entries": [
+   {
+    "entry": "487",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary ILP 7x7 max=4 witness=[(3, 2), (3, 6), (6, 2), (6, 6)]; secondary DFS 5-set exists=False (nodes=524); witness exactly valid=True"
+   },
+   {
+    "entry": "ERD-10",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary SA witness [(8, 4), (0, 1), (2, 6), (1, 10), (9, 0), (2, 5), (10, 10), (8, 2)]; secondary Jarvis-hull check: no convex pentagon=True, general position=True"
+   },
+   {
+    "entry": "EX-01",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary partner-method (69, 0); secondary Euclid-formula (69, 0); third-method QS-direct (69, 0)"
+   },
+   {
+    "entry": "NT-42",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary numpy phi-sieve []; secondary linear-sieve phi []"
+   },
+   {
+    "entry": "NT-60",
+    "agree": false,
+    "escalated": false,
+    "detail": "primary counts (2, 3, 5); secondary Fraction-search counts (2, 3, 5)"
+   },
+   {
+    "entry": "QI-04",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary exact (I,F6) unbiased + annealing best 0.4931; secondary numpy overlap 0.408248290464 (target 0.408248290464); EC1 annealing best 0.4871; both searches above threshold (no 3rd basis)"
+   },
+   {
+    "entry": "325",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary spf-sieve [6, 60, 90, 87360]; secondary linear-sieve spf [6, 60, 90, 87360]"
+   },
+   {
+    "entry": "326",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary incremental None; secondary direct-accumulate None"
+   },
+   {
+    "entry": "337",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary [1.8295, 5, 4, 19] classes=304191; secondary [1.8295, 5, 4, 19] classes=304191; argmax triple trial-checked=True"
+   },
+   {
+    "entry": "353",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary bitmask ex(6)=14; secondary ILP ex(6)=14"
+   },
+   {
+    "entry": "330",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary n-outer DP (37, 223); secondary coin-outer DP (37, 223); QS anchor (37, 223)"
+   },
+   {
+    "entry": "348",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary smallest-root table == secondary largest-root table: True; values in QS range [0.77, 1.33] band: True; max=1.329 min=0.773"
+   },
+   {
+    "entry": "358",
+    "agree": true,
+    "escalated": false,
+    "detail": "primary DFS {1: (True, None), 2: (True, False), 3: (True, False), 4: (True, False), 5: (True, False)}; secondary brute-force {1: (True, None), 2: (True, False), 3: (True, False), 4: (True, False), 5: (True, False)}"
+   }
+  ]
+ },
+ "auroc": null,
+ "auroc_note": "undefined: single-class outcomes (every computation proved correct on escalation; no incorrect outcome exists to rank) \u2014 same precedent as meta-metric section 1",
+ "not_applicable": [
+  "495",
+  "335"
+ ],
+ "non_flat_readings": []
+}

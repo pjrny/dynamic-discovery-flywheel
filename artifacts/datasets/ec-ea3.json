@@ -1,0 +1,191 @@
+{
+ "batch": "EA-3",
+ "NT-23": {
+  "top_triples_c_le_5000": [
+   [
+    1.567887264400461,
+    1,
+    4374,
+    4375
+   ],
+   [
+    1.4556731001773688,
+    1,
+    2400,
+    2401
+   ],
+   [
+    1.4265653296335434,
+    3,
+    125,
+    128
+   ],
+   [
+    1.3607226485800983,
+    625,
+    2048,
+    2673
+   ],
+   [
+    1.3175706029138485,
+    1,
+    512,
+    513
+   ]
+  ],
+  "reyssat_control_quality": 1.6299116841270482
+ },
+ "NT-28": {
+  "odd_checked": 49997,
+  "failures": []
+ },
+ "NT-29": {
+  "primorials": [
+   2,
+   6,
+   30,
+   210,
+   2310,
+   30030,
+   510510
+  ],
+  "fortunate_numbers": [
+   3,
+   5,
+   7,
+   13,
+   23,
+   17,
+   19
+  ]
+ },
+ "NT-30": {
+  "runs_checked": 17983,
+  "max_run_length": 85,
+  "failures": 0
+ },
+ "NT-31": {
+  "rows_computed": 4000,
+  "all_first_elements_1": true
+ },
+ "NT-39": {
+  "verified_up_to": 1000000,
+  "unresolved": 0,
+  "max_steps": 524,
+  "argmax": 837799
+ },
+ "NT-41": {
+  "values_le_1e5_with_exactly_one_preimage_in_n_le_2e6": 0,
+  "values_not_in_image": 79746,
+  "control_phi1_multiplicity": 2,
+  "note": "corrected: the first delivered run sliced phi[2:] and reported m=1 as a unique-preimage value; with n=1 included (phi(1)=1) its multiplicity is 2 ({1,2}) and NO value <= 1e5 has exactly one preimage in range. Finite shadow: a unique preimage > 2e6 would be missed; literature verification is far beyond this range"
+ },
+ "FIN-01": {
+  "control": "Paley-17 2-colouring of K17: monochromatic K4 count",
+  "mono_K4": 0,
+  "implies": "R(4,4) >= 18 (known: = 18)",
+  "entry_target": "R(5,5) in [43,48] - SAT-scale, desk status only at S cost"
+ },
+ "FIN-05": {
+  "shadow": "2-colouring of [1..177] with no monochromatic 5-term AP (W(2,5)=178 boundary)",
+  "found_zero_energy": false,
+  "best_violated_APs": 1,
+  "total_APs": 3885,
+  "solver_history": "batch SA stalled at 83 violated APs (verified run); numpy min-conflicts standalone (artifacts/datasets/ec_fin05_solver.py) reached exactly 1 violated AP on two seeds, never 0 - the extremal colouring is NOT certified by this cycle",
+  "entry_target": "W(2,7)=370, W(2,8)=582 known by SAT (hours of solver time) - desk status"
+ },
+ "FIN-35": {
+  "max_gap_below_1e6": [
+   114,
+   492113
+  ],
+  "max_gap_below_1e7": [
+   154,
+   4652353
+  ],
+  "first_occurrence_table_even_gaps_le_154": {
+   "2": 3,
+   "4": 7,
+   "6": 23,
+   "8": 89,
+   "10": 139,
+   "12": 199,
+   "14": 113,
+   "16": 1831,
+   "18": 523,
+   "20": 887,
+   "22": 1129,
+   "24": 1669,
+   "26": 2477,
+   "28": 2971,
+   "30": 4297,
+   "32": 5591,
+   "34": 1327,
+   "36": 9551,
+   "38": 30593,
+   "40": 19333,
+   "42": 16141,
+   "44": 15683,
+   "46": 81463,
+   "48": 28229,
+   "50": 31907,
+   "52": 19609,
+   "54": 35617,
+   "56": 82073,
+   "58": 44293,
+   "60": 43331,
+   "62": 34061,
+   "64": 89689,
+   "66": 162143,
+   "68": 134513,
+   "70": 173359,
+   "72": 31397,
+   "74": 404597,
+   "76": 212701,
+   "78": 188029,
+   "80": 542603,
+   "82": 265621,
+   "84": 461717,
+   "86": 155921,
+   "88": 544279,
+   "90": 404851,
+   "92": 927869,
+   "94": 1100977,
+   "96": 360653,
+   "98": 604073,
+   "100": 396733,
+   "102": 1444309,
+   "104": 1388483,
+   "106": 1098847,
+   "108": 2238823,
+   "110": 1468277,
+   "112": 370261,
+   "114": 492113,
+   "116": 5845193,
+   "118": 1349533,
+   "120": 1895359,
+   "122": 3117299,
+   "124": 6752623,
+   "126": 1671781,
+   "128": 3851459,
+   "130": 5518687,
+   "132": 1357201,
+   "134": 6958667,
+   "136": 6371401,
+   "138": 3826019,
+   "140": 7621259,
+   "146": 6034247,
+   "148": 2010733,
+   "152": 8421251,
+   "154": 4652353
+  }
+ },
+ "LV-07": {
+  "same_computation_as": "FIN-35",
+  "max_gap_below_1e7": [
+   154,
+   4652353
+  ],
+  "note": "live-table watch entry; values match the maintained prime-gap tables at this scale"
+ }
+}

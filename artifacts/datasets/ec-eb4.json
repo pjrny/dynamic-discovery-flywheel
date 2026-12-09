@@ -1,0 +1,273 @@
+{
+ "batch": "EB-4",
+ "ERD-16": {
+  "50": {
+   "F_incumbent": 9,
+   "optimal_proven": false,
+   "F_over_sqrt_n": 1.2727922061357855,
+   "note": "incumbent is an explicitly verified Sidon set (lower bound on F(n)); optimality only where proven"
+  },
+  "60": {
+   "F_incumbent": 9,
+   "optimal_proven": false,
+   "F_over_sqrt_n": 1.161895003862225,
+   "note": "incumbent is an explicitly verified Sidon set (lower bound on F(n)); optimality only where proven"
+  },
+  "70": {
+   "F_incumbent": 10,
+   "optimal_proven": false,
+   "F_over_sqrt_n": 1.1952286093343936,
+   "note": "incumbent is an explicitly verified Sidon set (lower bound on F(n)); optimality only where proven"
+  },
+  "80": {
+   "F_incumbent": 10,
+   "optimal_proven": false,
+   "F_over_sqrt_n": 1.118033988749895,
+   "note": "incumbent is an explicitly verified Sidon set (lower bound on F(n)); optimality only where proven"
+  },
+  "90": {
+   "F_incumbent": 10,
+   "optimal_proven": false,
+   "F_over_sqrt_n": 1.0540925533894598,
+   "note": "incumbent is an explicitly verified Sidon set (lower bound on F(n)); optimality only where proven"
+  },
+  "100": {
+   "F_incumbent": 11,
+   "optimal_proven": false,
+   "F_over_sqrt_n": 1.1,
+   "note": "incumbent is an explicitly verified Sidon set (lower bound on F(n)); optimality only where proven"
+  }
+ },
+ "FIN-18": {
+  "cap(4)": {
+   "ilp_incumbent": 20,
+   "known": 20,
+   "optimal": false,
+   "lines": 1080,
+   "cap_set_points": [
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     2,
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     1,
+     0
+    ],
+    [
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     2,
+     1
+    ],
+    [
+     2,
+     0,
+     2,
+     2
+    ],
+    [
+     2,
+     1,
+     1,
+     0
+    ],
+    [
+     2,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     2,
+     2
+    ],
+    [
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     2,
+     1
+    ]
+   ]
+  },
+  "cap(5)": {
+   "ilp_incumbent": 39,
+   "known": 45,
+   "optimal": false,
+   "lines": 9801
+  },
+  "cap(6)": {
+   "ilp_incumbent": 66,
+   "known": 112,
+   "optimal": false,
+   "mip_gap": 6.257575757575751,
+   "lines": 88452
+  }
+ },
+ "ERD-14": {
+  "z(3,3;2,2)": 6,
+  "z(3,4;2,2)": 7,
+  "z(4,4;2,2)": 9,
+  "z(4,5;2,2)": 10,
+  "z(5,5;2,2)": 12,
+  "z(5,6;2,2)": 14,
+  "z(6,6;2,2)": 16
+ },
+ "ERD-10": {
+  "ES(4)_lower_witness": "4 points, no convex quadrilateral (verified)",
+  "ES(4)_random_5sets_with_convex_quad": "3000/3000",
+  "ES(5)_lower_witness_8pts_no_convex_pentagon": null,
+  "empty_pentagon_lower_witness_9pts": null
+ },
+ "ERD-16-certified-sets": {
+  "50": [
+   0,
+   2,
+   5,
+   13,
+   17,
+   31,
+   40,
+   41,
+   47
+  ],
+  "60": [
+   2,
+   4,
+   7,
+   13,
+   32,
+   36,
+   48,
+   49,
+   56
+  ],
+  "70": [
+   0,
+   1,
+   6,
+   8,
+   17,
+   31,
+   41,
+   44,
+   59,
+   63
+  ],
+  "80": [
+   3,
+   6,
+   12,
+   13,
+   17,
+   35,
+   43,
+   59,
+   76,
+   78
+  ],
+  "90": [
+   7,
+   12,
+   13,
+   15,
+   30,
+   34,
+   44,
+   64,
+   77,
+   89
+  ],
+  "100": [
+   2,
+   16,
+   17,
+   20,
+   36,
+   62,
+   69,
+   86,
+   91,
+   97,
+   99
+  ],
+  "note": "explicit Sidon sets (greedy construction) certifying the ILP incumbent sizes; each verified exactly (all pairwise sums distinct)"
+ }
+}

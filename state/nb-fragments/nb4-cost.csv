@@ -1,0 +1,2 @@
+date,batch,path,function,class,actual_usd,notes
+2026-12-09,NB-4,K4-P1,DSL transcription + re-parameterisation re-scoring (harness/nb4_k4_dsl.py),S,0,agent session only; deterministic exhaustive runs (3279 + 21844 seqs); no external spend; no evolution/search run

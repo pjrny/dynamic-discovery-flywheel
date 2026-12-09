@@ -1,0 +1,204 @@
+# beliefs.toml — GENERATED VIEW by harness/belief_updater.py from the append-only logs.
+# Never hand-edit. Priors: phase2-design §2.2. lambda = 0.3 [PARAM].
+# Thresholds (addendum §3.1): kill < 0.05, park 0.05-0.25, signal-probe >= 0.30,
+# promote >= 0.45 or CONFIRMED PEAKING at any score.
+
+[fertility.K1]
+alpha = 3.80
+beta = 9.20
+mean = 0.292
+
+[fertility.K2]
+alpha = 5.10
+beta = 9.10
+mean = 0.359
+
+[fertility.K3]
+alpha = 5.30
+beta = 8.90
+mean = 0.373
+
+[fertility.K4]
+alpha = 4.85
+beta = 9.65
+mean = 0.334
+
+[fertility.K5]
+alpha = 6.50
+beta = 9.20
+mean = 0.414
+
+[paths.K1-P1]
+alpha = 5.00
+beta = 9.00
+mean = 0.357
+score = 0.338
+status = "G0 run (EC-K1)"
+
+[paths.K1-P2]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.292
+status = "G0 run (B3)"
+
+[paths.K1-P3]
+alpha = 2.50
+beta = 9.50
+mean = 0.208
+score = 0.234
+status = "G0 run (W2-B3)"
+
+[paths.K1-P4]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.350
+status = "G0 run (B3)"
+
+[paths.K1-P5]
+alpha = 1.00
+beta = 9.00
+mean = 0.100
+score = 0.158
+status = "seeded"
+
+[paths.K2-P1]
+alpha = 4.50
+beta = 8.50
+mean = 0.346
+score = 0.350
+status = "G0 run (W3-B4)"
+
+[paths.K2-P2]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.283
+status = "G0 run (B2)"
+
+[paths.K2-P3]
+alpha = 9.00
+beta = 8.00
+mean = 0.529
+score = 0.478
+status = "G0 run (W2-B1)"
+
+[paths.K2-P4]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.370
+status = "G0 run (W2-B3)"
+
+[paths.K2-P5]
+alpha = 1.00
+beta = 9.00
+mean = 0.100
+score = 0.178
+status = "seeded"
+
+[paths.K3-P1]
+alpha = 8.50
+beta = 8.50
+mean = 0.500
+score = 0.462
+status = "G0 run (W2-B2)"
+
+[paths.K3-P2]
+alpha = 4.50
+beta = 8.50
+mean = 0.346
+score = 0.354
+status = "G0 run (W2-B2)"
+
+[paths.K3-P3]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.287
+status = "G0 run (W2-B2)"
+
+[paths.K3-P4]
+alpha = 3.50
+beta = 6.50
+mean = 0.350
+score = 0.357
+status = "seeded"
+
+[paths.K3-P5]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.316
+status = "G0 run (W3-B5)"
+
+[paths.K4-P1]
+alpha = 8.50
+beta = 10.50
+mean = 0.447
+score = 0.414
+status = "G0 run (NB-4)"
+
+[paths.K4-P2]
+alpha = 3.50
+beta = 8.50
+mean = 0.292
+score = 0.305
+status = "G0 run (W2-B4)"
+
+[paths.K4-P3]
+alpha = 3.00
+beta = 9.00
+mean = 0.250
+score = 0.275
+status = "G0 run (W2-B4)"
+
+[paths.K4-P4]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.363
+status = "G0 run (B3)"
+
+[paths.K4-P5]
+alpha = 1.00
+beta = 9.00
+mean = 0.100
+score = 0.170
+status = "seeded"
+
+[paths.K5-P1]
+alpha = 12.50
+beta = 10.50
+mean = 0.543
+score = 0.505
+status = "G0 run (EC-K5)"
+
+[paths.K5-P2]
+alpha = 5.00
+beta = 7.00
+mean = 0.417
+score = 0.416
+status = "G0 run (W2-B4)"
+
+[paths.K5-P3]
+alpha = 4.50
+beta = 7.50
+mean = 0.375
+score = 0.387
+status = "G0 run (B1)"
+
+[paths.K5-P4]
+alpha = 4.00
+beta = 8.00
+mean = 0.333
+score = 0.358
+status = "G0 run (W2-B4)"
+
+[paths.K5-P5]
+alpha = 1.00
+beta = 9.00
+mean = 0.100
+score = 0.194
+status = "seeded"

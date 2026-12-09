@@ -1,0 +1,2954 @@
+[
+ {
+  "id": "ERD-27",
+  "priority": 12.5,
+  "leap": 4,
+  "cheapness": 3.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-29",
+  "priority": 12.5,
+  "leap": 4,
+  "cheapness": 3.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "K1",
+  "priority": 12.5,
+  "leap": 4,
+  "cheapness": 3.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": false
+ },
+ {
+  "id": "K4",
+  "priority": 12.5,
+  "leap": 4,
+  "cheapness": 3.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": false
+ },
+ {
+  "id": "LV-08",
+  "priority": 12.5,
+  "leap": 4,
+  "cheapness": 3.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "LV-10",
+  "priority": 12.5,
+  "leap": 4,
+  "cheapness": 3.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-20",
+  "priority": 10.5,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "R4",
+  "priority": 10.5,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "R5",
+  "priority": 10.5,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "361",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "400",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "401",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "407",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "449",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "486",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "496",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "551",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-02",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-15",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-26",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-15",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-17",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-40",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-47",
+  "priority": 10.0,
+  "leap": 4,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "D1",
+  "priority": 8.5,
+  "leap": 4,
+  "cheapness": 2.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "D4",
+  "priority": 8.5,
+  "leap": 4,
+  "cheapness": 2.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "E3",
+  "priority": 8.5,
+  "leap": 4,
+  "cheapness": 2.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "F3",
+  "priority": 8.5,
+  "leap": 4,
+  "cheapness": 2.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "FIN-18",
+  "priority": 8.0,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "PH-01",
+  "priority": 8.0,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "438",
+  "priority": 7.7,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "549",
+  "priority": 7.7,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "AN-09",
+  "priority": 7.7,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "AN-21",
+  "priority": 7.7,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-03",
+  "priority": 7.7,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-33",
+  "priority": 7.7,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "LV-06",
+  "priority": 7.7,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "357",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "381",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "396",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "405",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "485",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "487",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "495",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "ERD-10",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "EX-01",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-42",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-60",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "QI-04",
+  "priority": 7.5,
+  "leap": 3,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "325",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "326",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "330",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "335",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "337",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "348",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "353",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "358",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "373",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "376",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "390",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "404",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "406",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "411",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "412",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "414",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "415",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "416",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "417",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "420",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "421",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "422",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "423",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "427",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "432",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "435",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "441",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "442",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "443",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "448",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "465",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "481",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "504",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "506",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "516",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "532",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "545",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "559",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "579",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "585",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "594",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "AN-14",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "AN-20",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-05",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-06",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-07",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-08",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-12",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-13",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-17",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-19",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-20",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-24",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-09",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-16",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-17",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-22",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-28",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-29",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-30",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-31",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-32",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-34",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-39",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-41",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-42",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-44",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-45",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "LV-04",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-18",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-21",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-25",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-35",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-36",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-38",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-43",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-44",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-57",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-58",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "QI-06",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "QI-09",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "TP-03",
+  "priority": 7.2,
+  "leap": 4,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "301",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "439",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "494",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "500",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "509",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "518",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "544",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "597",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "600",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "B2",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "LV-01",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": false
+ },
+ {
+  "id": "LV-09",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": false
+ },
+ {
+  "id": "PH-05",
+  "priority": 6.5,
+  "leap": 3,
+  "cheapness": 2.0,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "R1",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": false
+ },
+ {
+  "id": "R3",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": false
+ },
+ {
+  "id": "S3",
+  "priority": 6.5,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "310",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "311",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "315",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "320",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "331",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "346",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "351",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "352",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "356",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "371",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "372",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "378",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "379",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "380",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "386",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "389",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "393",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "399",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "402",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "410",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "433",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "450",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "478",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "479",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "482",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "483",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "484",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "490",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "492",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "510",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "512",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "513",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "514",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "515",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "520",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "523",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "526",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "530",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "538",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "546",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "552",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "554",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "555",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "556",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "557",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "560",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "561",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "562",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "580",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "588",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-11",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-23",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-25",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "ERD-26",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "EX-09",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": false
+ },
+ {
+  "id": "GT-04",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-10",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-20",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-27",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "GT-40",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-12",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-32",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-49",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-50",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "NT-53",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "QI-05",
+  "priority": 6.0,
+  "leap": 4,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D3",
+  "swept": true
+ },
+ {
+  "id": "431",
+  "priority": 5.9,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "493",
+  "priority": 5.9,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "ERD-16",
+  "priority": 5.9,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "FIN-13",
+  "priority": 5.9,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "FIN-24",
+  "priority": 5.9,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "FIN-25",
+  "priority": 5.9,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "PH-06",
+  "priority": 5.9,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "345",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "362",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "374",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "394",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "395",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "452",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "453",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "462",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "476",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "491",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "499",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "528",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "531",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "535",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "582",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "ERD-14",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "ERD-18",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "ERD-21",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "ERD-22",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "ERD-32",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "ERD-33",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "FIN-14",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "GT-14",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "GT-46",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-33",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-48",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-61",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-65",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-66",
+  "priority": 5.4,
+  "leap": 3,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "334",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D4",
+  "swept": true
+ },
+ {
+  "id": "370",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "397",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "598",
+  "priority": 5.0,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "EX-02",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "EX-07",
+  "priority": 5.0,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "FIN-03",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-06",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-27",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-28",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-29",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "GT-47",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "GT-48",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "GT-49",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "PH-02",
+  "priority": 5.0,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "TP-09",
+  "priority": 5.0,
+  "leap": 2,
+  "cheapness": 2.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "323",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "375",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "385",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "391",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "469",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "475",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "477",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "563",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "572",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "581",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "589",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "593",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "EX-08",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "FIN-26",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "FIN-34",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "FIN-36",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-27",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-34",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-45",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "NT-64",
+  "priority": 4.5,
+  "leap": 3,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D2",
+  "swept": true
+ },
+ {
+  "id": "548",
+  "priority": 4.1,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D4",
+  "swept": true
+ },
+ {
+  "id": "FIN-17",
+  "priority": 4.1,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.5,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "303",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D4",
+  "swept": true
+ },
+ {
+  "id": "340",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D4",
+  "swept": true
+ },
+ {
+  "id": "384",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "454",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "455",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "456",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "457",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "458",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "459",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "460",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "497",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "529",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-02",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-04",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-07",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-08",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-09",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-10",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-12",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-15",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-16",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-21",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-31",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-33",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "LV-05",
+  "priority": 3.6,
+  "leap": 2,
+  "cheapness": 1.8,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "489",
+  "priority": 3.5,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "547",
+  "priority": 3.5,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D4",
+  "swept": true
+ },
+ {
+  "id": "CS-05",
+  "priority": 3.5,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D4",
+  "swept": false
+ },
+ {
+  "id": "CS-06",
+  "priority": 3.5,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D4",
+  "swept": false
+ },
+ {
+  "id": "EX-04",
+  "priority": 3.5,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.5,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "383",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "468",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D4",
+  "swept": true
+ },
+ {
+  "id": "488",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "498",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "EX-03",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "EX-05",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "EX-06",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-19",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-30",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "FIN-32",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ },
+ {
+  "id": "GT-43",
+  "priority": 3.0,
+  "leap": 2,
+  "cheapness": 1.5,
+  "sector_bonus": 0.0,
+  "difficulty": "D1",
+  "swept": true
+ }
+]

@@ -1,0 +1,36 @@
+{
+ "batch": "EB-6",
+ "desk_scoping": {
+  "PH-01": "3D Ising bootstrap: evaluator = SDPB semidefinite feasibility (navigator). SDPB absent in this environment (no binary, no SDP solver chain). First computation when unblocked: reproduce the (Delta_sigma, Delta_epsilon) island at low navigator resolution. Scoped only.",
+  "PH-02": "3D O(N) bootstrap: same SDPB blocker as PH-01, per-target. Scoped only.",
+  "EX-07": "Gross-Neveu bootstrap: same SDPB blocker. Scoped only.",
+  "B2": "Quantum money / lightning from LWE: construction-side entry; the verification game is exact by definition, so the finite shadow is a scheme-specification audit against the LWE hardness anchor - a literature task, not a computation available at S cost in this environment. Scoped only.",
+  "S3": "Narrative-coherence entropy conjectures: the metric is computable from the paper's framework, but validation needs human-correspondence data (empirical), absent here. Scoped only.",
+  "PH-05": "Synthesisability audit: needs a synthesis-outcomes database (retrospective labels), absent here. Evaluator spec: join computed stability labels to synthesis outcomes, measure precision/recall of the stability label. Scoped only.",
+  "PH-06": "GNoME-scale stability re-verification: needs DFT recomputation infrastructure (functional variation), absent here. Scoped only."
+ },
+ "QI-04": {
+  "pair_I_F6_max_overlap": 0.40824829046386313,
+  "target": 0.4082482904638631,
+  "third_basis_search": {
+   "method": "random-unitary annealing vs (I, F6), 3000 steps",
+   "best_max_overlap_achieved": 0.4870519840569668,
+   "unbiased_threshold": 0.4082482904638631,
+   "note": "known: MUB triples exist in d=6 (tabulated constructions); complete set of 7 unknown. The annealing frontier is a search reading, not a verification of the tabulated triple"
+  }
+ },
+ "R4": {
+  "code": "[[5,1,3]] perfect code, state-vector simulation (own implementation)",
+  "rows": {
+   "p=0.02": {
+    "logical_fail_iid": 0.0,
+    "logical_fail_burst": 0.025
+   },
+   "p=0.05": {
+    "logical_fail_iid": 0.01,
+    "logical_fail_burst": 0.065
+   }
+  },
+  "reading": "correlated bursts defeat weight-1 recovery more than iid noise at comparable marginal rates - the bench problem's finite shadow"
+ }
+}

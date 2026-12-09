@@ -1,0 +1,16 @@
+{"entry": "GT-30", "verdict": "PARK", "q": 0.25, "note": "exact shadow vacuous for n<=6 (Fano needs 7 points); real evaluator is flag-algebra SDP, no solver locally"}
+{"entry": "FIN-12", "verdict": "CONTINUE", "q": 0.25, "note": "icosahedron LB 12 exact + Delsarte LP bound 13.244 ran; configuration-search/LP path alive, dims 5-7 await SDP"}
+{"entry": "FIN-13", "verdict": "PARK", "q": 0.25, "note": "dims 5-7 bounds are Cohn-Elkies LP/SDP; only dim-2 hex-density shadow (0.9069) available locally"}
+{"entry": "FIN-16", "verdict": "CONTINUE", "q": 0.25, "note": "pentagon two-distance set (size 5, distances {1.176,1.902}) exact; search side alive, SDP bound side absent"}
+{"entry": "QI-09", "verdict": "PARK", "q": 0.25, "note": "robustness bounds are per-protocol SDPs; only CHSH shadow ran (classical 2 exact, quantum 2sqrt2)"}
+{"entry": "LV-05", "verdict": "CONTINUE", "q": 0.25, "note": "greedy dim-12 spherical-code witness 120 (valid LB, far from frontier); search side alive, SDP bound side absent"}
+{"entry": "GT-41", "verdict": "CONTINUE", "q": 0.25, "note": "exact alpha(C7)=3, alpha(C7 strong-sq)=10 -> theta in [3.162,3.5], consistent with known (3.3176,3.3272); exact powers path alive"}
+{"entry": "GT-44", "verdict": "PARK", "q": 0.25, "note": "only bipartite Zarankiewicz shadow exact (z33=6, z44=9); K_{3,3,3} frontier is flag-algebra SDP, absent"}
+{"entry": "420", "verdict": "CONTINUE", "q": 0.25, "note": "exact min triangles: n=5,e=7 -> 2; n=6,e=10 -> 3; enumeration path alive at small n"}
+{"entry": "421", "verdict": "PARK", "q": 0.25, "note": "C4-free affine-plane incidence witness ex(21,Q8)>=36 exact; correct order needs flag/SDP bounds, absent"}
+{"entry": "497", "verdict": "CONTINUE", "q": 0.25, "note": "A(circle,60deg)=6 exact, octahedron LB 6, Delsarte LP 13.244; LP/table path alive, Schrijver SDP absent"}
+{"entry": "598", "verdict": "PARK", "q": 0.25, "note": "Wootters EoF exact single-copy curve (p=1 -> 1.0); cost is regularised, SDP lower-bound side absent"}
+{"entry": "599", "verdict": "CONTINUE", "q": 0.25, "note": "classical I3322 max 0 exact (64 strategies); quantum LB 0.250 from below vs known max 0.250875; NPA upper side absent"}
+{"entry": "PH-01", "verdict": "PRIOR", "q": 0.25, "note": "already scored in pool/results.jsonl (EB-6, q=0.25 FLAT, SDPB absent)"}
+{"entry": "PH-02", "verdict": "PRIOR", "q": 0.25, "note": "already scored in pool/results.jsonl (EB-6, q=0.25 FLAT, SDPB absent)"}
+{"entry": "EX-07", "verdict": "PRIOR", "q": 0.25, "note": "already scored in pool/results.jsonl (EB-6, q=0.25 FLAT, SDPB absent)"}

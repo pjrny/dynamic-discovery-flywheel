@@ -1,0 +1,36 @@
+{
+ "batch": "EC-K1",
+ "p1_extension": [
+  {
+   "function": "EQ",
+   "n": 4,
+   "size": 16,
+   "rank": 16,
+   "distinct_rows": 16,
+   "fooling_set_size_greedy": 16
+  },
+  {
+   "function": "IP",
+   "n": 4,
+   "size": 16,
+   "rank": 15,
+   "distinct_rows": 16,
+   "fooling_set_size_greedy": 4
+  },
+  {
+   "function": "GT",
+   "n": 4,
+   "size": 16,
+   "rank": 15,
+   "distinct_rows": 16,
+   "fooling_set_size_greedy": 15
+  }
+ ],
+ "p3_touch_unscored": {
+  "function": "GT",
+  "n": 4,
+  "cover_number": 15,
+  "rank": 15,
+  "note": "cover == rank again (as at n=2,3 for all six functions); P3's spike detector does not fire; P3 stays parked at 0.231"
+ }
+}

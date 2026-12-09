@@ -1,0 +1,60 @@
+{"entry": "365", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Redelmeier fixed-polyomino counts n<= 10 (sets containing origin counted, divided by n)); no signal at S cost"}
+{"entry": "366", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (cubic-lattice SAW counts to length 9); no signal at S cost"}
+{"entry": "367", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: extend the same greedy+exact-verification search to the next repository triples (e.g. C(10,4,2) class) at M cost"}
+{"entry": "368", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: exact L(7,3,2,4) (m=4) by the same exhaustive block-set search"}
+{"entry": "371", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: extend the exact balanced-pair census to all posets on 7 elements"}
+{"entry": "372", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (posets n<=5: exact dim<=2 realizer test; removable-pair shadow via deletion dim test); no signal at S cost"}
+{"entry": "373", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (products of all poset pairs on 3 points (9 elements): boundary-case shadow of dim(P x Q) >= dimP+dimQ-2); no signal at S cost"}
+{"entry": "374", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: run the rank-matching SCD test for L(4,3)"}
+{"entry": "375", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: transfer-matrix antichain counts for [5]x[5] (brute force already agrees with the binomial count at all smaller sizes)"}
+{"entry": "380", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (brute-force 1324-avoiding permutation counts n<=8); no signal at S cost"}
+{"entry": "384", "verdict": "KILL", "q": 0, "note": "squared-square dissection exact search (Mrs Perkins quilt frontier orders) is not honestly executable in pure stdlib at S cost in this harness"}
+{"entry": "387", "verdict": "KILL", "q": 0, "note": "requires an external census of cubical polytopes; no census data in repo and none constructible in stdlib at S cost"}
+{"entry": "392", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (exact 2-stack-sortable permutation counts n<=7 via West's theorem (s(p) 231-avoiding, Knuth stack-sort operato); no signal at S cost"}
+{"entry": "395", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: boundary case (q,k,n)=(2,3,6): exact largest intersecting family of 3-subspaces of F_2^6 by the same MIS branch-and-bound"}
+{"entry": "402", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Borodin-Kostochka shadow: exact chi/omega on 6 9-regular graphs on 12-16 vertices (random K12-minus-2-regular ); no signal at S cost"}
+{"entry": "404", "verdict": "KILL", "q": 0, "note": "crossing-number computation/lower-bound certificates for dense graphs are not executable in stdlib at S cost (no crossing evaluator exists or is buildable honestly in scope)"}
+{"entry": "406", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: full linear-arboricity census at n=6 by the same edge-partition search"}
+{"entry": "411", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: census at n=7 plus named snark instances beyond Petersen"}
+{"entry": "412", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Hamiltonian path on named vertex-transitive instances (circulants, Petersen, Q3, Kneser KG(6,2))); no signal at S cost"}
+{"entry": "413", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (exact Hamiltonian-cycle counts in 4-regular instances on 10-12 vertices (Sheehan: never exactly 1)); no signal at S cost"}
+{"entry": "414", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: full pancyclic census at n=7"}
+{"entry": "415", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: full Moon-Moser census at n=7"}
+{"entry": "416", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (min-leaf spanning tree on sampled 2-connected graphs, n=6 (k=2 case: a Hamiltonian path = 2-leaf tree)); no signal at S cost"}
+{"entry": "417", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Bermond-Thomassen k=3 shadow: circulant digraphs with outdegree 5 (=2k-1) on 11 and 13 vertices, exact disjoin); no signal at S cost"}
+{"entry": "424", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Kotzig: exact backtracking search for perfect 1-factorizations of K_{2n}, n<=6); no signal at S cost"}
+{"entry": "427", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (series-parallel graphs by <=5 series/parallel compositions: exact s-t path packing (Menger shadow; coarse dist); no signal at S cost"}
+{"entry": "431", "verdict": "KILL", "q": 0, "note": "universal-graph construction search below record sizes is a research-scale optimisation, not a finite enumeration executable at S cost"}
+{"entry": "432", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (perfect-divisibility shadow (partition into perfect A + B with chi(B)<=omega) on ALL graphs on 5 vertices); no signal at S cost"}
+{"entry": "435", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Girao locality hunt: 3000 random graphs n=9 grouped by radius-1 neighbourhood signature; max domination-number); no signal at S cost"}
+{"entry": "443", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: s=2 shadow: exact extremal families for (n,k,s)=(9,3,2) by MIS branch-and-bound"}
+{"entry": "445", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (antimagic labelling backtracking search on all CONNECTED graphs on 5 vertices (K2 excluded)); no signal at S cost"}
+{"entry": "446", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: prime-labelling census at n=13 (1301 trees; n=12 second look already clean)"}
+{"entry": "447", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: harmonious-labelling census at n=11 (235 trees)"}
+{"entry": "450", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: d=2, k=4 recolouring diameters on all graphs on <=7 vertices"}
+{"entry": "451", "verdict": "KILL", "q": 0, "note": "requires Regina normal-surface enumeration (not available; stdlib-only harness)"}
+{"entry": "455", "verdict": "KILL", "q": 0, "note": "requires knot tables + Kauffman polynomial computation (not available in stdlib harness)"}
+{"entry": "456", "verdict": "KILL", "q": 0, "note": "requires HOMFLY / Morton-Franks-Williams bounds (not available in stdlib harness)"}
+{"entry": "458", "verdict": "KILL", "q": 0, "note": "requires SnapPy ideal-triangulation search (not available)"}
+{"entry": "459", "verdict": "KILL", "q": 0, "note": "requires knot diagram data for the named 9/10-crossing knots (not in repo; not stdlib-constructible)"}
+{"entry": "460", "verdict": "KILL", "q": 0, "note": "requires Legendrian atlas / ruling polynomial data (not available in stdlib harness)"}
+{"entry": "462", "verdict": "KILL", "q": 0, "note": "requires knot diagram data for the named pairs (not in repo)"}
+{"entry": "464", "verdict": "KILL", "q": 0, "note": "requires SnapPy invariant suites on enumerated knots (not available)"}
+{"entry": "465", "verdict": "KILL", "q": 0, "note": "requires ribbon/band presentation search on named slice knots with knot data (not in repo)"}
+{"entry": "469", "verdict": "KILL", "q": 0, "note": "requires Regina normal-surface / Reidemeister benchmark harness (not available)"}
+{"entry": "479", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Heilbronn: stochastic local optimisation of the minimum triangle area for n=5..8 points in the unit square); no signal at S cost"}
+{"entry": "481", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (big-line/big-clique shadow: 400 random 8-point subsets of the 4x4 grid; (max collinear, max unit-distance cliq); no signal at S cost"}
+{"entry": "483", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Gilbert-Pollak shadow: numeric Steiner minimal tree (full topology, Fermat iteration) vs MST for 200 random 4-); no signal at S cost"}
+{"entry": "484", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: (d=2,r=3) Tverberg-partition count for a specific 7-point set in general position"}
+{"entry": "488", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (rectilinear crossing number: stochastic point-set optimisation with exact crossing counts, n=5..8); no signal at S cost"}
+{"entry": "489", "verdict": "KILL", "q": 0, "note": "order-type enumeration at n=12 is a frontier computation (2.3e9 types at n=11); no smallest meaningful instance decides the entry at S cost"}
+{"entry": "490", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: octahedron and triangular-prism unfoldings (triangular-lattice version of the same spanning-tree test)"}
+{"entry": "500", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Kalai 3^d shadow: exact total face counts (incl. polytope) for the d-cube and d-cross-polytope, d<=5); no signal at S cost"}
+{"entry": "528", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (NIEP finite shadow (symmetric case): stochastic nonnegative-matrix construction for two n=5 target spectra, ei); no signal at S cost"}
+{"entry": "529", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Hadamard maximal determinant: stochastic sign-flip local search with exact Bareiss determinants, orders 4..7); no signal at S cost"}
+{"entry": "531", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (matrix semigroup shadow: all products of a nilpotent-type 3x3 pair up to length 6; mortality (zero product) an); no signal at S cost"}
+{"entry": "533", "verdict": "CONTINUE", "q": 0.5, "note": "G0 ran clean and FLAT at the smallest meaningful parameters; cheap next step: order 36 (the next square order) by pruned DFS with multiplier symmetry"}
+{"entry": "555", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (square-lattice SAW exact enumeration to length 13); no signal at S cost"}
+{"entry": "570", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (Fourier entropy/influence: EXHAUSTIVE over all Boolean functions on n<=4 variables, exact Walsh spectra); no signal at S cost"}
+{"entry": "579", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (exact A(6,3) and A(7,3) by MIS branch-and-bound in the Hamming conflict graph; comparison with Gilbert-Varsham); no signal at S cost"}
+{"entry": "594", "verdict": "PARK", "q": 0.25, "note": "FLAT, scoped/partial G0 only (monotone Boolean functions n=4: all 168 Dedekind antichains enumerated; exact Fourier weight profiles); no signal at S cost"}

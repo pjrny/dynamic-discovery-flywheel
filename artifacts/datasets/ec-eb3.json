@@ -1,0 +1,164 @@
+{
+ "batch": "EB-3",
+ "GT-03": {
+  "union_closed_families_on_4_elements": 4958,
+  "min_over_families_of_max_element_frequency": 0.5,
+  "conjecture_threshold": 0.5
+ },
+ "GT-09": {
+  "orientations_tested": 79808,
+  "counterexamples": 0
+ },
+ "GT-14": {
+  "1": {
+   "unlabeled_trees": 1,
+   "non_graceful": 0
+  },
+  "2": {
+   "unlabeled_trees": 1,
+   "non_graceful": 0
+  },
+  "3": {
+   "unlabeled_trees": 1,
+   "non_graceful": 0
+  },
+  "4": {
+   "unlabeled_trees": 2,
+   "non_graceful": 0
+  },
+  "5": {
+   "unlabeled_trees": 3,
+   "non_graceful": 0
+  },
+  "6": {
+   "unlabeled_trees": 6,
+   "non_graceful": 0
+  },
+  "7": {
+   "unlabeled_trees": 11,
+   "non_graceful": 0
+  },
+  "8": {
+   "unlabeled_trees": 23,
+   "non_graceful": 0
+  },
+  "9": {
+   "unlabeled_trees": 47,
+   "non_graceful": 0
+  },
+  "10": {
+   "unlabeled_trees": 106,
+   "non_graceful": 0
+  }
+ },
+ "GT-26": {
+  "exhaustive_n_le_5": 1094,
+  "failures": [],
+  "Petersen": true,
+  "K5": true,
+  "K6": true,
+  "K3,3": true,
+  "cube Q3": true
+ },
+ "GT-27": {
+  "exhaustive_n_le_5": 814,
+  "failures": 0,
+  "unresolved": 44,
+  "unresolved_with_K2_component": 44,
+  "K6": true
+ },
+ "GT-04": {
+  "n=2": {
+   "max_min_outdegree_without_cycle_le_3": 0,
+   "threshold_conjecture": 0.6666666666666666
+  },
+  "n=3": {
+   "max_min_outdegree_without_cycle_le_3": 0,
+   "threshold_conjecture": 1.0
+  },
+  "n=4": {
+   "max_min_outdegree_without_cycle_le_3": 1,
+   "threshold_conjecture": 1.3333333333333333
+  },
+  "n=5": {
+   "max_min_outdegree_without_cycle_le_3": 1,
+   "threshold_conjecture": 1.6666666666666667
+  }
+ },
+ "ERD-07": {
+  "scope": "all graphs on 6 vertices, all trees on k<=5 vertices, avg-degree > k-2 side",
+  "graph_tree_checks": 92722,
+  "violations": 0
+ },
+ "GT-20": {
+  "k=2": {
+   "sets_tested": 127,
+   "worst_optimum_exact": "1/3",
+   "at_speeds": [
+    1,
+    2
+   ],
+   "threshold": "1/3",
+   "holds": true,
+   "sets_exactly_verified_near_threshold": 1
+  },
+  "k=3": {
+   "sets_tested": 997,
+   "worst_optimum_exact": "1/4",
+   "at_speeds": [
+    1,
+    2,
+    3
+   ],
+   "threshold": "1/4",
+   "holds": true,
+   "sets_exactly_verified_near_threshold": 1
+  },
+  "k=4": {
+   "sets_tested": 4619,
+   "worst_optimum_exact": "1/5",
+   "at_speeds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "threshold": "1/5",
+   "holds": true,
+   "sets_exactly_verified_near_threshold": 2
+  },
+  "k=5": {
+   "sets_tested": 4311,
+   "worst_optimum_exact": "1/6",
+   "at_speeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "threshold": "1/6",
+   "holds": true,
+   "sets_exactly_verified_near_threshold": 2
+  }
+ },
+ "GT-02": {
+  "object": "Moser spindle (7 vertices, exact coordinates in Q(sqrt3, sqrt11))",
+  "unit_distance_edges": 11,
+  "far_vertices_exactly_unit": true,
+  "3_colourable": false,
+  "implies": "chi(plane) >= 4",
+  "note": "de Grey's 5-chromatic graph (1581 vertices) not attempted: SAT-scale, beyond S cost; entry target {4,5,6,7} narrowed to {5,6,7} only by that literature result (desk status)"
+ },
+ "GT-15": {
+  "graphs_checked": 1098,
+  "deck_collisions": 1,
+  "per_n": {
+   "n=2": 1,
+   "n=3": 0,
+   "n=4": 0,
+   "n=5": 0
+  },
+  "note": "the single collision is the classical n=2 pair (empty graph vs K2, both decks {K1,K1}); the reconstruction conjecture is stated for n>=3, where the census is clean (0 collisions at n=3,4,5)"
+ }
+}

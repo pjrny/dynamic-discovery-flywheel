@@ -1,0 +1,100 @@
+{"id": "401", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "402", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "403", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "404", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "405", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "406", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "407", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "408", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "409", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "410", "family": "DP", "evaluator_status": "buildable-S", "evaluator_ref": "Held-Karp-style DP Hamiltonicity testing on enumerated line graphs; evaluator to build"}
+{"id": "411", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "412", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "413", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "414", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "415", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "416", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "417", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "418", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "419", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "420", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "flag-algebra/SDP (Delsarte/Schrijver for 497) bound computation; evaluator to build"}
+{"id": "421", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "flag-algebra/SDP (Delsarte/Schrijver for 497) bound computation; evaluator to build"}
+{"id": "422", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "423", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "424", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "425", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "426", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "427", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "428", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "429", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "430", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "431", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "432", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "433", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "434", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "435", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "436", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "437", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "438", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "simulation/numerical sweep evaluator; to build"}
+{"id": "439", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "simulation/numerical sweep evaluator; to build"}
+{"id": "440", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "441", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "442", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "443", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "444", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "445", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "446", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "447", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "448", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "449", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "450", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "451", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "452", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "exact algebraic/invariant computation (polynomial, homology, Floer, interval verification); evaluator to build"}
+{"id": "453", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "exact algebraic/invariant computation (polynomial, homology, Floer, interval verification); evaluator to build"}
+{"id": "454", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "exact algebraic/invariant computation (polynomial, homology, Floer, interval verification); evaluator to build"}
+{"id": "455", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "456", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "457", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "exact algebraic/invariant computation (polynomial, homology, Floer, interval verification); evaluator to build"}
+{"id": "458", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "459", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "460", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "461", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "exact algebraic/invariant computation (polynomial, homology, Floer, interval verification); evaluator to build"}
+{"id": "462", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "463", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "exact algebraic/invariant computation (polynomial, homology, Floer, interval verification); evaluator to build"}
+{"id": "464", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "465", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "466", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "467", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "468", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "simulation/numerical sweep evaluator; to build"}
+{"id": "469", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "470", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "471", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "472", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "473", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "474", "family": "DESK", "evaluator_status": "desk-only", "evaluator_ref": "desk-watch only; no evaluator exists"}
+{"id": "475", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "numerical optimisation search over continuous configurations; evaluator to build"}
+{"id": "476", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "numerical optimisation search over continuous configurations; evaluator to build"}
+{"id": "477", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "numerical optimisation search over continuous configurations; evaluator to build"}
+{"id": "478", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "numerical optimisation search over continuous configurations; evaluator to build"}
+{"id": "479", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "480", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "481", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "482", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "exact algebraic/invariant computation (polynomial, homology, Floer, interval verification); evaluator to build"}
+{"id": "483", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "484", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "485", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "486", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "487", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "488", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "489", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "490", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}
+{"id": "491", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "numerical optimisation search over continuous configurations; evaluator to build"}
+{"id": "492", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "numerical optimisation search over continuous configurations; evaluator to build"}
+{"id": "493", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "simulation/numerical sweep evaluator; to build"}
+{"id": "494", "family": "SIM", "evaluator_status": "buildable-S", "evaluator_ref": "simulation/numerical sweep evaluator; to build"}
+{"id": "495", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "496", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "SAT/ILP exact solver formulation; evaluator to build"}
+{"id": "497", "family": "SDP", "evaluator_status": "buildable-S", "evaluator_ref": "flag-algebra/SDP (Delsarte/Schrijver for 497) bound computation; evaluator to build"}
+{"id": "498", "family": "ALG", "evaluator_status": "buildable-S", "evaluator_ref": "exact algebraic/invariant computation (polynomial, homology, Floer, interval verification); evaluator to build"}
+{"id": "499", "family": "OPT", "evaluator_status": "buildable-S", "evaluator_ref": "numerical optimisation search over continuous configurations; evaluator to build"}
+{"id": "500", "family": "ENUM", "evaluator_status": "buildable-S", "evaluator_ref": "finite enumeration / direct search on discrete structures; evaluator to build"}

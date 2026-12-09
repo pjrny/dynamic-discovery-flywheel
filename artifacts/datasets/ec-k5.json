@@ -1,0 +1,14 @@
+{
+ "batch": "EC-K5",
+ "transcription": {
+  "verified_exact": true,
+  "terms": 23,
+  "seed_file": "artifacts/datasets/k5-rank23-laderman-seed.json"
+ },
+ "als_polish_from_exact_seed_rel_err": 4.686400159705733e-15,
+ "rank22_probes": {
+  "best_random_x16": 0.0707391691411338,
+  "best_drop_one_x23": 0.1924500897298759,
+  "reading": "no rank-22 decomposition found (clean negative at G0/G1 grade; rank 22 over Q remains open, 19 <= R <= 23)"
+ }
+}

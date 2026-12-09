@@ -1,0 +1,8 @@
+tensor,format,rank_known,border_rank_known,status,confidence,note
+"<2,2,2> matrix multiplication","2x2x2 over C (and char != 2)","7","7",settled,high,"Strassen 1969; rank = border rank"
+"W-state tensor","2x2x2 support {(100),(010),(001)}","3","2",settled gap,high,"Classic rank != border-rank example; gap is documented, not new"
+"Diagonal/unit tensor I_r","r x r x r","r","r",settled,high,"Baseline: no gap at any r"
+"<3,3,3> matrix multiplication","3x3x3 over C","[19, 23]","not recorded in this scan",OPEN interval,high,"Lower bound 19 (Blaser 1999); upper bound 23 (Laderman 1976). Interval width 4 after ~50 years"
+"Coppersmith-Winograd tensor CW_q","(q+2)-dim per leg","unknown (large)","q+2",OPEN gap,high,"Border rank tiny, rank unknown; the gap that powers the laser method. Structural, not a finite target"
+"<4,4,4> matrix multiplication over GF(2)","4x4x4 over F2","<= 47 (exact open)","not recorded in this scan",OPEN,high,"AlphaTensor (2022) improved the recursive 49 to 47 in characteristic 2; characteristic-dependence is itself anomalous"
+"<4,4,4> matrix multiplication over C","4x4x4 over C","<= 49 (exact open)","not recorded in this scan",OPEN,medium,"Strassen applied twice; no better general-field decomposition known to this scan"

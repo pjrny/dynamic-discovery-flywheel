@@ -1,0 +1,71 @@
+date,batch,gate,posture,declared_q,band,realised_q,on_target,tries_used,reward,notes
+2026-12-08,EA-1,ERD-01,logical,0.350,0.25,0.5,true,1,bonus-slot-next-cycle,Tier A finite shadow; see artifacts/expanded-cycle1-ea1.md
+2026-12-08,EA-1,ERD-31,logical,0.400,0.25,0.5,true,1,bonus-slot-next-cycle,Tier A finite shadow; see artifacts/expanded-cycle1-ea1.md
+2026-12-08,EA-1,FIN-22,logical,0.400,0.25,0.5,true,1,bonus-slot-next-cycle,Tier A finite shadow; see artifacts/expanded-cycle1-ea1.md
+2026-12-08,EA-1,FIN-23,machiavellian,0.550,0.20,0.5,true,1,bonus-slot-next-cycle,Tier A finite shadow; see artifacts/expanded-cycle1-ea1.md
+2026-12-08,EA-2,NT-03,conservative,0.250,0.35,0.25,true,1,bonus-slot-next-cycle,Shared sieve evaluator; see artifacts/expanded-cycle1-ea2.md
+2026-12-08,EA-2,NT-05,conservative,0.250,0.35,0.25,true,1,bonus-slot-next-cycle,Shared sieve evaluator; see artifacts/expanded-cycle1-ea2.md
+2026-12-08,EA-2,NT-06,conservative,0.250,0.35,0.25,true,1,bonus-slot-next-cycle,Shared sieve evaluator; see artifacts/expanded-cycle1-ea2.md
+2026-12-08,EA-2,NT-07,conservative,0.250,0.35,0.25,true,1,bonus-slot-next-cycle,Shared sieve evaluator; see artifacts/expanded-cycle1-ea2.md
+2026-12-08,EA-2,NT-08,conservative,0.250,0.35,0.25,true,1,bonus-slot-next-cycle,Shared sieve evaluator; see artifacts/expanded-cycle1-ea2.md
+2026-12-08,EA-2,NT-04,logical,0.300,0.25,0.5,true,1,bonus-slot-next-cycle,Shared sieve evaluator; see artifacts/expanded-cycle1-ea2.md
+2026-12-08,EA-2,NT-09,logical,0.300,0.25,0.5,true,1,bonus-slot-next-cycle,Shared sieve evaluator; see artifacts/expanded-cycle1-ea2.md
+2026-12-08,EA-2,NT-10,logical,0.300,0.25,0.5,true,1,bonus-slot-next-cycle,Shared sieve evaluator; see artifacts/expanded-cycle1-ea2.md
+2026-12-08,EA-2,NT-14,logical,0.300,0.25,0.5,true,1,bonus-slot-next-cycle,Shared sieve evaluator; see artifacts/expanded-cycle1-ea2.md
+2026-12-08,EA-2,NT-19,logical,0.300,0.25,0.5,true,1,bonus-slot-next-cycle,Shared sieve evaluator; see artifacts/expanded-cycle1-ea2.md
+2026-12-08,EA-3,NT-23,machiavellian,0.550,0.20,0.5,true,1,bonus-slot-next-cycle,Tier A batch 3; see artifacts/expanded-cycle1-ea3.md
+2026-12-08,EA-3,NT-28,conservative,0.250,0.35,0.25,true,1,bonus-slot-next-cycle,Tier A batch 3; see artifacts/expanded-cycle1-ea3.md
+2026-12-08,EA-3,NT-29,logical,0.350,0.25,0.25,true,1,bonus-slot-next-cycle,Tier A batch 3; see artifacts/expanded-cycle1-ea3.md
+2026-12-08,EA-3,NT-30,logical,0.300,0.25,0.5,true,1,bonus-slot-next-cycle,Tier A batch 3; see artifacts/expanded-cycle1-ea3.md
+2026-12-08,EA-3,NT-31,conservative,0.250,0.35,0.25,true,1,bonus-slot-next-cycle,Tier A batch 3; see artifacts/expanded-cycle1-ea3.md
+2026-12-08,EA-3,NT-39,conservative,0.200,0.35,0.25,true,1,bonus-slot-next-cycle,Tier A batch 3; see artifacts/expanded-cycle1-ea3.md
+2026-12-08,EA-3,NT-41,logical,0.350,0.25,0.5,true,1,bonus-slot-next-cycle,Tier A batch 3; see artifacts/expanded-cycle1-ea3.md
+2026-12-08,EA-3,FIN-01,conservative,0.300,0.35,0.25,true,1,bonus-slot-next-cycle,Tier A batch 3; see artifacts/expanded-cycle1-ea3.md
+2026-12-08,EA-3,FIN-05,machiavellian,0.550,0.20,0.25,false,1,,CORRECTED (EA-3-CORR): colouring not reproduced; machiavellian call was overconfident
+2026-12-08,EA-3,FIN-35,logical,0.400,0.25,0.5,true,1,bonus-slot-next-cycle,Tier A batch 3; see artifacts/expanded-cycle1-ea3.md
+2026-12-08,EA-3,LV-07,logical,0.400,0.25,0.5,true,1,bonus-slot-next-cycle,Tier A batch 3; see artifacts/expanded-cycle1-ea3.md
+2026-12-08,EC-K5,K5-P1-transcription,logical,0.800,0.25,0.8,true,1,bonus-slot-next-cycle,Scores pre-registered in the cycle tasking; transcription verified exact
+2026-12-08,EC-K5,K5-P1-rank22-probe,logical,0.500,0.25,0.5,true,1,bonus-slot-next-cycle,Clean negative reading at G0/G1 grade
+2026-12-08,EB-1,ERD-29,logical,0.200,0.25,0.5,false,1,,Tier B graphon family; see artifacts/expanded-cycle1-eb1.md
+2026-12-08,EB-1,LV-08,logical,0.200,0.25,0.5,false,1,,Tier B graphon family; see artifacts/expanded-cycle1-eb1.md
+2026-12-08,EB-1,LV-10,conservative,0.100,0.35,0.25,true,1,bonus-slot-next-cycle,Tier B graphon family; see artifacts/expanded-cycle1-eb1.md
+2026-12-08,EB-2,NT-20,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B prime/search family; see artifacts/expanded-cycle1-eb2.md
+2026-12-08,EB-2,NT-21,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B prime/search family; see artifacts/expanded-cycle1-eb2.md
+2026-12-08,EB-2,NT-15,logical,0.200,0.25,0.25,true,1,bonus-slot-next-cycle,Tier B prime/search family; see artifacts/expanded-cycle1-eb2.md
+2026-12-08,EB-2,NT-40,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B prime/search family; see artifacts/expanded-cycle1-eb2.md
+2026-12-08,EB-2,NT-42,machiavellian,0.400,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B prime/search family; see artifacts/expanded-cycle1-eb2.md
+2026-12-08,EB-2,NT-65,machiavellian,0.400,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B prime/search family; see artifacts/expanded-cycle1-eb2.md
+2026-12-08,EB-2,NT-66,machiavellian,0.400,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B prime/search family; see artifacts/expanded-cycle1-eb2.md
+2026-12-08,EB-2,NT-33,machiavellian,0.400,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B prime/search family; see artifacts/expanded-cycle1-eb2.md
+2026-12-08,EB-2,NT-34,machiavellian,0.400,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B prime/search family; see artifacts/expanded-cycle1-eb2.md
+2026-12-08,EB-2,NT-17,conservative,0.100,0.35,0.25,true,1,bonus-slot-next-cycle,Tier B prime/search family; see artifacts/expanded-cycle1-eb2.md
+2026-12-08,EB-3,GT-03,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B small-graph toolkit; see artifacts/expanded-cycle1-eb3.md
+2026-12-08,EB-3,GT-09,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B small-graph toolkit; see artifacts/expanded-cycle1-eb3.md
+2026-12-08,EB-3,GT-14,machiavellian,0.400,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B small-graph toolkit; see artifacts/expanded-cycle1-eb3.md
+2026-12-08,EB-3,GT-26,logical,0.200,0.25,0.5,false,1,,Tier B small-graph toolkit; see artifacts/expanded-cycle1-eb3.md
+2026-12-08,EB-3,GT-27,logical,0.200,0.25,0.5,false,1,,Tier B small-graph toolkit; see artifacts/expanded-cycle1-eb3.md
+2026-12-08,EB-3,GT-04,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B small-graph toolkit; see artifacts/expanded-cycle1-eb3.md
+2026-12-08,EB-3,ERD-07,logical,0.200,0.25,0.5,false,1,,Tier B small-graph toolkit; see artifacts/expanded-cycle1-eb3.md
+2026-12-08,EB-3,GT-20,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B small-graph toolkit; see artifacts/expanded-cycle1-eb3.md
+2026-12-08,EB-3,GT-02,conservative,0.100,0.35,0.25,true,1,bonus-slot-next-cycle,Tier B small-graph toolkit; see artifacts/expanded-cycle1-eb3.md
+2026-12-08,EB-3,GT-15,logical,0.200,0.25,0.5,false,1,,Tier B small-graph toolkit; see artifacts/expanded-cycle1-eb3.md
+2026-12-08,EB-4,ERD-16,machiavellian,0.400,0.20,0.25,true,1,bonus-slot-next-cycle,Tier B ILP/extremal family; see artifacts/expanded-cycle1-eb4.md
+2026-12-08,EB-4,FIN-18,machiavellian,0.400,0.20,0.25,true,1,bonus-slot-next-cycle,Tier B ILP/extremal family; see artifacts/expanded-cycle1-eb4.md
+2026-12-08,EB-4,ERD-14,machiavellian,0.400,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B ILP/extremal family; see artifacts/expanded-cycle1-eb4.md
+2026-12-08,EB-4,ERD-10,logical,0.250,0.25,0.25,true,1,bonus-slot-next-cycle,Tier B ILP/extremal family; see artifacts/expanded-cycle1-eb4.md
+2026-12-08,EB-5,D1,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B sector/sampling family; see artifacts/expanded-cycle1-eb5.md
+2026-12-08,EB-5,D4,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B sector/sampling family; see artifacts/expanded-cycle1-eb5.md
+2026-12-08,EB-5,F3,logical,0.200,0.25,0.5,false,1,,Tier B sector/sampling family; see artifacts/expanded-cycle1-eb5.md
+2026-12-08,EB-5,E3,logical,0.200,0.25,0.5,false,1,,Tier B sector/sampling family; see artifacts/expanded-cycle1-eb5.md
+2026-12-08,EB-5,GT-33,logical,0.200,0.25,0.5,false,1,,Tier B sector/sampling family; see artifacts/expanded-cycle1-eb5.md
+2026-12-08,EB-5,R5,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B sector/sampling family; see artifacts/expanded-cycle1-eb5.md
+2026-12-08,EB-6,PH-01,conservative,0.150,0.35,0.25,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
+2026-12-08,EB-6,PH-02,conservative,0.150,0.35,0.25,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
+2026-12-08,EB-6,EX-07,conservative,0.150,0.35,0.25,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
+2026-12-08,EB-6,B2,conservative,0.100,0.35,0.25,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
+2026-12-08,EB-6,S3,conservative,0.100,0.35,0.25,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
+2026-12-08,EB-6,PH-05,conservative,0.150,0.35,0.25,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
+2026-12-08,EB-6,PH-06,conservative,0.150,0.35,0.25,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
+2026-12-08,EB-6,QI-04,logical,0.250,0.25,0.25,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
+2026-12-08,EB-6,R4,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
+2026-12-08,EC-K1,K1-P1-extension,logical,0.500,0.25,0.5,true,1,bonus-slot-next-cycle,Scores per cycle tasking pattern; ranks match closed forms

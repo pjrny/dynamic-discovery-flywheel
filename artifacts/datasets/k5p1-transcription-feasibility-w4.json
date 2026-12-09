@@ -1,0 +1,16 @@
+{
+ "source": "AFTD page for matrix3_tensor_rank_le_23_of_comm_ring (Laderman 1976 triads, Lean-listed)",
+ "n_terms": 23,
+ "factor_shape": [
+  9,
+  23
+ ],
+ "coefficient_set": [
+  -1,
+  0,
+  1
+ ],
+ "nnz_total": 153,
+ "exact_reconstruction_max_abs_error": 0,
+ "bilinear_eval_max_abs_error_vs_matmul": 2.220446049250313e-16
+}

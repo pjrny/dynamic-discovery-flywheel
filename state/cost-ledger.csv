@@ -1,0 +1,81 @@
+date,batch,path,function,class,actual_usd,notes
+2026-12-08,B1,K1-P1,rubric preregistration + seed dataset computation,S,0,agent session only; sympy exact ranks; no external spend
+2026-12-08,B1,K5-P3,rank-table anomaly scan,S,0,agent session only; literature table hand scan; no external spend
+2026-12-08,B1,ALL,rubrics pre-registered for 24 paths + state files stood up,S,0,part of scaffold/B1 session
+2026-12-08,B2,K4-P1,evaluator smoke test vs exhaustive DP,S,0,local python; no external spend
+2026-12-08,B2,K3-P2,exhaustive small-case thresholds,S,0,local python; no external spend
+2026-12-08,B2,K2-P2,step-graphon evaluator calibration on proved H,S,0,local python; no external spend
+2026-12-08,B3,K3-P1,statement draft + fidelity queue + checklist pre-filter,S,0,dual-judge protocol NOT run (needs 2 model families); human review not consumed
+2026-12-08,B3,K1-P2,LLM scoping of weakest open special cases,S,0,unvetted; human literature filter still owed
+2026-12-08,B3,K2-P3/K1-P4/K4-P4,formal-conjectures gap lookups,S,0,GitHub code search via connector; no formalisation
+2026-12-08,B4,ALL,signal compilation + beliefs regeneration from logs,S,0,deterministic replay via harness/belief_updater.py; no external spend
+2026-12-08,B5,K5-P1,known-rank calibration (exact verify + ALS reproduction),S,0,local python/numpy; no external spend; no micro-probes needed (no flags)
+2026-12-08,W2-B1,K2-P3,G1 step decomposition + presence lookups (no Lean written),S,0,agent session only; web lookups; no external spend
+2026-12-08,W2-B3,K1-P3,exact rectangle-cover computation (ILP) for seed functions,S,0,local python/scipy; no external spend
+2026-12-08,W2-B3,K2-P1,step-graphon extremal scan for K_{5,5}\C_{10} + obstruction inspection,S,0,local python/numpy; no external spend
+2026-12-08,W2-B3,K2-P4,failure atlas literature mining (web lookups),S,0,web search only; no external spend
+2026-12-08,W2-B4,K4-P2,worst-case pattern mining on regenerated evaluator tables,S,0,local python; no external spend
+2026-12-08,W2-B4,K4-P3,candidate algorithm survivors table vs DP optimum,S,0,local python; no external spend
+2026-12-08,W2-B4,K5-P2,bounded ALS on <3,3,3> ranks 22-24 + self-test calibration,S,0,local python/numpy; ~90 s compute; no external spend
+2026-12-08,W2-B4,K5-P4,exact flattening ranks (sympy) for shortlist tensors,S,0,local python/sympy; no external spend
+2026-12-08,W2-B5,R1-R5,bench spot checks (correlation pass over Week 1-2 artefacts),S,0,desk analysis only; no bench computation; no external spend
+2026-12-08,W2-B2,K3-P1/K3-P2/K3-P3,exact threshold MILPs f(4,2) + f(3,3) on [8]/[9] + independent re-verification,S,0,local python/scipy (HiGHS); SPOT INCREASE ~+1-2% of weekly allotment used here: two solver runs consumed ~45 min wall-clock of session time (incl. one [10] run that hit its cap unresolved) - justified as the week's only exact-value computation and the input to the K3-P1 G1; no external spend
+2026-12-08,W2-B2,K3-P1,statement draft v2 + quantifier-range analysis (UNREVIEWED output),S,0,agent session only; human review not consumed
+2026-12-08,W2-B6,ALL,signal compilation + beliefs regeneration from logs + operations-log update,S,0,deterministic replay via harness/belief_updater.py; no external spend
+2026-12-08,W3-B1,K2,direction review of family-161 external event (status re-check + both-branch mapping + Branch-S path-set draft),S,0,agent session only; web lookups; no scored cycle; no external spend
+2026-12-08,W3-B2,K5-P1,G1 structured-seed decomposition attempt on <3,3,3> (3 seed classes + exact block-Strassen construction),S,0,local python/numpy; ~85 s compute; no external spend
+2026-12-08,W3-B3,R1-R5,bench funnel-down (action lists for R1-R5) + R1-A1 and R3-A1 spot executions,S,0,local python (fractions/itertools); ~25 s compute; no external spend; bench unscored by design
+2026-12-08,W3-B4,K2-P1,micro-probe as M1 method swap (evolutionary graphon minimisation + 2000-draw scan + brute-force evaluator cross-check),S,0,SPOT INCREASE ~+1% of weekly allotment: the authorised K2-P1 micro-probe under the spot-increase rule (extra evaluator verification included); local python; no external spend
+2026-12-08,W3-B4,K1-P3,method-swap probe (M1 randomised greedy cover vs ILP; unscored),S,0,local python; seconds of compute; no external spend
+2026-12-08,W3-B5,K3-P5,G0 desk obstruction map for quantitative sunflower constant (spread route vs tensor-price route),S,0,agent session only; web lookups; no external spend
+2026-12-08,W3-B5,ALL,signal compilation + beliefs regeneration from logs,S,0,deterministic replay via harness/belief_updater.py; no external spend
+2026-12-08,W4-B1,K2,branch watch status re-check (external lookups only),S,0,one lookup pass; no internal K2 work; no external spend
+2026-12-08,W4-B2,K2-P1/K2-P2,scan-detector v2 implementation + 5-check verification,S,0,local python/numpy; ~5 s compute; no external spend
+2026-12-08,W4-B3,K4-P1,G1 adversarial co-evolution (cycle-seeded) + matched-length control analysis,S,0,local python/numpy; ~8 s compute; no external spend
+2026-12-08,W4-B4,K5-P1,transcribe-or-park decision package + partial transcription feasibility parse,S,0,web lookups + local python parse check (~seconds); no full transcription run; no external spend
+2026-12-08,W4-B5,ALL,close-out compilation (beliefs regeneration + final signal map + program summary + operations-log update),S,0,deterministic replay via harness/belief_updater.py; no external spend
+2026-12-08,EC-B0,SETUP,q-rubric v2 enacted (q=0.25 grade) + risk/reward bookkeeping stood up (gate-ledger.csv, pool results/beliefs machinery),S,0,design enactment per operator decisions 2026-12-08; no runs scored in this batch; no external spend
+2026-12-08,EA-1,ERD-01/ERD-31/FIN-22/FIN-23,Tier A batch 1 finite shadows (Erdos-Straus to 2000; Sidon ILP table; tensor ALS + exact block assembly),S,0,local python (fractions/scipy HiGHS/numpy); ~9 min compute; ILP formulation bug caught by brute-force control before any reading; no external spend
+2026-12-08,EA-2,NT-03/04/05/06/07/08/09/10/14/19,Shared primality evaluator batch: sieve calibrated on pi(1e6)/pi(1e7)/twin controls; Goldbach FFT (aliasing bug caught by inspection pre-claim; fixed to linear convolution + spot controls); HL ratios 0.954-1.173 across five predictions,S,0,local python (numpy); ~3 min compute; no external spend
+2026-12-08,EA-3,NT-23/28/29/30/31/39/41 + FIN-01/05/35 + LV-07,Tier A batch 3: abc quality census (top 1+4374=4375 q=1.5679; Reyssat control exact); Lemoine/Fortune/Grimm/Gilbreath/Collatz/Carmichael shadows all clean with controls matched; Paley-17 zero mono K4; vdW extremal 177-colouring constructed + verified; prime-gap records (shared sieve with EA-2),S,0,local python (numpy/sympy); ~7 min compute (Collatz-dominated); no external spend
+2026-12-08,EC-K5,K5-P1,Laderman rank-23 transcription (exact verification error 0; seed artefact saved) + ALS re-calibration after unfolding bug caught by polish assertion + rank-22 probes (random best 0.071; drop-one best 0.192),S,0,local python (numpy); ~1 min compute; no external spend
+2026-12-08,EB-1,ERD-29/LV-08/LV-10 (+ERD-27 skip),Tier B graphon family: detector-v2 fresh rescan (0 flags; frontier above control in all bins); P4 proved-case extension control (min R 1.000154); MC-vs-exact entropy-method smoke (max dev 0.0035); ERD-27 trigger-gated skip logged,S,0,local python (numpy); ~2 min compute; no external spend
+2026-12-08,EB-2,NT-20/21/15/40/42/65/17/66/33/34,Tier B prime/search family: Wieferich control set exact; WSS none; LL census classical; aliquot census (Lehmer five open at cap); Lehmer totient none; untouchable aliquot-definition bug caught by control + fixed (odd shadow exactly {5}); Giuga control set exact; Sierpinski covering verified 36/36; Riesel recalled set incomplete (33/36) - completed in-harness with {17,241} and verified 72/72,S,0,local python (numpy/sympy); ~1 min compute; no external spend
+2026-12-08,EB-3,GT-03/09/14/26/27/04/20/02/15 + ERD-07,Tier B small-graph toolkit: Frankl exhaustive (min max-freq exactly 0.5); Seymour quantifier bug caught by absurdity + fixed (0 counterexamples in 79808 orientations); graceful trees <=10 all graceful (counts match OEIS); acyclic edge colouring + 1-2-3 (K2-component scope split exact) + Caccetta-Haeggkvist census + Erdos-Sos 92722 checks clean; lonely runner worst optima exactly 1/(k+1) at (1..k); Moser spindle exact; reconstruction census clean for n>=3 after canonical-form fix (n=2 classical pair),S,0,local python (numpy/sympy/Fraction); ~1.5 min compute; no external spend
+2026-12-08,EB-4,ERD-16/FIN-18/ERD-14/ERD-10,Tier B ILP/extremal family: Sidon ILP ceiling found at n~44 (incumbents at 50-100 certified by explicit greedy sets); cap ILP line-bound bug caught by control (ub 1 vs 2), cap(4)=20 incumbent with explicit set, cap(5) 39 / cap(6) 66 time-boxed; Zarankiewicz table exact (z(6,6)=16); ES(4) both directions, SA witnesses not found (search failure reported),S,0,local python (scipy HiGHS/numpy); ~45 min compute across three runs (two assert-aborted); no external spend
+2026-12-08,EB-5,D1/D4/F3/E3/GT-33/R5,Tier B sector/sampling family: sybil census (16/64 games profitable splits); LOO-vs-influence error census (median rel err 1.34); CUSUM delays measured (naive scaling claim withdrawn); EDMD spectrum exact on non-normal benchmark; thin-shell width flat ~0.89 to n=40; own Z/2 persistence built, circle control passed after two reporting fixes,S,0,local python (numpy); ~2 min compute; no external spend
+2026-12-08,EB-6,PH-01/PH-02/EX-07/B2/S3/PH-05/PH-06/QI-04/R4,Tier B blocked/desk family: 7 entries scoped honestly (SDPB absent for the three bootstrap entries; external assets absent for the rest) at the enacted q=0.25 grade; QI-04 pair verified exactly + third-basis annealing frontier 0.4871; R4 own state-vector [[5,1,3]] sim (code space derived from generators after self-check caught the printed-expansion convention mismatch; 15 distinct syndromes) - bursts 6-25x worse than iid,S,0,local python (numpy); ~2 min compute; no external spend
+2026-12-08,EC-K1,K1-P1 (+P3 touch),Seed extension to n=4 (ranks 16/15/15 exact) + unscored GT_4 cover touch (cover 15 = rank; P3 stays parked),S,0,local python (sympy/scipy); ~1 min compute; no external spend
+2026-12-08,EC-RT2,RT-2,Quadratic Reciprocity control case: route-novelty metric validated at proxy level (min pairwise 0.600; paraphrase 0.000; hybrid diagnostic 0.36-0.40 noted as a metric limitation),S,0,local python; seconds; no external spend
+2026-12-08,EC-WATCH,K2 + CS-05/CS-06/LV-01/LV-09,Branch watch + claim-desk re-check (web): family-161 unchanged (new conditional H7 candidate logged); Family 379 lower bound still unverified,S,0,web search only; no external spend
+2026-12-08,EC-RECAP,ALL,Cycle recap artefact (signal map + meta-metrics + gate standings + queue state) and operations-log Expanded Cycle 1 entry,S,0,local; no external spend. CYCLE TOTALS: 67/300 pool entries scored (Tier A 25/28, Tier B 42/159, Tier C 0/113 by design), 70 gates (60/70 on target), 11 control catches, 2 documented corrections, 0 non-FLAT readings, 0 flags, $0 external spend
+2026-12-09,QS-ALG,ALG,shared exact-algebraic evaluator qs_alg.py built + 4 controls run,S,0,agent session only; python stdlib exact arithmetic; no external spend
+2026-12-09,QS-ALG,ALG,G0 scoring run over 49 newly scored entries (3 incumbents skipped; 3 priors),S,0,local python; full run ~1s wall; no external spend
+2026-12-09,QS-ALG,ALG,EBBI second looks (9 selected; Beta-quantile prune gamma=2.5%),S,0,local python; no external spend
+2026-12-09,QS-DESK,ALL-DESK (177 entries),desk pass: sweep_mode+note verification against pool.jsonl; no evaluators run; no computation; no readings,S,0,agent session only; desk-only; no external spend
+2026-12-09,QS-ENUM-A,ALL,shared finite-enumeration evaluator build (artifacts/datasets/qs_enum_a.py) + controls,S,0,pure python stdlib; agent session only; no external spend
+2026-12-09,QS-ENUM-A,ENUM-first-60,G0 sweep of 48 entries (10s per-entry cap) + 9 EBBI second looks,S,0,local python; ~85 s wall for the final full run; no external spend
+2026-12-09,QS-ENUM-A,ALL,evaluator fidelity corrections during development (statement-hypothesis fixes; see artefact),S,0,agent session only; no external spend
+2026-12-09,QS-ENUM-B,ALL-ENUM-B (60 entries),shared finite-enumeration evaluator artifacts/datasets/qs_enum_b.py: 6 controls + 45 entry checks + 9 EBBI second looks; full run 115s local python,S,0,agent session only; local python stdlib; no external spend
+2026-12-09,QS-OPT,OPT,shared exact-solver evaluator build (qs_opt.py) + 4 controls vs independent brute force,S,0,local scipy/numpy only; no installs; no external spend
+2026-12-09,QS-OPT,OPT,G0 sweep of 69 new entries (witness-first + exact solve; 8 PRIOR + 0 incumbents excluded),S,0,agent session only; wall ~10 s compute
+2026-12-09,QS-OPT,OPT,EBBI second looks x13 (max-uncertainty + Beta-quantile prune + 2 random),S,0,agent session only; no external spend
+2026-12-09,QS-OPT,OPT,artefact + results/verdicts/cost files,S,0,agent session only
+batch,entry_or_scope,cost_class,usd
+QS-SDP,controls+13-scored+3-PRIOR,S,0
+2026-12-09,QS-SIEVE,313/314/NT-32,ec_sieve.py reuse driver (own controls + Firoozbakht + Hardy-Littlewood grid),S,0,local python/numpy via existing evaluator; no external spend
+2026-12-09,QS-SIEVE,ALL,qs_sieve.py first full run (controls + entries),S,0,local python stdlib; no external spend
+2026-12-09,QS-SIEVE,NT-27,qs_sieve.py rerun after repunit length-cap fix (L<=20; recovers 8191 collision),S,0,local python stdlib; no external spend
+2026-12-09,QS-SIEVE,AN-20,qs_sieve.py rerun with Chowla Mobius-correlation block added,S,0,local python stdlib; no external spend
+2026-12-09,QS-SIEVE,EBBI,qs_sieve_second.py first run (boundary + random second looks to 1e7/2e7),S,0,local python stdlib; no external spend
+2026-12-09,QS-SIEVE,316/323,qs_sieve_second.py rerun with Pollard-rho (316) and odd-square factorisation (323) second methods,S,0,local python stdlib; no external spend
+2026-12-09,QS-SIM,ALL-SIM (60 entries),controls C1-C4 (pi MC; exact prime count vs li; exact lattice SPRT; variance floor) + 34 executed G0 checks + 19 not-executable rulings,S,0,agent session only; local python stdlib (artifacts/datasets/qs_sim.py); no external spend
+2026-12-09,QS-SIM,EBBI second looks,second-look reruns at 10x scale for max-uncertainty picks,S,0,local python stdlib; no external spend
+batch,entry_or_scope,cost_class,usd
+QS-SMALL,DP-control+ERD-21+GT-43+410,S,0
+QS-SMALL,GRAPHON-control+ERD-27,S,0
+QS-SMALL,TDA-control,S,0
+QS-SMALL,QEC-control+QI-06+583,S,0
+QS-SMALL,OTHER-GT-39+NT-57,S,0
+QS-SMALL,EBBI-second-look-583,S,0
+2026-12-09,NB-4,K4-P1,DSL transcription + re-parameterisation re-scoring (harness/nb4_k4_dsl.py),S,0,agent session only; deterministic exhaustive runs (3279 + 21844 seqs); no external spend; no evolution/search run

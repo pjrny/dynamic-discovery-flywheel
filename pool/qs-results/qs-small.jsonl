@@ -1,0 +1,8 @@
+{"date": "2026-12-09", "batch": "QS-SMALL", "entry": "ERD-21", "gate": "G0", "q": 0.5, "w": 2, "prior_mean": 0.25, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}
+{"date": "2026-12-09", "batch": "QS-SMALL", "entry": "GT-43", "gate": "G0", "q": 0.5, "w": 2, "prior_mean": 0.3, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}
+{"date": "2026-12-09", "batch": "QS-SMALL", "entry": "410", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}
+{"date": "2026-12-09", "batch": "QS-SMALL", "entry": "ERD-27", "gate": "G0", "q": 0, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}
+{"date": "2026-12-09", "batch": "QS-SMALL", "entry": "QI-06", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}
+{"date": "2026-12-09", "batch": "QS-SMALL", "entry": "583", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.4, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}
+{"date": "2026-12-09", "batch": "QS-SMALL", "entry": "GT-39", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}
+{"date": "2026-12-09", "batch": "QS-SMALL", "entry": "NT-57", "gate": "G0", "q": 0, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}

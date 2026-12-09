@@ -1,0 +1,123 @@
+{
+ "batch": "NB-3",
+ "problem": "K5",
+ "task": "rank-22 probes, witness-gated",
+ "prior": {
+  "laderman_seed_exact": true,
+  "ec1_best_random_x16": 0.0707391691411338,
+  "ec1_best_drop_one_x23": 0.1924500897298759,
+  "flattening_bound_certified": 9,
+  "rank_range_Q": "[19, 23]"
+ },
+ "gate0_laderman_control": {
+  "exact_reconstruction_max_abs_error": 0,
+  "terms": 23,
+  "nnz": 153,
+  "pass": true
+ },
+ "gate1_flattening": {
+  "mode_ranks": [
+   9,
+   9,
+   9
+  ],
+  "bound": 9,
+  "disqualifies_rank22": false,
+  "pass": true
+ },
+ "gate2_f2_witness": {
+  "seed_mod2_reconstructs_over_GF2": true,
+  "computed": "F2 rank <= 23 (seed mod 2 is a valid F2 rank-23 decomposition)",
+  "cited_theorem": "F2 rank = 23 exactly (Tomar, arXiv:2610.11823, Lean-checked; NOT recomputed here)",
+  "consequence": "integer-coefficient rank-22 decompositions pre-disqualified; no integer/ternary-restricted probe run; all probes continuous/rational",
+  "pass": true
+ },
+ "gate3_als_calibration": {
+  "W_rank3_rel_err": 6.409875621278547e-17,
+  "T222_rank7_best_of_3": 4.596525123744352e-15,
+  "polish_from_exact_seed": 4.686400159705733e-15,
+  "pass": true
+ },
+ "probes": {
+  "P1_merge_two_terms_x24_600iters": {
+   "best": 0.19245008972987518,
+   "median": 0.19245011324727035,
+   "all": [
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1929,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925
+   ],
+   "time_s": 12.3
+  },
+  "P2_drop_one_x23_600iters_noise0.05": {
+   "best": 0.19245008972987507,
+   "median": 0.19245025208809857,
+   "all": [
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1926,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.2722,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925,
+    0.1925
+   ],
+   "time_s": 11.3
+  },
+  "P3_random_x8_600iters": {
+   "best": 0.06086027699329826,
+   "median": 0.1937717514745618,
+   "all": [
+    0.1967,
+    0.2732,
+    0.1932,
+    0.0864,
+    0.1988,
+    0.1943,
+    0.1928,
+    0.0609
+   ],
+   "time_s": 5.4
+  }
+ },
+ "best_rel_err_overall": 0.06086027699329826,
+ "reading": "FLAT",
+ "exact_verification_triggered": false,
+ "total_wall_s": 29.5
+}

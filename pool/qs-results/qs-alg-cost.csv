@@ -1,0 +1,4 @@
+date,batch,path,function,class,actual_usd,notes
+2026-12-09,QS-ALG,ALG,shared exact-algebraic evaluator qs_alg.py built + 4 controls run,S,0,agent session only; python stdlib exact arithmetic; no external spend
+2026-12-09,QS-ALG,ALG,G0 scoring run over 49 newly scored entries (3 incumbents skipped; 3 priors),S,0,local python; full run ~1s wall; no external spend
+2026-12-09,QS-ALG,ALG,EBBI second looks (9 selected; Beta-quantile prune gamma=2.5%),S,0,local python; no external spend

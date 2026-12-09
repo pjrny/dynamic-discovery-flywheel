@@ -1,0 +1,109 @@
+{
+ "detector": "v2: relstd floor TAU0=0.15 [PARAM] + C4-control frontier dominance + band",
+ "rejected_calibration": "tau*=0.35 (zero-control-in-band rule) excluded the genuine W2 argmin (relstd 0.276); rejected, see docstring",
+ "frontier_C4_calibration": {
+  "[0.00,0.05)": [
+   null,
+   0
+  ],
+  "[0.05,0.1)": [
+   1.0009579853935864,
+   3
+  ],
+  "[0.10,0.15)": [
+   1.0014105750019935,
+   11
+  ],
+  "[0.15,0.2)": [
+   1.0010507480383601,
+   71
+  ],
+  "[0.20,0.25)": [
+   1.005221190955069,
+   105
+  ],
+  "[0.25,0.3)": [
+   1.0030542499577453,
+   188
+  ],
+  "[0.30,0.4)": [
+   1.0067743672145564,
+   579
+  ],
+  "[0.40,inf)": [
+   1.0176664631986136,
+   1043
+  ]
+ },
+ "frontier_H": {
+  "[0.00,0.05)": [
+   null,
+   0
+  ],
+  "[0.05,0.1)": [
+   1.0048546377004905,
+   2
+  ],
+  "[0.10,0.15)": [
+   1.0129032570704994,
+   18
+  ],
+  "[0.15,0.2)": [
+   1.005162755310513,
+   46
+  ],
+  "[0.20,0.25)": [
+   1.0181888927049456,
+   119
+  ],
+  "[0.25,0.3)": [
+   1.0435386688288295,
+   191
+  ],
+  "[0.30,0.4)": [
+   1.0371408778730524,
+   600
+  ],
+  "[0.40,inf)": [
+   1.0978043100759758,
+   1024
+  ]
+ },
+ "check1_constant": "BELOW-FLOOR",
+ "check2_episode_reconstruction": {
+  "R": 1.0001928868210461,
+  "relstd": 0.09264128116879566,
+  "matrix": [
+   [
+    0.811,
+    0.791,
+    0.649
+   ],
+   [
+    0.791,
+    0.66,
+    0.801
+   ],
+   [
+    0.649,
+    0.801,
+    0.801
+   ]
+  ],
+  "verdict": "BELOW-FLOOR"
+ },
+ "check3_C4_holdout": {
+  "flag_band_candidates": 1,
+  "confirmed_band_candidates": 0
+ },
+ "check4_w2_argmin": {
+  "R": 1.030598994281345,
+  "relstd": 0.27648813858114757,
+  "verdict": "no flag (control-dominated)"
+ },
+ "check5_H_scan": {
+  "v1_raw_min_R": 1.0048546377004905,
+  "v2_flag_band_candidates": 0,
+  "v2_confirmed_band_candidates": 0
+ }
+}

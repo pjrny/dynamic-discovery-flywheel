@@ -1,0 +1,7 @@
+date,batch,path,function,class,actual_usd,notes
+2026-12-09,QS-SIEVE,313/314/NT-32,ec_sieve.py reuse driver (own controls + Firoozbakht + Hardy-Littlewood grid),S,0,local python/numpy via existing evaluator; no external spend
+2026-12-09,QS-SIEVE,ALL,qs_sieve.py first full run (controls + entries),S,0,local python stdlib; no external spend
+2026-12-09,QS-SIEVE,NT-27,qs_sieve.py rerun after repunit length-cap fix (L<=20; recovers 8191 collision),S,0,local python stdlib; no external spend
+2026-12-09,QS-SIEVE,AN-20,qs_sieve.py rerun with Chowla Mobius-correlation block added,S,0,local python stdlib; no external spend
+2026-12-09,QS-SIEVE,EBBI,qs_sieve_second.py first run (boundary + random second looks to 1e7/2e7),S,0,local python stdlib; no external spend
+2026-12-09,QS-SIEVE,316/323,qs_sieve_second.py rerun with Pollard-rho (316) and odd-square factorisation (323) second methods,S,0,local python stdlib; no external spend

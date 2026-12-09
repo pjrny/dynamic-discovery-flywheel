@@ -1,0 +1,4 @@
+date,batch,path,function,class,actual_usd,notes
+2026-12-09,QS-ENUM-A,ALL,shared finite-enumeration evaluator build (artifacts/datasets/qs_enum_a.py) + controls,S,0,pure python stdlib; agent session only; no external spend
+2026-12-09,QS-ENUM-A,ENUM-first-60,G0 sweep of 48 entries (10s per-entry cap) + 9 EBBI second looks,S,0,local python; ~85 s wall for the final full run; no external spend
+2026-12-09,QS-ENUM-A,ALL,evaluator fidelity corrections during development (statement-hypothesis fixes; see artefact),S,0,agent session only; no external spend
