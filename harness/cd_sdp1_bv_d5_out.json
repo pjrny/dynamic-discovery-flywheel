@@ -1,0 +1,74 @@
+{
+ "d": 5,
+ "n": 3,
+ "cos_theta": 0.5,
+ "unit_checks": {
+  "U1_Q_identity_max_err": 7.105427357601002e-15,
+  "U2_S111_max_err": 5.051514762044462e-15,
+  "U3_Suu1_max_err": 9.749145934989656e-16,
+  "U4_symmetry_max_err": 1.7763568394002505e-15
+ },
+ "predictions": {
+  "d5": [
+   12.8,
+   12.95
+  ],
+  "d10": [
+   11.999,
+   12.05
+  ]
+ },
+ "verification": {
+  "V2_min_eig": {
+   "B": -3.402423981446745e-09,
+   "F0": -1.196002592184124e-07,
+   "F1": 2.0960890373804072e-07,
+   "F2": 8.158402066056422e-08,
+   "F3": 4.60839277893815e-08,
+   "F4": 7.52136020167049e-08,
+   "F5": 2.1989789660533707e-09,
+   "Q1": -3.812728505838783e-08,
+   "Q1p": -3.704096057352665e-09,
+   "R": -8.665842618518033e-08,
+   "R1": -4.9792016096143936e-08,
+   "R2": -6.785227028505098e-08,
+   "R3": -3.689434785032565e-08,
+   "R4": -7.828194368386542e-08
+  },
+  "V2_tight_pass": false,
+  "V2_pass": true,
+  "V3_ident1_max_resid": 1.9451792686569352e-08,
+  "V3_ident2_max_resid": 1.1853277201434587e-06,
+  "V3_tight_pass": false,
+  "V3_pass": true,
+  "V4_bound_in_range": true,
+  "V4_pass": true,
+  "V5_strengthens_LP": true,
+  "paper_agreement": 5.64092707833197e-05
+ },
+ "entry": {
+  "bound": 12.872043590729216,
+  "pred_band": [
+   12.8,
+   12.95
+  ],
+  "on_target": true,
+  "q": 0.5,
+  "reading": "FLAT",
+  "paper_value": 12.8721,
+  "diff_vs_paper": 5.64092707833197e-05
+ },
+ "build": {
+  "nvars": 4216,
+  "n_eq": 342,
+  "n_psd_blocks": 14,
+  "n_ineq": 5
+ },
+ "solve_attempts": {
+  "default": "AlmostSolved",
+  "retry_max_iter_1000": "AlmostSolved"
+ },
+ "solve_status": "AlmostSolved",
+ "bound": 12.872043590729216,
+ "seconds": 35.95
+}

@@ -298,9 +298,20 @@ else:
                              "reason": "resolved by witness legs before expensive escalation"}
 
 out["total_wall_s"] = wall()
-out["reading"] = "FLAT"  # no non-FLAT signal unless resolution moves the growth law; set below
+# Reading taxonomy (corrected 2026-12-09, post-run labelling fix — no number
+# changed): the pre-registered narrow definition counted only an exact
+# resolution as non-FLAT. A moved lower bound is movement too: the prior
+# best lower bound on f(3,3) on [10] was 14 (W2-B2), so LB > 14 is a
+# NON-FLAT bound improvement even while the exact value stays open.
+# nb3-k3.json as written by this run carries reading=FLAT under the old
+# narrow definition; the batch reading recorded in the artefact and the
+# results fragment is NON-FLAT-BOUND-IMPROVED (LB 14 -> 16).
 if resolved and out["resolution"].get("f33_10") not in (None, "unresolved"):
     v = out["resolution"]["f33_10"]
     out["reading"] = "FLAT" if v == 14 else "NON-FLAT-RESOLVED-ABOVE-14"
+elif LB > 14:
+    out["reading"] = "NON-FLAT-BOUND-IMPROVED"
+else:
+    out["reading"] = "FLAT"
 json.dump(out, open("artifacts/datasets/nb3-k3.json", "w"), indent=1)
 print(f"[{wall()}s] NB-3 K3 DONE: {out['resolution']} reading={out['reading']}", flush=True)

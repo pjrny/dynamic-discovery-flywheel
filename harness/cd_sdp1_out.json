@@ -1,0 +1,230 @@
+{
+ "controls": {
+  "smoke": {
+   "exit": 0,
+   "pass": true
+  },
+  "theta_C5": {
+   "value": 2.236067979341954,
+   "expected": 2.23606797749979,
+   "err": 1.842164198961882e-09,
+   "pass": true
+  },
+  "chsh_npa1": {
+   "value": 2.828427129214146,
+   "expected": 2.8284271247461903,
+   "err": 4.467955783127309e-09,
+   "pass": true
+  },
+  "chsh_npa1ab": {
+   "value": 2.828427137255696,
+   "expected": 2.8284271247461903,
+   "err": 1.2509505875613058e-08,
+   "pass": true
+  },
+  "scs_psd_probe": {
+   "scs_t": 2.6055512729218404,
+   "true_t": 4.0,
+   "slack_min_eig": -1.3944487270781596,
+   "scs_status": "solved",
+   "reliable": false
+  },
+  "scs_psd_reliable": false
+ },
+ "entries": {
+  "GT-41": {
+   "theta_C7_clarabel": 3.31766721042978,
+   "theta_C7_dual_clarabel": 3.317667207562773,
+   "primal_dual_diff": 2.8670070761904753e-09,
+   "theta_C7_scs_recorded": 1.0,
+   "scs_status": "unbounded",
+   "pred_band": [
+    3.31,
+    3.33
+   ],
+   "on_target": true,
+   "q": 0.5,
+   "reading": "FLAT",
+   "note": "Lovasz theta SDP via Clarabel; cross-check = dual SDP via Clarabel (strong duality) + known range (3.3176, 3.3272). SCS value recorded only: SCS+PSD unreliable in this install (C5)."
+  },
+  "599": {
+   "I3322_npa1_clarabel": 0.37500000191285787,
+   "I3322_npa1_literature": 0.375,
+   "literature_diff": 1.9128578720994938e-09,
+   "I3322_npa1_scs_recorded": 0.9999999999999999,
+   "scs_status": "unbounded",
+   "pred_band": [
+    0.2508,
+    0.252
+   ],
+   "on_target": false,
+   "q": 0.5,
+   "reading": "FLAT",
+   "note": "NPA level-1 SDP upper bound via Clarabel = 3/8, matching the published level-1 value exactly (see artefact for citation). PREDICTOR MISS: band assumed 1+AB-level tightness; level 1 is loose for I3322 by construction. SCS value recorded only (C5)."
+  },
+  "599-1AB": {
+   "I3322_npa1ab_clarabel": 0.2514709145559445,
+   "n_independent_entries": 58,
+   "I3322_npa1ab_literature": 0.251470947296,
+   "literature_diff": 3.274005550002457e-08,
+   "pred_band": [
+    0.2508,
+    0.2516
+   ],
+   "on_target": true,
+   "q": 0.5,
+   "reading": "FLAT",
+   "note": "NPA level 1+AB SDP upper bound via Clarabel (16x16 moment matrix; independent-entry count recorded in n_independent_entries, ordered-word identification with adjoint canonicalisation). Literature target 0.251470947296 (GCY exact rational re-certification of the NPA descent; primary: NPA hierarchy, Pal-Veretesi quantum max 0.250875...). Next: level 2 (28x28)."
+  },
+  "420": {
+   "min_triangles_n7_e13_exact": 3,
+   "pred_band_n7": [
+    2,
+    3
+   ],
+   "on_target_n7": true,
+   "min_triangles_n8_e17_exact": 4,
+   "pred_band_n8": [
+    3,
+    4
+   ],
+   "on_target_n8": true,
+   "max_edges_n7_le2tri_exact": 12,
+   "pred_band_n7_dual": [
+    12,
+    12
+   ],
+   "on_target_n7_dual": true,
+   "max_edges_n8_le3tri_exact": 16,
+   "pred_band_n8_dual": [
+    16,
+    16
+   ],
+   "on_target_n8_dual": true,
+   "q": 0.5,
+   "reading": "FLAT",
+   "note": "Exact MILP (HiGHS) both directions: min triangles at Turan+1 edges and max edges at bounded triangles (Turan values 12/16 recovered). Extends QS exact n=5->2, n=6->3. Next: n=9,10 or flag-algebra SDP."
+  },
+  "LV-05": {
+   "delsarte_LP_A12_60deg_highs": 1478.7457326435258,
+   "delsarte_LP_A12_60deg_clarabel": 1478.745723679797,
+   "highs_clarabel_diff": 8.963728760136291e-06,
+   "K": 10,
+   "grid": 2001,
+   "delsarte_LP_A12_60deg_K20": 1416.0899800454754,
+   "pred_band_K20": [
+    1250,
+    1478.8
+   ],
+   "on_target_K20": true,
+   "delsarte_LP_A12_60deg_K30": 1416.0899800454551,
+   "pred_band_K30": [
+    1150,
+    1478.8
+   ],
+   "on_target_K30": true,
+   "pred_band": [
+    800,
+    1250
+   ],
+   "on_target": false,
+   "q": 0.25,
+   "reading": "FLAT",
+   "note": "Delsarte LP shadow via HiGHS + Clarabel cross-check (grid LP: value is a lower bound on the true LP optimum, grid 2001; follows QS precedent). PREDICTOR MISS on K=10 band: LP bounds grow faster with n than the band assumed (n=9: 380, n=10: 595 -> n=12 K=10: 1478.7, consistent with the ~1.57x-per-dimension growth). K=20/K=30 tighten monotonically. Next: BV SDP at n=12."
+  }
+ },
+ "predictions": {
+  "GT-41": {
+   "band": [
+    3.31,
+    3.33
+   ],
+   "info": "known theta(C7) range (3.3176, 3.3272), QS-SDP"
+  },
+  "599": {
+   "band": [
+    0.2508,
+    0.252
+   ],
+   "info": "known quantum max 0.250875, QS-SDP"
+  },
+  "599-1AB": {
+   "band": [
+    0.2508,
+    0.2516
+   ],
+   "info": "NPA level 1+AB target 0.251470947296 (GCY re-cert; NPA hierarchy descent 1+AB 0.25147 -> 2 0.25094 -> 3 0.2508758)"
+  },
+  "420-n7": {
+   "band": [
+    2,
+    3
+   ],
+   "info": "Goodman floor 2, K43+1-edge construction 3"
+  },
+  "420-n8": {
+   "band": [
+    3,
+    4
+   ],
+   "info": "Goodman floor 3, K44+1-edge construction 4"
+  },
+  "420-n7-dual": {
+   "band": [
+    12,
+    12
+   ],
+   "info": "max edges on 7 vtx with <=2 triangles must be Turan 12"
+  },
+  "420-n8-dual": {
+   "band": [
+    16,
+    16
+   ],
+   "info": "max edges on 8 vtx with <=3 triangles must be Turan 16"
+  },
+  "LV-05": {
+   "band": [
+    800,
+    1250
+   ],
+   "info": "LP bounds n=9: 380, n=10: 595 (BV Table 5.1)"
+  },
+  "LV-05-K20": {
+   "band": [
+    1250,
+    1478.8
+   ],
+   "info": "K=20 LP must tighten K=10 value 1478.7 from below"
+  },
+  "LV-05-K30": {
+   "band": [
+    1150,
+    1478.8
+   ],
+   "info": "K=30 LP must tighten K=20; BV LP column used d=30"
+  }
+ },
+ "disagreement": {
+  "GT-41": {
+   "agree": true,
+   "diff": 2.8670070761904753e-09,
+   "method": "primal-vs-dual Clarabel"
+  },
+  "599": {
+   "agree": true,
+   "diff": 1.9128578720994938e-09,
+   "method": "Clarabel vs published level-1 value 3/8"
+  },
+  "599-1AB": {
+   "agree": true,
+   "diff": 3.274005550002457e-08,
+   "method": "Clarabel vs published 1+AB value"
+  },
+  "LV-05": {
+   "agree": true,
+   "diff": 8.963728760136291e-06
+  }
+ },
+ "seconds": 7.36
+}

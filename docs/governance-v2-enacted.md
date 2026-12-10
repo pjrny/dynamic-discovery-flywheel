@@ -287,3 +287,163 @@ net-negative in any cycle that re-passes ≥ ~10 big-family entries
 under live assumptions, and ≈ break-even in its first cycle.
 
 *End of enacted rules.*
+
+---
+
+## Addendum (2026-12-09) — §9. Verdict-completeness tags
+
+Adopted under the operator's approval of recommendation #1 of the
+Lean-landscape/abc forensic report
+(an internal audit report, not included in this export;
+Part 3). This section is the canonical definition; summaries
+elsewhere (meta-metric spec, cluster map) cross-reference it and do
+not restate it.
+
+9.1 **The tag.** Every scored negative result carries a
+**completeness tag** recording *what kind of nothing it is*, fixed
+at scoring time by the evaluator that ran, with its certificate
+recorded on the result row. Field: `completeness: bound | sieve |
+sampled | n/a`.
+
+- **(i) EXHAUSTIVE-BY-BOUND** (`bound`) — the search space is
+  finite, a proven bound delimits it, and the executed cap met or
+  exceeded the bound. The negative decides the stated finite claim
+  completely. Solver-certified optimality (a dual bound) counts
+  here. Certificate: the bound value and its source.
+- **(ii) EXHAUSTIVE-BY-SIEVE** (`sieve`) — no enumeration of the
+  whole space, but a set of local consistency checks *provably*
+  covers it: every candidate fails some check, or the candidate
+  set is cut down by an exact decision procedure (normal forms,
+  exact rational/algebraic verification, dual-checker-complete
+  enumeration). The negative is complete. Certificate: the
+  obstruction set or decision-procedure reference.
+- **(iii) SAMPLED ONLY** (`sampled`) — nothing found within cap;
+  no completeness claim of either kind. The honest default: where
+  a family rule or an evaluator cannot certify (i) or (ii), the
+  tag is (iii).
+- **DESK entries are untagged** (`n/a`) — no search was executed;
+  DESK is an absence of evidence and the taxonomy says so rather
+  than dressing it as (iii).
+
+9.2 **Orthogonality.** The tag is orthogonal to the §5 verdict
+labels: RETIRED is a statement-fidelity verdict (the description,
+not the problem, failed) — a retired entry gets no tag, and a
+tagged negative is not a retirement. The tag also sharpens FLAT:
+"provably nothing there, within the stated finite claim" and "we
+looked at some of it" no longer share one label.
+
+9.3 **Wiring — prune-value (§3.4).** Prune-value is priced by
+completeness grade. A (i)/(ii)-grade negative retires a branch for
+good and earns the full §3.4 prune-value (expected compute saved).
+A (iii)-grade negative only *rents* the retirement: it earns a
+discounted prune-value, and any continuation decision resting on
+it is provisional in price — the branch may be re-opened by later
+evidence without that counting as a §5.3 resurrection.
+
+9.4 **Wiring — assumption promotion (§1.2).** For any family
+predicate that asserts search completeness, only (i)/(ii)-grade
+outcomes count toward the n = 10 consistency run that promotes a
+family assumption. (iii)-grade negatives are non-evidence for such
+predicates and must not inflate the run. Predicates that do not
+assert completeness are unaffected.
+
+9.5 **Family defaults.** Per-family default tag rules (with
+per-entry override at scoring time, certificate required) are
+recorded in `state/completeness-tags.jsonl` and summarised in
+`docs/cluster-map.md`. Defaults follow the forensic report's
+assignment table: SIEVE/ENUM/OPT earn (i) where their stated
+finite claim was fully covered, (iii) otherwise; ALG earns (ii)
+for exact-decision negatives, (iii) where no exact gate exists;
+SIM is (iii) permanently; SDP is (iii) as swept (a future (i)
+requires a solver run closing with a certified dual bound); DESK
+is untagged. Families the report did not assign (DP, GRAPHON,
+QEC, TDA, OTHER) default to (iii) until an evaluator certifies
+otherwise per entry.
+
+---
+
+## Addendum (2026-12-09) — §10. Margin recording
+
+Adopted under the operator's approval of the record-only margin
+recommendation of the FLAT-margin retrospective audit
+(an internal audit report, not included in this export;
+§5). The audit's question: the label says which side of the line a
+reading fell on, and the §9 tag says how exhaustive the search
+was — neither says *how close the reading came*. Where that third
+fact exists, it is now recorded. Where it does not exist, nothing
+is manufactured.
+
+10.1 **Statistic-bearing evaluators record the margin.** Where a
+reading derives from a continuous statistic compared against a
+threshold — the ε-type families (tensor ALS relative error, SIM
+ratios/deviations, SDP and OPT bound/objective values) — each
+signals-ledger row records, alongside the label:
+
+- `statistic` — the observed value, as computed by the run;
+- `threshold` — the value it was compared against (the family's
+  own declared trigger or rubric bound);
+- `margin_orders` — the margin in orders of magnitude:
+  log₁₀ distance between the statistic and the threshold.
+
+The values are byproducts the runs already compute (the audit's
+cost finding: where a margin exists it is free; recording is the
+only cost). The statistic + threshold pair is always the record;
+the margin is computed against the family's own threshold, never
+against a programme-wide yardstick — there is no universal flag
+statistic, and cross-rubric margins are not comparable (audit §1,
+§2b: an ε-margin applied to a σ-rubric fabricates anomalies).
+
+10.2 **Exact-match evaluators: margin is NOT APPLICABLE.** For
+ENUM/SIEVE/ALG/DP-type evaluators — discrete pass/fail, exact
+counts, exact agreement or exhaustive non-existence in range —
+there is no graded distance to a threshold. The margin fields are
+simply absent from those rows, and **the absence means exactness,
+never missing data**: exact agreement is already the strongest
+form of flat. No proxy statistic may be invented to fill the
+field. For these families the §9 completeness tag carries the
+evidential strength, as it already does.
+
+10.3 **The deep-flat default is keyed to evaluator type only.**
+An unmeasured FLAT from an exact evaluator may be treated as deep
+flat — that is conservative and correct. A FLAT from a
+statistic-bearing evaluator may **never** be assumed deep flat
+because its ledger row lacks a margin: under §10.1 the margin is
+mandatory there precisely because ledger absence has already
+hidden a near-flag once (see §10.4). The default reads the
+evaluator, not the ledger.
+
+10.4 **Motivating case — FIN-22.** EC1's ALS run on FIN-22
+(⟨2,3,3⟩, rank 15) reached relative error **2.11×10⁻³** against
+the **10⁻³** exact-verification trigger — a margin of **0.32
+orders**, the programme's one genuine near-flag FLAT. The number
+survived only in the artefact prose and `datasets/ec-ea1.json`;
+at ledger level (`state/signals.jsonl` carried no numeric fields
+at all) FIN-22 was indistinguishable from the deepest
+exact-agreement FLAT in the pool. §10.1 exists so that cannot
+happen again. Companion caution, also from the audit: K5 ⟨3,3,3⟩
+rank 24 at 1.4×10⁻³ is **not** a near-flag — rank 24 is already
+achieved (Laderman rank 23), so that proximity measures
+instrument quality, not closeness to a discovery; margins are
+read against what the target would mean, not merely against the
+trigger line.
+
+10.5 **Explicitly NOT adopted.** Margins are record-only
+measurements. This addendum does not adopt:
+
+- **No direction layer.** The audit counted the entries with ≥2
+  comparable readings of a graded statistic: **zero**. The pairs
+  that exist are either a different evaluator by design (NB-2),
+  an evaluator change (QS-SDP → CD-SDP1), changed parameters
+  (K5 EC1 → NB-3), or deterministic-exact, where the delta is
+  zero by construction. There is nothing for a slope to attach
+  to.
+- **No confirmation-probe rule.** The genuine near-flag
+  population in programme history is one (FIN-22); it was visible
+  in its artefact and received the response it warranted. A probe
+  rule firing on a population of one is governance decoration.
+- **No margin-based scoring.** A margin changes no score, no
+  posterior, no prune-value price, no assumption count, and no
+  queue priority. It is recorded so that future compilations can
+  *see* closeness; any use beyond recording is a separate user
+  decision. Revisit if a second genuine near-flag reading ever
+  appears.

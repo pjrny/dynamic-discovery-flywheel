@@ -79,3 +79,34 @@ QS-SMALL,QEC-control+QI-06+583,S,0
 QS-SMALL,OTHER-GT-39+NT-57,S,0
 QS-SMALL,EBBI-second-look-583,S,0
 2026-12-09,NB-4,K4-P1,DSL transcription + re-parameterisation re-scoring (harness/nb4_k4_dsl.py),S,0,agent session only; deterministic exhaustive runs (3279 + 21844 seqs); no external spend; no evolution/search run
+2026-12-09,NB-1,allocation,EBBI a/b allocation + prune + predictor declarations,S,0,arm A queue-order ['487', 'ERD-10', 'EX-01', 'NT-42', 'NT-60', 'QI-04', '325', '326']; arm B max-std ['EX-01', 'NT-42', '487', 'ERD-10', 'NT-60', 'QI-04', '337', '353']; prunes 0; injections 0
+2026-12-09,NB-1,487,second-look G0 (arm AB),S,0,7x7 grid: largest subset all pairwise distances integral, no 3 collinear = 4 by ILP (grid-bounded shadow only)
+2026-12-09,NB-1,ERD-10,second-look G0 (arm AB),S,0,8-point no-convex-pentagon set FOUND and exactly verified: [(8, 4), (0, 1), (2, 6), (1, 10), (9, 0), (2, 5), (10, 10), (8, 2)]
+2026-12-09,NB-1,EX-01,second-look G0 (arm AB),S,0,Euler bricks edges<=5000: 69 (smallest (44, 117, 240, False)); perfect cuboids: 0
+2026-12-09,NB-1,NT-42,second-look G0 (arm AB),S,0,Lehmer: composite n<=1e7 with phi(n)|(n-1): []
+2026-12-09,NB-1,NT-60,second-look G0 (arm AB),S,0,point search den<=120: y^2=x^3-2: 2 pts, y^2=x^3-x: 3 pts, y^2=x^3-2x: 5 pts; rank>=30 records still not S-executable
+2026-12-09,NB-1,QI-04,second-look G0 (arm AB),S,0,(I,F6) unbiased exactly (all 36 |overlap|^2 = 1/6 in Q(zeta6)); 3rd-basis annealing 6000 steps seed 11 best max overlap 0.4931 vs threshold 0.4082 (EC1 best 0.4
+2026-12-09,NB-1,325,second-look G0 (arm A),S,0,unitary perfect <=1e6: [6, 60, 90, 87360] (5th known ~1.5e23 out of range; range truncated by S cap)
+2026-12-09,NB-1,326,second-look G0 (arm A),S,0,Erdos-Moser: no solutions m<=2000, k=2..20 (published lower bound on m astronomically larger)
+2026-12-09,NB-1,337,second-look G0 (arm B),S,0,Linnik shadow q<=1000: max log p/log q = 1.8295 (q=5, a=4, p=19); 304191 classes covered
+2026-12-09,NB-1,353,second-look G0 (arm B),S,0,ex(6, K4^(3)) = 14 by exhaustive scan over 2^20 3-graphs on 6 vertices (K4^(3)-free checked against all 15 tetras)
+2026-12-09,NB-2,controls,14 known-answer control cases (primary + second implementation),S,0,14/14 pass; false-disagreement rate 0/14
+2026-12-09,NB-2,487,dual-evaluator verification (agree=True),S,0,primary ILP 7x7 max=4 witness=[(3, 2), (3, 6), (6, 2), (6, 6)]; secondary DFS 5-set exists=False (nodes=524); witness exactly valid=True
+2026-12-09,NB-2,ERD-10,dual-evaluator verification (agree=True),S,0,primary SA witness [(8, 4), (0, 1), (2, 6), (1, 10), (9, 0), (2, 5), (10, 10), (8, 2)]; secondary Jarvis-hull check: no convex pentagon=True, general position=T
+2026-12-09,NB-2,EX-01,dual-evaluator verification (agree=True),S,0,primary partner-method (69, 0); secondary Euclid-formula (69, 0); third-method QS-direct (69, 0)
+2026-12-09,NB-2,NT-42,dual-evaluator verification (agree=True),S,0,primary numpy phi-sieve []; secondary linear-sieve phi []
+2026-12-09,NB-2,NT-60,dual-evaluator verification (agree=True),S,0,primary counts [2, 3, 5]; secondary Fraction-search counts (2, 3, 5)
+2026-12-09,NB-2,QI-04,dual-evaluator verification (agree=True),S,0,primary exact (I,F6) unbiased + annealing best 0.4931; secondary numpy overlap 0.408248290464 (target 0.408248290464); EC1 annealing best 0.4871; both searches 
+2026-12-09,NB-2,325,dual-evaluator verification (agree=True),S,0,primary spf-sieve [6, 60, 90, 87360]; secondary linear-sieve spf [6, 60, 90, 87360]
+2026-12-09,NB-2,326,dual-evaluator verification (agree=True),S,0,primary incremental None; secondary direct-accumulate None
+2026-12-09,NB-2,337,dual-evaluator verification (agree=True),S,0,primary [1.8295, 5, 4, 19] classes=304191; secondary [1.8295, 5, 4, 19] classes=304191; argmax triple trial-checked=True
+2026-12-09,NB-2,353,dual-evaluator verification (agree=True),S,0,primary bitmask ex(6)=14; secondary ILP ex(6)=14
+2026-12-09,NB-2,330,dual-evaluator verification (agree=True),S,0,primary n-outer DP (37, 223); secondary coin-outer DP (37, 223); QS anchor (37, 223)
+2026-12-09,NB-2,348,dual-evaluator verification (agree=True),S,0,primary smallest-root table == secondary largest-root table: True; values in QS range [0.77, 1.33] band: True; max=1.329 min=0.773
+2026-12-09,NB-2,358,dual-evaluator verification (agree=True),S,0,primary DFS {1: (True, None), 2: (True, False), 3: (True, False), 4: (True, False), 5: (True, False)}; secondary brute-force {1: (True, None), 2: (True, False),
+2026-12-09,NB-5,NB-5,M7 pilot: Enumo-style rule synthesis over binomial identities (EX-08 family) + controls,S,0,agent session only; stdlib python exact arithmetic; no external spend
+2026-12-09,NB-3,K3-P2,witness-first f(3,3) on [10]: controls [8]/[9] re-run, heuristic 16-family, LP relaxation, 2 feasibility MILPs (300s caps), full MILP 1500s cap; total wall 2383.2s,S,0,agent session + local compute only; no external spend
+2026-12-09,NB-3,K5-P1,witness-gated rank-22 probes: gates (Laderman exact, flattening 9, F2 witness, ALS calibration) + 55 ALS runs at 600 iters; total wall 29.5s,S,0,agent session + local compute only; no external spend
+2026-12-09,CD-SDP1,harness/cd_sdp1.py,controls + GT-41/599/420/LV-05 Clarabel runs,S,0,agent session only; Clarabel/SCS/HiGHS local; no external spend
+2026-12-09,CD-SDP1,harness/cd_sdp1_bv.py,BV SDP d=5/d=6/d=7/d=8/d=10 runs,S,0,agent session only; d=5 reproduces paper, d=6 new bound 12.599896, d=7/8/10 OOM on 6GB VM; no external spend
+2026-12-09,CD-SDP1,harness/sdp_builder.py,sparse coefficient matrices + svec_nz assembly fix,S,0,agent session only; builder fix, no external spend

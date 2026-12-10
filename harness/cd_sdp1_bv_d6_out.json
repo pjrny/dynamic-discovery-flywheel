@@ -1,0 +1,87 @@
+{
+ "d": 6,
+ "n": 3,
+ "cos_theta": 0.5,
+ "unit_checks": {
+  "U1_Q_identity_max_err": 5.684341886080802e-14,
+  "U2_S111_max_err": 1.1018963519404679e-13,
+  "U3_Suu1_max_err": 8.640530917711567e-14,
+  "U4_symmetry_max_err": 8.659739592076221e-15
+ },
+ "predictions": {
+  "d5": [
+   12.8,
+   12.95
+  ],
+  "d6": [
+   12.4,
+   12.872
+  ],
+  "d7": [
+   12.05,
+   12.85
+  ],
+  "d8": [
+   12.0,
+   12.85
+  ],
+  "d10": [
+   11.999,
+   12.05
+  ]
+ },
+ "verification": {
+  "V2_min_eig": {
+   "B": -6.948945495410808e-09,
+   "F0": -9.229035149878032e-09,
+   "F1": 4.648690362933397e-07,
+   "F2": 1.229542008293078e-06,
+   "F3": 4.7220995858207694e-07,
+   "F4": 1.7607537776820077e-07,
+   "F5": 1.9894444017231633e-08,
+   "F6": 7.123336146174403e-09,
+   "Q1": -3.6613473893306075e-09,
+   "Q1p": 7.931281948320237e-09,
+   "R": -2.023988376108358e-08,
+   "R1": -6.248019822606542e-09,
+   "R2": -7.921698247825665e-09,
+   "R3": -5.953461269644839e-09,
+   "R4": -1.2464363066060372e-08
+  },
+  "V2_tight_pass": true,
+  "V2_pass": true,
+  "V3_ident1_max_resid": 1.8875052631983635e-09,
+  "V3_ident2_max_resid": 7.557795204948814e-08,
+  "V3_tight_pass": true,
+  "V3_pass": true,
+  "V4_bound_in_range": true,
+  "V4_pass": true,
+  "V5_strengthens_LP": true,
+  "sandwich": true
+ },
+ "entry": {
+  "bound": 12.599895718758429,
+  "pred_band": [
+   12.4,
+   12.872
+  ],
+  "on_target": true,
+  "q": 0.5,
+  "reading": "FLAT",
+  "paper_value": null,
+  "diff_vs_paper": null
+ },
+ "build": {
+  "nvars": 10096,
+  "n_eq": 534,
+  "n_psd_blocks": 15,
+  "n_ineq": 6
+ },
+ "solve_attempts": {
+  "default": "Solved",
+  "retry_max_iter_1000": null
+ },
+ "solve_status": "Solved",
+ "bound": 12.599895718758429,
+ "seconds": 97.89
+}

@@ -69,3 +69,9 @@ date,batch,gate,posture,declared_q,band,realised_q,on_target,tries_used,reward,n
 2026-12-08,EB-6,QI-04,logical,0.250,0.25,0.25,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
 2026-12-08,EB-6,R4,machiavellian,0.350,0.20,0.5,true,1,bonus-slot-next-cycle,Tier B blocked/desk family; see artifacts/expanded-cycle1-eb6.md
 2026-12-08,EC-K1,K1-P1-extension,logical,0.500,0.25,0.5,true,1,bonus-slot-next-cycle,Scores per cycle tasking pattern; ranks match closed forms
+2026-12-09,CD-SDP1,GT-41,logical,0.25,0.25,0.5,true,1,bonus-slot-next-cycle,Clarabel theta(C7)=3.3176672104 vs band [3.31,3.33]; dual-SDP cross-check; see artifacts/cd-sdp1-first-clarabel-pass.md
+2026-12-09,CD-SDP1,599,logical,0.25,0.25,0.5,false,1,,NPA level-1 band [0.2508,0.2520] missed (0.375 = published 3/8; wrong hierarchy level graded); 1+AB band [0.2508,0.2516] hit at 0.2514709146; see artifacts/cd-sdp1-first-clarabel-pass.md
+2026-12-09,CD-SDP1,420,logical,0.25,0.25,0.5,true,1,bonus-slot-next-cycle,Exact MILP min triangles n=7->3, n=8->4; duals 12/16 (Turan); see artifacts/cd-sdp1-first-clarabel-pass.md
+2026-12-09,CD-SDP1,LV-05,logical,0.25,0.25,0.25,false,1,,Delsarte LP K=10 band [800,1250] missed (1478.7457; LP grows ~1.57x/dim); K=20/K=30 bands hit; see artifacts/cd-sdp1-first-clarabel-pass.md
+2026-12-09,CD-SDP1,FIN-12,logical,0.25,0.25,0.5,true,1,bonus-slot-next-cycle,BV SDP d=5 band hit (12.872044 vs paper 12.8721); d=6 intermediate band [12.4,12.872] also hit at 12.599896; see artifacts/cd-sdp1-first-clarabel-pass.md
+2026-12-09,CD-SDP1,497,logical,0.25,0.25,0.5,true,1,bonus-slot-next-cycle,(same BV run as FIN-12) d=5 band hit; d=6 intermediate band also hit at 12.599896; see artifacts/cd-sdp1-first-clarabel-pass.md

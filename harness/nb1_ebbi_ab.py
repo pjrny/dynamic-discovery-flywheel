@@ -561,7 +561,7 @@ for eid in to_run:
                             "std": round(s2, 4)},
         "std_reduction": round(p["std"] - s2, 4), "detail": out["detail"],
         "raw": {k: (str(v) if not isinstance(v, (int, float, list, dict,
-                                                type(None))) else v)
+                                                tuple, type(None))) else v)
                 for k, v in out.items() if k != "detail"}}
     print(f"  [{arms_of[eid]}] {eid}: q={q} declared={p['mean']:.4f} "
           f"on_target={summary_entries[eid]['on_target']} | {out['detail']}",

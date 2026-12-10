@@ -1,0 +1,3 @@
+date,batch,path,function,class,actual_usd,notes
+2026-12-09,NB-3,K3-P2,witness-first f(3,3) on [10]: controls [8]/[9] re-run, heuristic 16-family, LP relaxation, 2 feasibility MILPs (300s caps), full MILP 1500s cap; total wall 2383.2s,S,0,agent session + local compute only; no external spend
+2026-12-09,NB-3,K5-P1,witness-gated rank-22 probes: gates (Laderman exact, flattening 9, F2 witness, ALS calibration) + 55 ALS runs at 600 iters; total wall 29.5s,S,0,agent session + local compute only; no external spend

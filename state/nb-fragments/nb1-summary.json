@@ -320,9 +320,17 @@
    "detail": "Euler bricks edges<=5000: 69 (smallest (44, 117, 240, False)); perfect cuboids: 0",
    "raw": {
     "euler_bricks_edges_le_5000": 69,
-    "smallest": "(44, 117, 240, False)",
+    "smallest": [
+     44,
+     117,
+     240,
+     false
+    ],
     "perfect_cuboids_found": 0,
-    "control_2000": "(23, 0)"
+    "control_2000": [
+     23,
+     0
+    ]
    }
   },
   "NT-42": {
@@ -403,7 +411,11 @@
       "756/729"
      ]
     ],
-    "counts": "(2, 3, 5)"
+    "counts": [
+     2,
+     3,
+     5
+    ]
    }
   },
   "QI-04": {

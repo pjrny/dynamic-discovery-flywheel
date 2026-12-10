@@ -5,15 +5,19 @@ This manifest is the reusable allowlist for future snapshot exports: include
 what is listed under *Included*, exclude what is listed under *Excluded*,
 apply the scrub rules, and diff against this file before publishing.
 
-Export date: 2026-12-09 · Source state: private repo through Governance V2
-enactment and the Quick Sweep of 600.
+Export date: 2026-12-09 · Framework version: `fw-2026-12-09-r2` (the
+original 2026-12-09 snapshot was `fw-2026-12-09-r1`) · Source state:
+private repo through Governance V2 enactment, the Quick Sweep of 600,
+NB-1..NB-5, CD-SDP1, the completeness tag (governance §9), margin
+recording (§10), the culture metrics (meta-metric spec §6, with the
+2026-12-09 back-report), and the Lean watch.
 
 ## Included
 
 - `docs/` — all design documents (phase1 report, phase2 design + cost
   addendum, expansion-sweep plan, meta-metric spec, risk-reward layer,
   nb-batch design, governance-solver design, governance-v2-enacted,
-  cluster-map).
+  cluster-map, lean-watch, ledger-exchange).
 - `docs/research/` — the two research studies that shaped the programme,
   copied with provenance intact:
   - `authentic-human-sector-problems/` — sector-problem mapping study,
@@ -36,7 +40,8 @@ enactment and the Quick Sweep of 600.
   reconstruction-track design, evaluator scripts and datasets under
   `artifacts/datasets/` (`.py`, `.json`, `.csv`, `.md`).
 - `state/` — the published ledgers: `signals.jsonl`, `cost-ledger.csv`,
-  `gate-ledger.csv`, `beliefs.toml`, `nb-fragments/`.
+  `gate-ledger.csv`, `beliefs.toml`, `nb-fragments/`,
+  `completeness-tags.jsonl`, `lean-watch.jsonl`.
 - `LICENSE` (MIT), `README.md`, `.gitignore`, this manifest.
 
 ## Excluded (private working material)
@@ -88,3 +93,13 @@ unchanged; one hardcoded path in a sweep script was made script-relative):
 Re-run the category greps above against the export tree before committing a
 new snapshot; confirm zero hits for categories 1–2, review hits for 3–5,
 and append any newly excluded paths to this manifest in the same commit.
+
+## Refresh log
+
+- `fw-2026-12-09-r2` (2026-12-09) — refreshed in place from the private
+  repo: NB-1..NB-5 and CD-SDP1 artefacts, harness runners and ledger rows;
+  governance §9 (completeness tag) and §10 (margin recording);
+  meta-metric spec §6 (culture metrics) with the back-report artefact;
+  the Lean watch (`docs/lean-watch.md`, `state/lean-watch.jsonl`); and
+  `docs/ledger-exchange.md`, the cross-system comparison spec. No new
+  exclusions; the category greps were re-run and are clean.

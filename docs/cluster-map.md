@@ -37,3 +37,27 @@ classified in six 100-entry slices from each entry's `sweep_mode` + `note`, reco
 Notes: DESK ⇔ desk-only by construction (177). 34 entries map to an evaluator that already
 exists in the repo; 389 need an S-cost evaluator build before scoring; the binding constraint
 remains evaluator calibration throughput (controls before scoring), as in Weeks 1–4 / EC1.
+
+## Completeness tags (2026-12-09)
+
+Every family's negative results carry a verdict-completeness tag —
+canonical definition: `docs/governance-v2-enacted.md` §9; machine-readable
+defaults: `state/completeness-tags.jsonl`. Family defaults (per-entry
+override at scoring time, certificate required):
+
+| Family | Default tag rule |
+|---|---|
+| SIEVE | (i) EXHAUSTIVE-BY-BOUND for range-complete negatives; (iii) SAMPLED ONLY for heuristic-density entries |
+| ENUM | (i) where enumeration covered the full finite space for the stated parameters; (iii) where the cap stopped the run |
+| OPT | (i) where brute force enumerated the space or MILP closed with a certified dual bound; (iii) for heuristic runs |
+| ALG | (ii) EXHAUSTIVE-BY-SIEVE for exact-decision negatives; (iii) where no exact gate exists |
+| SIM | (iii) SAMPLED ONLY, permanently |
+| SDP | (iii) as swept; future (i) only via a solver run closing with a certified dual bound |
+| DESK | untagged (n/a) — no search executed |
+| DP / GRAPHON / QEC / TDA / OTHER | (iii) default — not assigned in the source report; upgrade per entry only with a certificate |
+
+The report's QS-SMALL batch (dual-checker-verified small computations,
+e.g. entry 381) is not a cluster family here: its (ii) grade applies
+per entry, inside the entry's host family, at scoring time. The tag is
+wired into prune-value pricing (§3.4) and assumption promotion (§1.2)
+per §9.3–9.4 of the enacted governance doc.

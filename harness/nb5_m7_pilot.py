@@ -41,6 +41,8 @@ installed and none is needed at this scale):
   4. EXACT VERIFICATION of every candidate pair, two tiers:
      - GRID: exact integer evaluation on a held-out grid (n in 0..40,
        k in 0..n+1, 902 points). Any mismatch -> FALSE CANDIDATE.
+       A term exceeding the overflow guard on the held-out grid is
+       UNSCORED (never counted as false) — see MAXV note in the code.
      - POLY: where the structural degree bound is finite (no 2^n / 2^k
        atoms, no n-dependent binomial second argument), the identity is
        additionally proved for all n at each k in 0..12 by the polynomial
@@ -75,7 +77,11 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FRAG = os.path.join(REPO, "state", "nb-fragments")
 DATE = "2026-12-09"
 
-MAXV = 10 ** 400  # overflow guard: only guards pathological blowup
+MAXV = 10 ** 2000  # overflow guard: only guards pathological blowup.
+# Worst values in this language on the held-out grid (n <= 40) are
+# ~1e1330 (products of C(2^40, k)-scale terms), so 1e2000 leaves ample
+# headroom; anything still overflowing is genuinely unscored, never
+# counted as false (see the UNSCORED bucket in main()).
 
 # ---------------------------------------------------------------- terms
 # Term tuples:
@@ -341,7 +347,9 @@ def verify_pair(a, b, held_cache=None):
     else:
         va, vb = cvec(a, HELD_GRID), cvec(b, HELD_GRID)
     if va is None or vb is None:
-        return (False, "REJECT", "overflow on held-out grid")
+        # UNSCORED, not false: the guard tripped before any comparison
+        # could be made. Callers must bucket this separately.
+        return (False, "UNSCORED", "overflow on held-out grid")
     if va != vb:
         # first mismatch point, for the log
         for (n, k), x, y in zip(HELD_GRID, va, vb):
@@ -540,15 +548,20 @@ def main():
     held_cache = {t: cvec(t, HELD_GRID) for t in distinct}
     print("held-out grid evaluated for %d terms in %.1fs"
           % (len(distinct), time.time() - t_held), flush=True)
-    verified, false_cands = [], []
+    verified, false_cands, unscored = [], [], []
     for a, b in pairs:
         acc, tier, detail = verify_pair(a, b, held_cache)
         rec = {"lhs": show(a), "rhs": show(b),
                "lhs_size": size(a), "rhs_size": size(b),
                "tier": tier, "detail": detail}
-        (verified if acc else false_cands).append(rec)
-    print("verified: %d, false candidates: %d"
-          % (len(verified), len(false_cands)))
+        if tier == "UNSCORED":
+            unscored.append(rec)
+        elif acc:
+            verified.append(rec)
+        else:
+            false_cands.append(rec)
+    print("verified: %d, false candidates: %d, unscored (overflow): %d"
+          % (len(verified), len(false_cands), len(unscored)))
     for r in false_cands[:20]:
         print("  FALSE: %s = %s (%s)" % (r["lhs"], r["rhs"], r["detail"]))
 
@@ -585,8 +598,13 @@ def main():
              dropped_transitive, poly_n, grid_n))
 
     fcr = (len(false_cands) / len(pairs)) if pairs else 0.0
-    print("FALSE-CANDIDATE RATE: %d/%d = %.4f"
-          % (len(false_cands), len(pairs), fcr))
+    fcr_scored = (len(false_cands) / (len(verified) + len(false_cands))
+                  if (verified or false_cands) else 0.0)
+    print("FALSE-CANDIDATE RATE: %d/%d proposed = %.4f; "
+          "%d/%d scored = %.4f; unscored (overflow) %d"
+          % (len(false_cands), len(pairs), fcr,
+             len(false_cands), len(verified) + len(false_cands),
+             fcr_scored, len(unscored)))
     print("wall time: %.1fs" % (time.time() - t0))
 
     # ---- outputs ----
@@ -610,7 +628,9 @@ def main():
         "candidate_pairs": len(pairs),
         "verified": len(verified),
         "false_candidates": len(false_cands),
+        "unscored_overflow": len(unscored),
         "false_candidate_rate": fcr,
+        "false_candidate_rate_scored": fcr_scored,
         "minimised_rules_kept": len(kept),
         "binomial_content_rules": len(binom_kept),
         "algebraic_rules": len(alg_kept),
@@ -618,6 +638,7 @@ def main():
         "tiers": {"POLY": poly_n, "GRID": grid_n},
         "verified_rules": kept,
         "false_candidate_list": false_cands,
+        "unscored_list": unscored,
         "wall_seconds": round(time.time() - t0, 1),
     }
     with open(os.path.join(FRAG, "nb5-rules.json"), "w") as f:

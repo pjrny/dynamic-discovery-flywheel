@@ -414,3 +414,9 @@
 {"date": "2026-12-09", "batch": "QS-SMALL", "entry": "583", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.4, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}
 {"date": "2026-12-09", "batch": "QS-SMALL", "entry": "GT-39", "gate": "G0", "q": 0.25, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}
 {"date": "2026-12-09", "batch": "QS-SMALL", "entry": "NT-57", "gate": "G0", "q": 0, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/quick-sweep-small.md"}
+{"date": "2026-12-09", "batch": "CD-SDP1", "entry": "GT-41", "gate": "G1", "q": 0.5, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/cd-sdp1-first-clarabel-pass.md"}
+{"date": "2026-12-09", "batch": "CD-SDP1", "entry": "599", "gate": "G1", "q": 0.5, "w": 2, "prior_mean": 0.35, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/cd-sdp1-first-clarabel-pass.md"}
+{"date": "2026-12-09", "batch": "CD-SDP1", "entry": "420", "gate": "G1", "q": 0.5, "w": 2, "prior_mean": 0.2, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/cd-sdp1-first-clarabel-pass.md"}
+{"date": "2026-12-09", "batch": "CD-SDP1", "entry": "LV-05", "gate": "G1", "q": 0.25, "w": 2, "prior_mean": 0.3, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/cd-sdp1-first-clarabel-pass.md"}
+{"date": "2026-12-09", "batch": "CD-SDP1", "entry": "FIN-12", "gate": "G1", "q": 0.5, "w": 2, "prior_mean": 0.3, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/cd-sdp1-first-clarabel-pass.md"}
+{"date": "2026-12-09", "batch": "CD-SDP1", "entry": "497", "gate": "G1", "q": 0.5, "w": 2, "prior_mean": 0.3, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/cd-sdp1-first-clarabel-pass.md"}

@@ -82,9 +82,9 @@
  },
  "live": {
   "n": 13,
-  "disagreements": 1,
+  "disagreements": 0,
   "escalations": 0,
-  "precision": 0.9231,
+  "precision": 1.0,
   "entries": [
    {
     "entry": "487",
@@ -112,9 +112,9 @@
    },
    {
     "entry": "NT-60",
-    "agree": false,
+    "agree": true,
     "escalated": false,
-    "detail": "primary counts (2, 3, 5); secondary Fraction-search counts (2, 3, 5)"
+    "detail": "primary counts [2, 3, 5]; secondary Fraction-search counts (2, 3, 5)"
    },
    {
     "entry": "QI-04",

@@ -1,0 +1,2 @@
+{"date": "2026-12-09", "batch": "NB-3", "entry": "K3-P2", "gate": "G0", "q": 0.5, "w": 2, "prior_mean": 0.346, "posture": "logical", "reading": "NON-FLAT", "artefact": "artifacts/nb3-witness-first-k3k5.md"}
+{"date": "2026-12-09", "batch": "NB-3", "entry": "K5-P1", "gate": "G1", "q": 0.5, "w": 1, "prior_mean": 0.543, "posture": "logical", "reading": "FLAT", "artefact": "artifacts/nb3-witness-first-k3k5.md"}

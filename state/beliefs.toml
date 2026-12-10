@@ -14,9 +14,9 @@ beta = 9.10
 mean = 0.359
 
 [fertility.K3]
-alpha = 5.30
-beta = 8.90
-mean = 0.373
+alpha = 5.60
+beta = 9.20
+mean = 0.378
 
 [fertility.K4]
 alpha = 4.85
@@ -24,9 +24,9 @@ beta = 9.65
 mean = 0.334
 
 [fertility.K5]
-alpha = 6.50
-beta = 9.20
-mean = 0.414
+alpha = 6.65
+beta = 9.35
+mean = 0.416
 
 [paths.K1-P1]
 alpha = 5.00
@@ -102,35 +102,35 @@ status = "seeded"
 alpha = 8.50
 beta = 8.50
 mean = 0.500
-score = 0.462
+score = 0.464
 status = "G0 run (W2-B2)"
 
 [paths.K3-P2]
-alpha = 4.50
-beta = 8.50
-mean = 0.346
-score = 0.354
-status = "G0 run (W2-B2)"
+alpha = 5.50
+beta = 9.50
+mean = 0.367
+score = 0.370
+status = "G0 run (NB-3)"
 
 [paths.K3-P3]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.287
+score = 0.289
 status = "G0 run (W2-B2)"
 
 [paths.K3-P4]
 alpha = 3.50
 beta = 6.50
 mean = 0.350
-score = 0.357
+score = 0.359
 status = "seeded"
 
 [paths.K3-P5]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.316
+score = 0.318
 status = "G0 run (W3-B5)"
 
 [paths.K4-P1]
@@ -169,11 +169,11 @@ score = 0.170
 status = "seeded"
 
 [paths.K5-P1]
-alpha = 12.50
-beta = 10.50
-mean = 0.543
-score = 0.505
-status = "G0 run (EC-K5)"
+alpha = 13.00
+beta = 11.00
+mean = 0.542
+score = 0.504
+status = "G0 run (NB-3)"
 
 [paths.K5-P2]
 alpha = 5.00
@@ -200,5 +200,5 @@ status = "G0 run (W2-B4)"
 alpha = 1.00
 beta = 9.00
 mean = 0.100
-score = 0.194
+score = 0.195
 status = "seeded"

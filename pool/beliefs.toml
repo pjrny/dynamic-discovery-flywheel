@@ -3,9 +3,9 @@
 # Decision score = 0.7 * entry mean + 0.3 * slice fertility mean.
 
 [fertility.?]
-alpha = 44.15
-beta = 110.45
-mean = 0.286
+alpha = 45.05
+beta = 111.35
+mean = 0.288
 
 [fertility.A]
 alpha = 2.00
@@ -58,14 +58,14 @@ beta = 8.30
 mean = 0.217
 
 [fertility.FIN]
-alpha = 9.20
-beta = 21.20
-mean = 0.303
+alpha = 9.50
+beta = 21.50
+mean = 0.306
 
 [fertility.GT]
-alpha = 9.20
-beta = 19.40
-mean = 0.322
+alpha = 9.50
+beta = 19.70
+mean = 0.325
 
 [fertility.K]
 alpha = 2.00
@@ -73,8 +73,8 @@ beta = 8.00
 mean = 0.200
 
 [fertility.LV]
-alpha = 3.35
-beta = 10.25
+alpha = 3.50
+beta = 10.70
 mean = 0.246
 
 [fertility.NT]
@@ -965,532 +965,532 @@ events = 1
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-02]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-03]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-04]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-05]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-06]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-07]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-08]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-09]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-10]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-11]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-12]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-13]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-14]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.301
+score = 0.302
 events = 1
 
 [entries.GT-15]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-16]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-17]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-18]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-19]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-20]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-21]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-22]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-23]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-24]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-25]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-26]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-27]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-28]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-29]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-30]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-31]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-32]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-33]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.GT-34]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-35]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-36]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-37]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-38]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.GT-39]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-40]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.272
+score = 0.273
 events = 1
 
 [entries.FIN-01]
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.353
+score = 0.354
 events = 1
 
 [entries.FIN-02]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.295
+score = 0.296
 events = 1
 
 [entries.FIN-03]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-04]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.295
+score = 0.296
 events = 1
 
 [entries.FIN-05]
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.353
+score = 0.354
 events = 1
 
 [entries.FIN-06]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.295
+score = 0.296
 events = 1
 
 [entries.FIN-07]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.295
+score = 0.296
 events = 1
 
 [entries.FIN-08]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.295
+score = 0.296
 events = 1
 
 [entries.FIN-09]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-10]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-11]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.196
+score = 0.197
 events = 0
 
 [entries.FIN-12]
-alpha = 3.50
-beta = 8.50
-mean = 0.292
-score = 0.295
-events = 1
+alpha = 4.50
+beta = 9.50
+mean = 0.321
+score = 0.317
+events = 2
 
 [entries.FIN-13]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.266
+score = 0.267
 events = 1
 
 [entries.FIN-14]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.266
+score = 0.267
 events = 1
 
 [entries.FIN-15]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-16]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.295
+score = 0.296
 events = 1
 
 [entries.FIN-17]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-18]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.266
+score = 0.267
 events = 1
 
 [entries.FIN-19]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-20]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.196
+score = 0.197
 events = 0
 
 [entries.FIN-21]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-22]
 alpha = 5.00
 beta = 7.00
 mean = 0.417
-score = 0.382
+score = 0.384
 events = 1
 
 [entries.FIN-23]
 alpha = 5.00
 beta = 7.00
 mean = 0.417
-score = 0.382
+score = 0.384
 events = 1
 
 [entries.FIN-24]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.266
+score = 0.267
 events = 1
 
 [entries.FIN-25]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.266
+score = 0.267
 events = 1
 
 [entries.FIN-26]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.295
+score = 0.296
 events = 1
 
 [entries.FIN-27]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-28]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-29]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-30]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.295
+score = 0.296
 events = 1
 
 [entries.FIN-31]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-32]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.266
+score = 0.267
 events = 1
 
 [entries.FIN-33]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.324
+score = 0.325
 events = 1
 
 [entries.FIN-34]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.237
+score = 0.238
 events = 1
 
 [entries.FIN-35]
 alpha = 5.00
 beta = 7.00
 mean = 0.417
-score = 0.382
+score = 0.384
 events = 1
 
 [entries.FIN-36]
 alpha = 3.00
 beta = 9.00
 mean = 0.250
-score = 0.266
+score = 0.267
 events = 1
 
 [entries.AN-01]
@@ -1893,11 +1893,11 @@ score = 0.220
 events = 1
 
 [entries.LV-05]
-alpha = 3.50
-beta = 8.50
-mean = 0.292
-score = 0.278
-events = 1
+alpha = 4.00
+beta = 10.00
+mean = 0.286
+score = 0.274
+events = 2
 
 [entries.LV-06]
 alpha = 3.00
@@ -2061,73 +2061,73 @@ score = 0.303
 events = 1
 
 [entries.GT-41]
-alpha = 2.50
-beta = 9.50
-mean = 0.208
-score = 0.242
-events = 1
+alpha = 3.50
+beta = 10.50
+mean = 0.250
+score = 0.273
+events = 2
 
 [entries.GT-42]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-43]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.330
+score = 0.331
 events = 1
 
 [entries.GT-44]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-45]
 alpha = 2.50
 beta = 9.50
 mean = 0.208
-score = 0.242
+score = 0.243
 events = 1
 
 [entries.GT-46]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.301
+score = 0.302
 events = 1
 
 [entries.GT-47]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.330
+score = 0.331
 events = 1
 
 [entries.GT-48]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.301
+score = 0.302
 events = 1
 
 [entries.GT-49]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.330
+score = 0.331
 events = 1
 
 [entries.GT-50]
 alpha = 1.50
 beta = 8.50
 mean = 0.150
-score = 0.202
+score = 0.203
 events = 0
 
 [entries.EX-01]
@@ -2218,21 +2218,21 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.303]
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.304]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.305]
@@ -2295,14 +2295,14 @@ events = 0
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.314]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.315]
@@ -2316,28 +2316,28 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.317]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.318]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.319]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.320]
@@ -2351,14 +2351,14 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.322]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.323]
@@ -2372,7 +2372,7 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.325]
@@ -2393,21 +2393,21 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.328]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.329]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.330]
@@ -2428,7 +2428,7 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.333]
@@ -2442,14 +2442,14 @@ events = 0
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.335]
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.336]
@@ -2477,14 +2477,14 @@ events = 0
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.340]
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.341]
@@ -2533,7 +2533,7 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.348]
@@ -2547,14 +2547,14 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.350]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.351]
@@ -2589,7 +2589,7 @@ events = 0
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.356]
@@ -2603,7 +2603,7 @@ events = 1
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.358]
@@ -2617,7 +2617,7 @@ events = 1
 alpha = 5.00
 beta = 7.00
 mean = 0.417
-score = 0.377
+score = 0.378
 events = 1
 
 [entries.360]
@@ -2645,56 +2645,56 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.364]
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.365]
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.366]
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.367]
 alpha = 5.00
 beta = 7.00
 mean = 0.417
-score = 0.377
+score = 0.378
 events = 1
 
 [entries.368]
 alpha = 5.00
 beta = 7.00
 mean = 0.417
-score = 0.377
+score = 0.378
 events = 1
 
 [entries.369]
 alpha = 5.00
 beta = 7.00
 mean = 0.417
-score = 0.377
+score = 0.378
 events = 1
 
 [entries.370]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.371]
@@ -2722,14 +2722,14 @@ events = 1
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.375]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.376]
@@ -2743,7 +2743,7 @@ events = 1
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.378]
@@ -2771,7 +2771,7 @@ events = 1
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.382]
@@ -2799,7 +2799,7 @@ events = 1
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.386]
@@ -2813,14 +2813,14 @@ events = 1
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.388]
 alpha = 5.00
 beta = 7.00
 mean = 0.417
-score = 0.377
+score = 0.378
 events = 1
 
 [entries.389]
@@ -2848,7 +2848,7 @@ events = 1
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.393]
@@ -2862,28 +2862,28 @@ events = 1
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.395]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.396]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.397]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.398]
@@ -2932,7 +2932,7 @@ events = 0
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.405]
@@ -2960,7 +2960,7 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.409]
@@ -2995,7 +2995,7 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.414]
@@ -3030,7 +3030,7 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.419]
@@ -3041,11 +3041,11 @@ score = 0.191
 events = 0
 
 [entries.420]
-alpha = 2.50
-beta = 9.50
-mean = 0.208
-score = 0.232
-events = 1
+alpha = 3.50
+beta = 10.50
+mean = 0.250
+score = 0.261
+events = 2
 
 [entries.421]
 alpha = 2.50
@@ -3072,7 +3072,7 @@ events = 1
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.425]
@@ -3142,7 +3142,7 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.435]
@@ -3156,7 +3156,7 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.437]
@@ -3212,28 +3212,28 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.445]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.446]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.447]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.448]
@@ -3261,7 +3261,7 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.452]
@@ -3331,7 +3331,7 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.462]
@@ -3345,7 +3345,7 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.464]
@@ -3359,7 +3359,7 @@ events = 1
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.466]
@@ -3380,7 +3380,7 @@ events = 0
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.469]
@@ -3450,7 +3450,7 @@ events = 1
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.479]
@@ -3464,7 +3464,7 @@ events = 1
 alpha = 5.00
 beta = 7.00
 mean = 0.417
-score = 0.377
+score = 0.378
 events = 1
 
 [entries.481]
@@ -3499,7 +3499,7 @@ events = 1
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.486]
@@ -3520,7 +3520,7 @@ events = 1
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.489]
@@ -3548,7 +3548,7 @@ events = 1
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.493]
@@ -3562,7 +3562,7 @@ events = 1
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.495]
@@ -3580,17 +3580,17 @@ score = 0.232
 events = 1
 
 [entries.497]
-alpha = 3.50
-beta = 8.50
-mean = 0.292
-score = 0.290
-events = 1
+alpha = 4.50
+beta = 9.50
+mean = 0.321
+score = 0.311
+events = 2
 
 [entries.498]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.499]
@@ -3653,14 +3653,14 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.508]
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.509]
@@ -3751,14 +3751,14 @@ events = 1
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.522]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.523]
@@ -3772,14 +3772,14 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.525]
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.526]
@@ -3807,7 +3807,7 @@ events = 1
 alpha = 3.50
 beta = 8.50
 mean = 0.292
-score = 0.290
+score = 0.291
 events = 1
 
 [entries.530]
@@ -3835,7 +3835,7 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.534]
@@ -3863,7 +3863,7 @@ events = 0
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.538]
@@ -3912,7 +3912,7 @@ events = 0
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.545]
@@ -3926,28 +3926,28 @@ events = 1
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.547]
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.548]
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.549]
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.550]
@@ -3975,7 +3975,7 @@ events = 1
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.554]
@@ -4010,7 +4010,7 @@ events = 1
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.559]
@@ -4080,28 +4080,28 @@ events = 0
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.569]
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.570]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.571]
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.572]
@@ -4129,7 +4129,7 @@ events = 0
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.576]
@@ -4150,7 +4150,7 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.579]
@@ -4164,7 +4164,7 @@ events = 1
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.581]
@@ -4185,14 +4185,14 @@ events = 1
 alpha = 4.50
 beta = 7.50
 mean = 0.375
-score = 0.348
+score = 0.349
 events = 1
 
 [entries.584]
 alpha = 4.00
 beta = 8.00
 mean = 0.333
-score = 0.319
+score = 0.320
 events = 1
 
 [entries.585]
@@ -4213,14 +4213,14 @@ events = 0
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.588]
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.589]
@@ -4234,21 +4234,21 @@ events = 1
 alpha = 1.50
 beta = 10.50
 mean = 0.125
-score = 0.173
+score = 0.174
 events = 1
 
 [entries.591]
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.592]
 alpha = 2.00
 beta = 10.00
 mean = 0.167
-score = 0.202
+score = 0.203
 events = 1
 
 [entries.593]
@@ -4294,11 +4294,11 @@ score = 0.261
 events = 1
 
 [entries.599]
-alpha = 4.00
-beta = 8.00
-mean = 0.333
-score = 0.319
-events = 1
+alpha = 5.00
+beta = 9.00
+mean = 0.357
+score = 0.336
+events = 2
 
 [entries.600]
 alpha = 2.50
