@@ -1,0 +1,285 @@
+{
+  "admissions": 0,
+  "confirmation": {
+    "policy": "tail",
+    "ticks_saved": 6,
+    "trials": [
+      {
+        "elapsed": [
+          15,
+          12
+        ],
+        "equal": true,
+        "fixture": "fe8050aceb68b4c803321b520e14241628f0c2c3e509c3fbc012ec02b928d8b2",
+        "trace_pins": [
+          "3b0f6db6e1e0a02d48ac1c7853cc28404e70a2e625e18352738abf8f023211a7",
+          "5834ea952e1200340a61c535193d7102c24e997294f368243bb5e545edf9c4b1"
+        ],
+        "work": [
+          44,
+          44
+        ]
+      },
+      {
+        "elapsed": [
+          12,
+          12
+        ],
+        "equal": true,
+        "fixture": "a3e834b5139bba2f5182272004b180082683886976328cd752c6df6f5204c1ae",
+        "trace_pins": [
+          "c36b5c9c72ffd8b9f6cca46974da2ea1a14abb1850897591124d50f4db939cc3",
+          "249499d39fb87fea73c3e16edbd52db151065cf57363b2fb19398fd0863c94f4"
+        ],
+        "work": [
+          42,
+          42
+        ]
+      },
+      {
+        "elapsed": [
+          12,
+          12
+        ],
+        "equal": true,
+        "fixture": "aabc9841daf6d5cd2e42fdf04f6f123c865c051c44a57d8701eff8d5e0c0cc0f",
+        "trace_pins": [
+          "53fcbac17cadd06be26884b23ce30e6df4fbf52416b6043eb7da70b40a7296d7",
+          "6f9266be3d1ebfaba4ba3aa8b21960cb2b03e2478ee655991160a4b5c906ab85"
+        ],
+        "work": [
+          44,
+          44
+        ]
+      },
+      {
+        "elapsed": [
+          16,
+          13
+        ],
+        "equal": true,
+        "fixture": "3292a1cecad79ca35a992adc7440e9cbf558f659fc706ac877dfad75596a1791",
+        "trace_pins": [
+          "0ce4f3698b3a01a861ddd57817d7c94bff82357e5fd46ce96431a9fcd5d7dcce",
+          "bc4cddbec05d783851f775b2ed7b1f6a34b57e5ebb8d3c7c5288c683e43df1bb"
+        ],
+        "work": [
+          42,
+          42
+        ]
+      }
+    ],
+    "valid": true
+  },
+  "development": [
+    {
+      "policy": "short",
+      "ticks_saved": -3,
+      "trials": [
+        {
+          "elapsed": [
+            14,
+            14
+          ],
+          "equal": true,
+          "fixture": "d938582712c184e6ceb41319e2fa14325a3d8c3d6345cead9bcd6ff667e19fb2",
+          "trace_pins": [
+            "3031d2e0febb4a080ec3156f052b48cbae01c7642d79ae47517dd6a86c3e8cf1",
+            "ce8854a4d8d83ff023fc101115767ced601c116ce74daf67d9c3d4ac0a830623"
+          ],
+          "work": [
+            38,
+            38
+          ]
+        },
+        {
+          "elapsed": [
+            13,
+            12
+          ],
+          "equal": true,
+          "fixture": "3bf8b5879ac2d1ed6b0f96d737066250122c8ff95937f80814a4f152aa76036f",
+          "trace_pins": [
+            "b9fc24d12a80fe87ce4484f76c0e7fc3529dce3ad3e42becfb3d7a0a4af59bdd",
+            "7a3e8cb17e6cd2810fa9fa54ed6b31bd72120f54ed9026c0f4498fa90aa26802"
+          ],
+          "work": [
+            36,
+            36
+          ]
+        },
+        {
+          "elapsed": [
+            11,
+            12
+          ],
+          "equal": true,
+          "fixture": "d52e1a47ee1ad0740206af11a58d49cec58a3734fbb886ae28980c2ba94348de",
+          "trace_pins": [
+            "c0b2545bfd39391bc6880f2d116031709592129eaab0ab477550885da77d99ea",
+            "0efa9ab2f7f5af9b8ba1fdc311f53a3463c4d6b4db3e79e6c027b3fe44002f98"
+          ],
+          "work": [
+            38,
+            38
+          ]
+        },
+        {
+          "elapsed": [
+            12,
+            14
+          ],
+          "equal": true,
+          "fixture": "6174f2c068065de71140aeac815074c5ee8393e95674ec06752b5330bc6fb575",
+          "trace_pins": [
+            "6c12a1a0e56073b46120157ea5153c3b6bb50e4f8b478dd161e5d63e38a80150",
+            "176b00cc025f76ca332e242e8a45be95a6a2c24811936ea2036a8eeacf4978ed"
+          ],
+          "work": [
+            40,
+            40
+          ]
+        },
+        {
+          "elapsed": [
+            17,
+            18
+          ],
+          "equal": true,
+          "fixture": "501f6f23b5d3d56f693590cf64bef1a3d5b09181a492ef42b69fa952177aa9f3",
+          "trace_pins": [
+            "e2c6847630ca1debdd47aa1a79e6d0d7a7a389a077d82c57b08aeb24781c4161",
+            "d9780e53647df6823755a8289c09c9e5670b815da5dbe9daf3ef7c2b284c47bf"
+          ],
+          "work": [
+            52,
+            52
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "policy": "tail",
+      "ticks_saved": 9,
+      "trials": [
+        {
+          "elapsed": [
+            14,
+            10
+          ],
+          "equal": true,
+          "fixture": "d938582712c184e6ceb41319e2fa14325a3d8c3d6345cead9bcd6ff667e19fb2",
+          "trace_pins": [
+            "3031d2e0febb4a080ec3156f052b48cbae01c7642d79ae47517dd6a86c3e8cf1",
+            "67821ca3be6a5e6e56f0d806b296ff06fd479e0ba36f7723fc88335d4a2f4ff3"
+          ],
+          "work": [
+            38,
+            38
+          ]
+        },
+        {
+          "elapsed": [
+            13,
+            11
+          ],
+          "equal": true,
+          "fixture": "3bf8b5879ac2d1ed6b0f96d737066250122c8ff95937f80814a4f152aa76036f",
+          "trace_pins": [
+            "b9fc24d12a80fe87ce4484f76c0e7fc3529dce3ad3e42becfb3d7a0a4af59bdd",
+            "02e1000c48b0606eb8c664cf867284de2139845e640c272887645a95ba33ac8f"
+          ],
+          "work": [
+            36,
+            36
+          ]
+        },
+        {
+          "elapsed": [
+            11,
+            11
+          ],
+          "equal": true,
+          "fixture": "d52e1a47ee1ad0740206af11a58d49cec58a3734fbb886ae28980c2ba94348de",
+          "trace_pins": [
+            "c0b2545bfd39391bc6880f2d116031709592129eaab0ab477550885da77d99ea",
+            "9c8b39eeae9fdf1a7ca56d66eb2fe949763cbb7b9887662fd33f37e4dfb0993c"
+          ],
+          "work": [
+            38,
+            38
+          ]
+        },
+        {
+          "elapsed": [
+            12,
+            11
+          ],
+          "equal": true,
+          "fixture": "6174f2c068065de71140aeac815074c5ee8393e95674ec06752b5330bc6fb575",
+          "trace_pins": [
+            "6c12a1a0e56073b46120157ea5153c3b6bb50e4f8b478dd161e5d63e38a80150",
+            "00a601eeae1e83c6a15da7d1d7b0432f32d6c883d6774e6349a7114a448ef241"
+          ],
+          "work": [
+            40,
+            40
+          ]
+        },
+        {
+          "elapsed": [
+            17,
+            15
+          ],
+          "equal": true,
+          "fixture": "501f6f23b5d3d56f693590cf64bef1a3d5b09181a492ef42b69fa952177aa9f3",
+          "trace_pins": [
+            "e2c6847630ca1debdd47aa1a79e6d0d7a7a389a077d82c57b08aeb24781c4161",
+            "282a93a83be2520276e5db9547cebb5f3abb5d5c59a61ae3b3be1e65209d8315"
+          ],
+          "work": [
+            52,
+            52
+          ]
+        }
+      ],
+      "valid": true
+    }
+  ],
+  "grade": null,
+  "meets_toy_criterion": true,
+  "plan": {
+    "contract": {
+      "admission": false,
+      "alternatives": [
+        "short",
+        "tail"
+      ],
+      "baseline": "fifo",
+      "candidate": "typed-dag/0.1.0",
+      "cap": 128,
+      "checks": "two-seats-and-exact-check/1",
+      "code": {
+        "graph.py": "9b241378df7107437e75b0e530ecbf83028dc155148621fc145972cc0ca558ef",
+        "protocol.py": "5442057d2e1e00222c225946b50626f95fc98e68ebc8bf7a2025738e1dd8b044",
+        "simulation.py": "1ee734e00041514b55a84223749f26a26ed2908cf76e78a2298ef73376f4fb05"
+      },
+      "confirm": "5db7d9501f5063649aeb45e994a57f88aa4eb876fa37aa70d02e68083cf42fef",
+      "confirmation": "identical checked outputs and work, lower total, no slower individual fixture",
+      "controls": "premise-and-seven-squared/1",
+      "dev": "93b2212e5a764310c5aa2f3ae3847cd7168f5145348d732f70a131bc9d4d0b1c",
+      "method": "sum-of-squares/1",
+      "profile": "integer-inclusive/1",
+      "registry": "c556159cd25248a3e59d9a0dc0262ca4074767a41eb661fc758f9745eb85139a",
+      "rules": "closed-review/1",
+      "runtime": "two-lanes/1",
+      "selection": "min development total ticks, strict improvement, fixed policy order on ties"
+    },
+    "id": "1727cb82008683da7ff7652040f28530920b077c446a55a779669e5f5f9a4e56"
+  },
+  "policy_changed": false,
+  "selected": "tail",
+  "selection_pin": "26cb4817c364226677d9a104c965d90df786905ac713237c4f88fa5d220d4ed4",
+  "synthetic_only": true
+}

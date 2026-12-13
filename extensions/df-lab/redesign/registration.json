@@ -1,0 +1,29 @@
+{
+  "contract": {
+    "admission": false,
+    "alternatives": [
+      "short",
+      "tail"
+    ],
+    "baseline": "fifo",
+    "candidate": "typed-dag/0.1.0",
+    "cap": 128,
+    "checks": "two-seats-and-exact-check/1",
+    "code": {
+      "graph.py": "9b241378df7107437e75b0e530ecbf83028dc155148621fc145972cc0ca558ef",
+      "protocol.py": "5442057d2e1e00222c225946b50626f95fc98e68ebc8bf7a2025738e1dd8b044",
+      "simulation.py": "1ee734e00041514b55a84223749f26a26ed2908cf76e78a2298ef73376f4fb05"
+    },
+    "confirm": "5db7d9501f5063649aeb45e994a57f88aa4eb876fa37aa70d02e68083cf42fef",
+    "confirmation": "identical checked outputs and work, lower total, no slower individual fixture",
+    "controls": "premise-and-seven-squared/1",
+    "dev": "93b2212e5a764310c5aa2f3ae3847cd7168f5145348d732f70a131bc9d4d0b1c",
+    "method": "sum-of-squares/1",
+    "profile": "integer-inclusive/1",
+    "registry": "c556159cd25248a3e59d9a0dc0262ca4074767a41eb661fc758f9745eb85139a",
+    "rules": "closed-review/1",
+    "runtime": "two-lanes/1",
+    "selection": "min development total ticks, strict improvement, fixed policy order on ties"
+  },
+  "id": "1727cb82008683da7ff7652040f28530920b077c446a55a779669e5f5f9a4e56"
+}

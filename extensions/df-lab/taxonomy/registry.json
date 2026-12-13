@@ -1,0 +1,22 @@
+{
+  "namespace": "structural/finite",
+  "version": "1.0.0",
+  "scope": "development fixtures only",
+  "relations": {
+    "1": "requires",
+    "2": "tests",
+    "3": "invalidates"
+  },
+  "classes": [
+    "exact",
+    "broader",
+    "narrower",
+    "overlap",
+    "conflict",
+    "unknown"
+  ],
+  "crosswalk_version": "1.0.0",
+  "reviews": [],
+  "unknown": "hold",
+  "automatic_mapping": false
+}
