@@ -1,0 +1,28 @@
+id	source_path	line	date	batch	gate	reading	q	w	prior_mean	posture	artefact	arm	agree	escalated	roster_id_match	source_sha256
+487	state/nb-fragments/nb1-results.jsonl	1	2026-12-09	NB-1	G0	FLAT	0.5	2	0.25	logical	artifacts/nb1-ebbi-ab.md	AB			True	8202e15bbb65d1fdcac88eefafe30a39bd131a9974991d70d5b05a06953555f7
+ERD-10	state/nb-fragments/nb1-results.jsonl	2	2026-12-09	NB-1	G0	FLAT	0.5	2	0.25	logical	artifacts/nb1-ebbi-ab.md	AB			True	e3ef9a736b861e152b0e4f64a25e0a2c8db577df2a9bc26fcc0af81a052ab378
+EX-01	state/nb-fragments/nb1-results.jsonl	3	2026-12-09	NB-1	G0	FLAT	0.5	2	0.2917	logical	artifacts/nb1-ebbi-ab.md	AB			True	180ace2a5ca4084306faebe736020f5af4fe0e1ea2552e6075c0cfb65f9524df
+NT-42	state/nb-fragments/nb1-results.jsonl	4	2026-12-09	NB-1	G0	FLAT	0.5	2	0.2917	logical	artifacts/nb1-ebbi-ab.md	AB			True	ac9a6c112f732e6fefd5b652264bb3ed077308913395c8148e075901da9fd177
+NT-60	state/nb-fragments/nb1-results.jsonl	5	2026-12-09	NB-1	G0	FLAT	0.25	2	0.25	logical	artifacts/nb1-ebbi-ab.md	AB			True	38e7d9b9317b14220a6858f1bc6f55593798e8b26f2766eb48ebc42ec4dfce61
+QI-04	state/nb-fragments/nb1-results.jsonl	6	2026-12-09	NB-1	G0	FLAT	0.25	2	0.25	logical	artifacts/nb1-ebbi-ab.md	AB			True	38c94c463c6fd1ecd3b13de63115a383d815c2200119f4d0e335e1b8409588e7
+325	state/nb-fragments/nb1-results.jsonl	7	2026-12-09	NB-1	G0	FLAT	0.25	2	0.2083	logical	artifacts/nb1-ebbi-ab.md	A			True	0008dcf206f596dff9dcd118c170f914bb2e4c1159f3fae4f94b7ace6495fe42
+326	state/nb-fragments/nb1-results.jsonl	8	2026-12-09	NB-1	G0	FLAT	0.25	2	0.2083	logical	artifacts/nb1-ebbi-ab.md	A			True	357fce93bc75813e7d2216a06a14fe74e3b8be1d7fa8e18bec20be15de055224
+337	state/nb-fragments/nb1-results.jsonl	9	2026-12-09	NB-1	G0	FLAT	0.5	2	0.25	logical	artifacts/nb1-ebbi-ab.md	B			True	708b9fee74278b6f41d95b0b4aa29050135c6a8d607cfecd1a00be369f85c8b8
+353	state/nb-fragments/nb1-results.jsonl	10	2026-12-09	NB-1	G0	FLAT	0.5	2	0.25	logical	artifacts/nb1-ebbi-ab.md	B			True	724df0f7d593834f8154acc81f3c92e129a59265324b7262835b1b17041e50b6
+487	state/nb-fragments/nb2-results.jsonl	1	2026-12-09	NB-2	NB2	FLAT	0.5	2	0.25	logical	artifacts/nb2-disagreement-detector.md		True	False	True	e783154ffd0fc7f22b738186d0474ca2e860a86be0f4b65127f3d47f9452eacf
+ERD-10	state/nb-fragments/nb2-results.jsonl	2	2026-12-09	NB-2	NB2	FLAT	0.5	2	0.25	logical	artifacts/nb2-disagreement-detector.md		True	False	True	cf18cbcbbc8d5642c102547fd9d2e528cca825f1be78f5e7be6ab47d69abfe21
+EX-01	state/nb-fragments/nb2-results.jsonl	3	2026-12-09	NB-2	NB2	FLAT	0.5	2	0.2917	logical	artifacts/nb2-disagreement-detector.md		True	False	True	722170ad999a3609fdaf0e64e364e966d9bb98310ce869cd7efbba7c94772f1f
+NT-42	state/nb-fragments/nb2-results.jsonl	4	2026-12-09	NB-2	NB2	FLAT	0.5	2	0.2917	logical	artifacts/nb2-disagreement-detector.md		True	False	True	fa06febc3bcd1e4f275b2712c8b80b34ce556974761d9887f3cad8137751ce99
+NT-60	state/nb-fragments/nb2-results.jsonl	5	2026-12-09	NB-2	NB2	FLAT	0.25	2	0.25	logical	artifacts/nb2-disagreement-detector.md		True	False	True	d7c0191b924b5321f0b83ec7ee3a920eeae0b4dcf9edcb101cebf6b8a466e684
+QI-04	state/nb-fragments/nb2-results.jsonl	6	2026-12-09	NB-2	NB2	FLAT	0.25	2	0.25	logical	artifacts/nb2-disagreement-detector.md		True	False	True	b29216f953f2e20f8aa4f5b530c2d13400b73f73d30ad82e9dc9e000773b0bd9
+325	state/nb-fragments/nb2-results.jsonl	7	2026-12-09	NB-2	NB2	FLAT	0.25	2	0.2083	logical	artifacts/nb2-disagreement-detector.md		True	False	True	7846f0f3947875662859a6f6e788a1fc20e9dc0d720ea1cac14af7f097e0a8dd
+326	state/nb-fragments/nb2-results.jsonl	8	2026-12-09	NB-2	NB2	FLAT	0.25	2	0.2083	logical	artifacts/nb2-disagreement-detector.md		True	False	True	00941b449d6e4d89107bb47e0cf9a345de5259de22fdf479383ed75910d428f2
+337	state/nb-fragments/nb2-results.jsonl	9	2026-12-09	NB-2	NB2	FLAT	0.5	2	0.25	logical	artifacts/nb2-disagreement-detector.md		True	False	True	9d3ccb702a99ab1af3e36c60b5f5d35ec2a05cfcf405686a99f4bad5d5ed8f08
+353	state/nb-fragments/nb2-results.jsonl	10	2026-12-09	NB-2	NB2	FLAT	0.5	2	0.25	logical	artifacts/nb2-disagreement-detector.md		True	False	True	173f69ad4ac40c65aff50eea25c0906aabce37aa0410ff77205dadc879464a0a
+330	state/nb-fragments/nb2-results.jsonl	11	2026-12-09	NB-2	NB2	FLAT	0.25	2	0.2083	logical	artifacts/nb2-disagreement-detector.md		True	False	True	169efe67c5b60a9e6b509dec77d493b2e8af6066d12beb4b355d2db5965e5f9b
+348	state/nb-fragments/nb2-results.jsonl	12	2026-12-09	NB-2	NB2	FLAT	0.25	2	0.2083	logical	artifacts/nb2-disagreement-detector.md		True	False	True	abd37b01d5a0b2746c8d3c9ac24cb9509458406b7e23052c3f24b772f44878d6
+358	state/nb-fragments/nb2-results.jsonl	13	2026-12-09	NB-2	NB2	FLAT	0.5	2	0.25	logical	artifacts/nb2-disagreement-detector.md		True	False	True	17e6707b9e0f555526144d7f2624d2c9e6e575e41a4e6c259eba3ed6331c67f0
+K3-P2	state/nb-fragments/nb3-results.jsonl	1	2026-12-09	NB-3	G0	NON-FLAT	0.5	2	0.346	logical	artifacts/nb3-witness-first-k3k5.md				False	bd08c0d919dc432d4483973b1a0de29681181d3ae13bb07f5021e2a5009bb7ff
+K5-P1	state/nb-fragments/nb3-results.jsonl	2	2026-12-09	NB-3	G1	FLAT	0.5	1	0.543	logical	artifacts/nb3-witness-first-k3k5.md				False	abdf07842b4ccd16286dbafe7200d41ce2299fabcce05c0c03ac575f167a76a6
+K4-P1	state/nb-fragments/nb4-results.jsonl	1	2026-12-09	NB-4	G0	FLAT	0.5	2	0.35	logical	artifacts/nb4-k4-dsl-transcription.md				False	8911b6032410887d41341b764e847da936142f301c5fad3609c84e8aff74bf83
+NB-5	state/nb-fragments/nb5-results.jsonl	1	2026-12-09	NB-5	G0	FLAT	0.5	2	0.4	logical	artifacts/nb5-m7-pilot.md				False	b00bdd2a5c63a3f66adf80189fce9d429af6f244443074b928c2cbfaf1eb44be

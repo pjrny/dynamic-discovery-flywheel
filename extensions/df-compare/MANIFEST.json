@@ -1,0 +1,30 @@
+{
+  "base": "fc18d12d7f2981af8aee13af464065bb820f3dd8",
+  "comparison_schema": "sealed-comparison/0.2.0",
+  "framework_compatibility": "local integer controls only",
+  "imported_versions": {
+    "extensions/df-checks/MANIFEST.json": "70c4a7c667dd8f4bafc1ff5aedb861b00378864d7012ac3b40244b4febeab720",
+    "extensions/df-interval/MANIFEST.json": "37c97732b828f164552b211cef42312c90e7a2a87cc52cd44181937109912782",
+    "extensions/df-lab/MANIFEST.json": "1c9a09f873030d88891865ebd44c7a4127fe76c313e4bebd4683ac7f51dfd5af"
+  },
+  "members": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    ".gitignore": "71c986dd1f1ae1a50662dd07ad1cafd69936d6861e5f733f9978bf4af941b0ef",
+    "README.md": "6fb35edac158bbfcd907a55d7b359bb30a128be68dca7df69a84997324bf5880",
+    "closed.py": "f8aaa1c3f81d49eb3580c42437099e330f7b45994f939527f5172ecf888b73d1",
+    "compare_offline.py": "7e63b119b2a97b1fe42da5724d5a14d99e3ee15dfd6e34f2c658fca47913f66b",
+    "custody.py": "6802663b938dc567186b6874d8f930ee7687a76896cafc89cadfa20734f0cf22",
+    "evidence/QUICKSTART.md": "bcaa51d78d27e381c560629a7d46c54034d6cc9c3582f7886473523b5bc74790",
+    "evidence/checks.py": "9c079c848ae85dee27911b106d21dd6d374ea3274b9c7132d06eedb23538169a",
+    "evidence/test_checks.py": "017b1fe6de8d344d5c58d2c3e96489c70e1d5f0d434501e63bebc82328e345af",
+    "meter.md": "c8e00e4af334426598a37aa5c6f3ac30e0d78c832fcfe870151ba009f8a50dec",
+    "meter.py": "d1c8fe51fc84673c8494baa376e792753b774f76c72ea7af7f0984fa893ad945",
+    "meter_tests.py": "6563328e4eef95b353594c3e395718e9e933ca2bb87432b7aa404c4a6959e4db",
+    "test_closed.py": "54111412cfe6fbdd757df3ccafac8c008b3d1524c4981ad3b304d196b98a2f87",
+    "test_custody.py": "48d6d68e3c6361eead7aa2c7bfd1e68c739d58dfbb6d56f2f6e67bad9075b641"
+  },
+  "package": "0.2.0",
+  "parent_lab": "1c9a09f873030d88891865ebd44c7a4127fe76c313e4bebd4683ac7f51dfd5af",
+  "schema": "offline-compare-candidate/1",
+  "scope": "software controls only"
+}

@@ -1,0 +1,7 @@
+*
+!*.py
+!*.md
+!original.json
+!MANIFEST.json
+!.gitignore
+!.gitattributes

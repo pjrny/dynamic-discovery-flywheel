@@ -1,0 +1,12 @@
+*
+!.gitattributes
+!.gitignore
+!MANIFEST.json
+!README.md
+!block_check.py
+!block_solve.py
+!edges.py
+!fixtures.py
+!oracle.py
+!solver.py
+!test_profiles.py

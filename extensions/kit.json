@@ -1,0 +1,150 @@
+{
+  "approval": false,
+  "authority": "software verification only",
+  "base": "fc18d12d7f2981af8aee13af464065bb820f3dd8",
+  "development_profile": "bec1e3068ad392af8c33c2d5046926350c56ce422591a34bf95c077b8e75774a",
+  "development_registry": "cc23d615087601ea56c4a0eff345fadceea0c7f005d391ec980e495a2d6c1362",
+  "evidence": {
+    "directory": "reports/evidence-fw-2026-12-09-r2",
+    "members": {
+      ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "README.md": "27df5ddddfe670d61a0d5405f607ec28b9a9fb76b56dceaac564aff74fd86498",
+      "batches.tsv": "b17417930b2326fe84d238bf7af1b6a034a2289bfc045efff53e499af5bc422e",
+      "rebuild.py": "68f8d512cc1343ddea48eac56440db2cd134244de7148e4be37b105920a7f502",
+      "references.tsv": "ad72278059ba08dabacb9108f8ceb0da9d4f49b13397892914f8eee870a80a4b",
+      "sources.json": "fde04b019576305c01eb2da40e74acc25fff0b65d3ee7c263b6164b4bee6f4f0"
+    }
+  },
+  "file_count": 184,
+  "framework": "fw-2026-12-09-r2",
+  "framework_manifest": "e15862e160abaab4140552b470b7be1cd215054372bda1e19b08b6b42b644928",
+  "governance": "66a9b87e96540764f25c4d5e3bd238c6be50a6431691c7f2604061f40a91f052",
+  "guides": {
+    ".gitattributes": "7a0221af4e32767333515d599afc0acf8d0d9b6d61bf3955fe837df957fce366",
+    "README.md": "ef38e5a8f628c2870b90dc460950cb87ebcefcd395b7e2ea953de668449dec73"
+  },
+  "history": "optional local pinned public data",
+  "launcher_sha256": "516266b5ddb1d7e196d51f6dd99f1a5c0ceed1c2d8e4afb97c30bb32149043a2",
+  "modules": {
+    "df-certificates": {
+      "members": 10,
+      "purpose": "exact graph predicates and signed profile controls",
+      "schema": "generated-certificates/1",
+      "sha256": "7a0702627fc9f4b62e56cea6408e0b339e18f21f3712c7071b5aaebd229b02e3",
+      "version": "0.1.0"
+    },
+    "df-checks": {
+      "members": 16,
+      "purpose": "measurement fixtures",
+      "schema": "finite-measurements/1",
+      "sha256": "70c4a7c667dd8f4bafc1ff5aedb861b00378864d7012ac3b40244b4febeab720",
+      "version": "0.1.1"
+    },
+    "df-compare": {
+      "members": 14,
+      "purpose": "closed comparison controls",
+      "schema": "offline-compare-candidate/1",
+      "sha256": "c7ab57e6cf5083c35bbe31f7eb8049ef377c899ea6b19a784d522dadb826d744",
+      "version": "0.2.0"
+    },
+    "df-finite": {
+      "members": 7,
+      "purpose": "finite certificate checks",
+      "schema": "finite-check-manifest/1",
+      "sha256": "afde76d03dc250dfbb10b4cec25fc7a57a413e66c865997586ce800d15b24b5f",
+      "version": "1.0.0"
+    },
+    "df-interval": {
+      "members": 14,
+      "purpose": "previous cooperative scheduling reference",
+      "schema": "interval-pack/1",
+      "sha256": "37c97732b828f164552b211cef42312c90e7a2a87cc52cd44181937109912782",
+      "version": null
+    },
+    "df-lab": {
+      "members": 51,
+      "purpose": "role and ledger controls",
+      "schema": "review-pack/1",
+      "sha256": "1c9a09f873030d88891865ebd44c7a4127fe76c313e4bebd4683ac7f51dfd5af",
+      "version": null
+    },
+    "df-learning": {
+      "members": 8,
+      "purpose": "read-only public history",
+      "schema": "learning-replay/1",
+      "sha256": "33ee7aaabfbd5f7c81135b720ef0a8d35c29509d9e53292db6dd2e1a1c9ce39c",
+      "version": "0.1.0"
+    },
+    "df-order": {
+      "members": 4,
+      "purpose": "ordered family review on generated data",
+      "schema": "order-manifest/1",
+      "sha256": "849e940dc794db9cc3cf644a10dd02d1a5bb9e71f493fc22dbf3b8fa96ac17cd",
+      "version": "0.1.0"
+    },
+    "df-profiles": {
+      "members": 10,
+      "purpose": "representation checks",
+      "schema": "df-profiles/1",
+      "sha256": "458bfec35c51d10b6bf921f4bab2de392b64637d793e5c33fe7d3c6e49524c5c",
+      "version": "0.1.0"
+    },
+    "df-recovery": {
+      "members": 4,
+      "purpose": "generated durable journal tests",
+      "schema": "recovery-manifest/1",
+      "sha256": "3128e864c7424925ba11db72728c60dda88f6fbb7be646e88c9d9b235cade15d",
+      "version": "0.1.0"
+    },
+    "df-relay": {
+      "members": 11,
+      "purpose": "current engineering handoff",
+      "schema": "relay-lab/4",
+      "sha256": "bb0005e81eae7d5743e6a859fcf77b3636111470aeb984899d33c63281e199e7",
+      "version": "0.1.0"
+    },
+    "df-review": {
+      "members": 4,
+      "purpose": "local referrals for structured private evidence",
+      "schema": "review-manifest/1",
+      "sha256": "f25bdd930eee9000a47b96591271bfebef7479b6ebb8edcf720235bb4cfb3f09",
+      "version": "0.1.0"
+    },
+    "df-sparse": {
+      "members": 8,
+      "purpose": "sparse paired review controls",
+      "schema": "sparse-comparison-manifest/1",
+      "sha256": "6e561227f612ffed4a2e9e96783f4fc50172acc37744758ee153499328e1faa1",
+      "version": "0.3.0"
+    },
+    "df-witnesses": {
+      "members": 5,
+      "purpose": "generated fixed-assignment tests",
+      "schema": "witness-manifest/1",
+      "sha256": "5fca4ce442e3ef7b19660d89e400502c91c7e1f49c3d869e0c68078835c417a2",
+      "version": "0.1.0"
+    }
+  },
+  "native_assumptions": null,
+  "native_taxonomy": null,
+  "original": "ea91f118396c79199bc4e954ff6f593dbc3d37f8",
+  "python": "3.12",
+  "report": {
+    "directory": "reports/fw-2026-12-09-r2",
+    "edition": "fw-2026-12-09-r2",
+    "members": {
+      ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+      "README.md": "a42de460014b9b6974e0772b08e807482df45b789e45eb2fe9a575d6e416cf06",
+      "cases.tsv": "93bf4ef512fce09ae72e3a10d3294aea0a3cfd31a08943f608d47b0d06737888",
+      "events.tsv": "9665773717b6bac3dbcc9e5db52400145c6498ab645a1f07435b122574802c3a",
+      "families.tsv": "fb8c60272b99dac1e7363edde04aa480e7edc317b44d7db22b6379f16eafd0cd",
+      "fragments.tsv": "746fa468f339cc310c52437404004cc27a8edaeb9354b0dd5a5d1521a8d9936b",
+      "original.json": "2339f4cac6bbe9eb88e2100758b7d6913742cf34543bbecebcdf10276a338258",
+      "rebuild.py": "813561b90b52dfacac6b83cf3ebc8b6a1bd8bc4e47c5855350b6c5b632953253",
+      "snapshot.json": "8790ca5d9c27158a33852258d76e06e8fa4cf1802e2c32f906cdba82e41f46b9",
+      "source_verify.py": "9e06f15b80717dafc857af302e78af1c2c5dc7e11f56dc178f5842e846ad7070"
+    }
+  },
+  "rubric": "370a7a9ea19991ae03629ae653ee2ef7bec7fb4cad3335a840c3418ea8061f3d",
+  "schema": "offline-kit/1.6"
+}

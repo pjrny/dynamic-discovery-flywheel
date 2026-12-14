@@ -1,0 +1,7 @@
+*
+!*.py
+!*.md
+!MANIFEST.json
+!.gitignore
+!.gitattributes
+!evidence/

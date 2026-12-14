@@ -1,0 +1,15 @@
+{
+  "admissions": 0,
+  "files": {
+    "README.md": "b97ad4e983bc99b9c01fbf5f96a2b5665f9cf0179d1e7f0d315bef32ae9f7340",
+    "fixtures.json": "a1be31c91486c95403500ff9c0bbfdc6df4cf54c9b1b6dba23d71df9fcf712e1",
+    "kernel.py": "e05df8bbf4c250b81ac3e060c30310f25b6201b53bc56036a07b007bcb5c6a27",
+    "oracle.py": "fa48e995d8b9fcb006e4aa832982308014343cc8aa5c100143c9247bb7d80f00",
+    "test_vectors.py": "80bcaced8f64884c94c7cbb03d8f5931b2acec696872f2239e9c1e0797332f94"
+  },
+  "package": "df-witnesses/0.1.0",
+  "schema": "witness-manifest/1",
+  "scientific_q": null,
+  "scope": "generated fixed assignments",
+  "version": "0.1.0"
+}
