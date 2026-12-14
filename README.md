@@ -1,5 +1,7 @@
 # Discovery Flywheel
 
+[**Results and run index**](results/README.md)
+
 A governed, evaluator-first framework for running AI agents against open
 mathematical problems — built so that the system's *governance* is the
 product: exact evaluators before claims, controls before scoring, calibrated
