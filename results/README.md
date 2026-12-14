@@ -5,7 +5,7 @@ This index links to public run records. It is separate from the original results
 | Run | Coverage | What it supports |
 | --- | --- | --- |
 | [Original Quick Sweep](../artifacts/quick-sweep-600-report.md) | 600-entry pool; 416 entries scored at G0, as reported | Baseline triage and evaluator readings. The report records no non-FLAT readings or PEAKING flags. |
-| Private AI | No public export yet | Listed separately; no score or independent comparison claimed. |
+| Private AI | 600 cases tracked: 273 unscored technical returns and 327 held or unfinished. | No qualifying independent comparisons. |
 
 [Download the run index (CSV)](runs.csv)
 
