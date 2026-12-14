@@ -1,0 +1,36 @@
+{
+  "independent_model_comparison": false,
+  "positions": 600,
+  "reference": "ea91f118396c79199bc4e954ff6f593dbc3d37f8",
+  "routing": {
+    "Joint": {
+      "brier": 0.461907,
+      "exact_family_matches": 417,
+      "finite_profiles": 2,
+      "log_loss": 1.046853,
+      "missing_report_paths": 0,
+      "positions": 600,
+      "readings": 422
+    },
+    "Portable": {
+      "brier": 0.409199,
+      "exact_family_matches": 439,
+      "finite_profiles": 2,
+      "log_loss": 1.307219,
+      "missing_report_paths": 0,
+      "positions": 600,
+      "readings": 422
+    },
+    "Solo": {
+      "brier": 0.796024,
+      "exact_family_matches": 377,
+      "finite_profiles": 2,
+      "log_loss": 1.942637,
+      "missing_report_paths": 0,
+      "positions": 600,
+      "readings": 422
+    }
+  },
+  "scientific_grade": null,
+  "task": "five-fold retrospective evaluator-family classification"
+}
