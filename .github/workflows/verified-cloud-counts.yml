@@ -1,0 +1,68 @@
+name: Publish verified cloud counts
+# Write identical unscored UTC totals to the reports branch and main's open-run ledger.
+# UTC. First run closes Dec 14. Dec 22–24 reconcile missed reports.
+# Cron has no year field. The absolute cutoff below precedes all HTTP.
+# Remove this workflow after the final 2026-12-24 reconciliation.
+'on':
+  schedule:
+    - cron: '23 1 15-24 12 *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: verified-cloud-counts-43
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.repository == 'pjrny/dynamic-discovery-flywheel' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.repository.default_branch == 'main' &&
+      github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify pinned publisher on the triggering main commit
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 -I -B -S - <<'PY'
+          from datetime import datetime, timezone
+          import hashlib
+          import http.client
+          import os
+          import re
+          import ssl
+          import sys
+
+          today = datetime.now(timezone.utc).date().isoformat()
+          if not "2026-12-15" <= today <= "2026-12-24":
+              print("Outside the reporting window.")
+              sys.exit(0)
+          sha = os.environ["GITHUB_SHA"]
+          if (os.environ["GITHUB_REPOSITORY"] != "pjrny/dynamic-discovery-flywheel"
+                  or os.environ["GITHUB_REF"] != "refs/heads/main"
+                  or not re.fullmatch("[0-9a-f]{40}", sha)):
+              sys.exit("Unexpected publishing source")
+          path = "/repos/pjrny/dynamic-discovery-flywheel/contents/tools/cloud_counts.py?ref=" + sha
+          try:
+              conn = http.client.HTTPSConnection("api.github.com", timeout=15, context=ssl.create_default_context())
+              try:
+                  conn.request("GET", path, headers={"Accept": "application/vnd.github.raw+json",
+                               "User-Agent": "verified-cloud-counts",
+                               "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"]})
+                  response = conn.getresponse()
+                  code = response.read(32769)
+              finally:
+                  conn.close()
+          except Exception:
+              sys.exit("Cannot read the publisher from main")
+          expected = "c967fa377548a64f717d1fc669bd1e950749d857fdf2bba3c92370d523dfb8e1"
+          if response.status != 200 or len(code) > 32768 or hashlib.sha256(code).hexdigest() != expected:
+              sys.exit("Publisher identity mismatch")
+          exec(compile(code, "tools/cloud_counts.py", "exec"), {"__name__": "__main__"})
+          PY

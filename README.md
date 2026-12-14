@@ -1,5 +1,7 @@
 # Discovery Flywheel
 
+[Open cloud runs and daily reliability counts](ledger/cloud-open-runs/README.md) | [Ledger guide](ledger/README.md)
+
 A governed, evaluator-first framework for running AI agents against open
 mathematical problems — built so that the system's *governance* is the
 product: exact evaluators before claims, controls before scoring, calibrated

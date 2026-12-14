@@ -1,0 +1,30 @@
+{
+  "schema": "cloud-controls-launch/1",
+  "updated": "2026-12-14T20:26:14.158Z",
+  "scope": "Generated software checks only",
+  "started": 3,
+  "passed": 3,
+  "held": 0,
+  "admitted": 0,
+  "spend": 0,
+  "providers": [
+    {
+      "provider": "Workers AI",
+      "completed": 1,
+      "passed": 1,
+      "held": 0
+    },
+    {
+      "provider": "NVIDIA",
+      "completed": 1,
+      "passed": 1,
+      "held": 0
+    },
+    {
+      "provider": "Requesty",
+      "completed": 1,
+      "passed": 1,
+      "held": 0
+    }
+  ]
+}
