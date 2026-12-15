@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "completed": 41,
+      "date": "2026-12-14",
+      "held": 18,
+      "passed": 23,
+      "provider": "Workers AI",
+      "refusals": 0,
+      "spend": 0
+    },
+    {
+      "completed": 2,
+      "date": "2026-12-14",
+      "held": 0,
+      "passed": 2,
+      "provider": "NVIDIA",
+      "refusals": 0,
+      "spend": 0
+    },
+    {
+      "completed": 5,
+      "date": "2026-12-14",
+      "held": 2,
+      "passed": 3,
+      "provider": "Requesty",
+      "refusals": 0,
+      "spend": 0
+    }
+  ],
+  "schema": "daily-loops/1"
+}
