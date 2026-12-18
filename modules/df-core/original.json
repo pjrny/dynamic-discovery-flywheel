@@ -1,0 +1,16 @@
+{
+  "schema": "df-original/1",
+  "framework": "fw-2026-12-09-r2",
+  "commit": "ea91f118396c79199bc4e954ff6f593dbc3d37f8",
+  "files": {
+    "pool/pool.jsonl": "51f51a88a1cd0ee707d80843b4cc8467e28c0c0170aabb24a5b21b93a12debf0",
+    "pool/clusters.jsonl": "bc3667c6f70e57c1363843f7fa5019c7d2e59e57d573a59996d0447a7d0a0106",
+    "docs/governance-v2-enacted.md": "66a9b87e96540764f25c4d5e3bd238c6be50a6431691c7f2604061f40a91f052",
+    "docs/risk-reward-layer.md": "370a7a9ea19991ae03629ae653ee2ef7bec7fb4cad3335a840c3418ea8061f3d",
+    "docs/phase2-design.md": "9fdfbbebd901ac22342cb7316f4e00c801980f2b827297fabb9a77aecce7e7cf",
+    "harness/pool_updater.py": "5d8541f8f622f3b93f8dc21fde8f3c59dbd4d07e41e7665db6ca9412f2c2df87",
+    "pool/results.jsonl": "60c737517ebd35c8292c373e046efa58ed188cfdbc0c93377ec49e974cfa0fd5",
+    "docs/ledger-exchange.md": "d777fd13f601396b2818a1f7a182d3c3c5ceff6366a36b721a7d312163500b8a",
+    "docs/cluster-map.md": "3f5c9311e2ea08b54c0aa9083f9cf3407e870d41db422b54d8add63eb70af205"
+  }
+}

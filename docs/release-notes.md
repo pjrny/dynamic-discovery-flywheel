@@ -2,6 +2,10 @@
 
 [Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
 
+## Offline review controller 1.0.0
+
+The [optional controller](../modules/df-core/README.md) adds a single-writer review journal, guard checks, a versioned directional mapping, profile previews and a synthetic handoff example. The operating examples cover Node.js and Python interoperability, aggregate-only V8 output and a disabled reporting boundary. No provider is activated. The underlying ledger and earlier toolkit remain unchanged.
+
 ## What changed
 
 This update brings 200 files from the [published offline kit](https://github.com/pjrny/dynamic-discovery-flywheel/tree/96fae5dd1014812d362928420f21b297179f78b4) into the main layout without changing their bytes. It preserves the [previous run index](https://github.com/pjrny/dynamic-discovery-flywheel/tree/0bd52996c849999a817e7643c66f7f6d0b08dd9e/results) as a historical CSV. It adds the optional twelve-file software distribution, reader documentation and a checkable evidence example. The cloud guide now records the synthetic queue stop.

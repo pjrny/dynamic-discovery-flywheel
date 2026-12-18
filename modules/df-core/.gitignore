@@ -1,0 +1,3 @@
+*.review.sqlite*
+*.inbox.sqlite*
+__pycache__/
