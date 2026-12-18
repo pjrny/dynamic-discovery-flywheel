@@ -1,0 +1,30 @@
+# Public evidence and offline tools • first integrated release
+
+[Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
+
+## What changed
+
+This update brings 200 files from the [published offline kit](https://github.com/pjrny/dynamic-discovery-flywheel/tree/96fae5dd1014812d362928420f21b297179f78b4) into the main layout without changing their bytes. It preserves the [previous run index](https://github.com/pjrny/dynamic-discovery-flywheel/tree/0bd52996c849999a817e7643c66f7f6d0b08dd9e/results) as a historical CSV. It adds the optional twelve-file software distribution, reader documentation and a checkable evidence example. The cloud guide now records the synthetic queue stop.
+
+The original [DFv1 framework](https://github.com/pjrny/dynamic-discovery-flywheel/tree/ea91f118396c79199bc4e954ff6f593dbc3d37f8), method slots, scoring rules, historical events and the [research-44 results](../ledger/research-44/README.md) keep their earlier meanings. No new empirical evidence is admitted. The original export manifest continues to document its own snapshot. This update has no workflow, credential, inference, deployment or schedule change.
+
+## Verify locally
+
+Use Python 3.12 in a clean export with Git blob line endings. A fresh clone can use the per-command Git option `-c core.autocrlf=false`. Run from the repository root.
+
+~~~text
+python -I -B -S tools/check_public_evidence.py
+python -I -B -S tests/test_public_evidence.py
+python -I -B -S extensions/flywheel.py release .
+python -I -B -S reports/evidence-fw-2026-12-09-r2/rebuild.py .
+python -I -B -S tests/test_cloud_counts.py
+~~~
+
+The first command checks the 24 inputs named in the [manifest](../packs/finite-44/manifest.json). The historical table checks use public inputs only. The publisher tests mock remote operations. No commands above start a model, recalculate a research search or write scientific scores.
+
+## Interpretation limits
+
+- A compatible reader and an independently verified original run are different claims. Historical event-level pins can be unknown.
+- All six recorded G1 weights differ from the generic design ladder. See the [run guide](../results/README.md) before interpreting calibration.
+- The finite pack checks the structure and arithmetic of published distributions. A document, operating profile or planned architecture cannot establish a new solver result.
+- Private integrations, unpublished registries, raw external observations and prospective benchmark material are outside this release. Do not feed public outcomes to blind participants.

@@ -1,0 +1,100 @@
+{
+  "blank_verdict_q": 186,
+  "blank_verdict_with_prior_event": [
+    "R4",
+    "R5"
+  ],
+  "corrections": [
+    23
+  ],
+  "counts": {
+    "cases": 600,
+    "events": 422,
+    "ids_with_events": 416,
+    "ids_without_events": 184,
+    "inputs": 58,
+    "verdicts": 600
+  },
+  "edition": "fw-2026-12-09-r2",
+  "event_context": {
+    "architecture": null,
+    "assumptions": null,
+    "axioms": null,
+    "controls": null,
+    "evaluator_version": null,
+    "governance": null,
+    "method_version": null,
+    "registry": null,
+    "runtime": null,
+    "scoring_rubric": null,
+    "taxonomy": null
+  },
+  "evidence": "public historical snapshot",
+  "files": {
+    "cases.tsv": "93bf4ef512fce09ae72e3a10d3294aea0a3cfd31a08943f608d47b0d06737888",
+    "events.tsv": "9665773717b6bac3dbcc9e5db52400145c6498ab645a1f07435b122574802c3a",
+    "families.tsv": "fb8c60272b99dac1e7363edde04aa480e7edc317b44d7db22b6379f16eafd0cd",
+    "fragments.tsv": "746fa468f339cc310c52437404004cc27a8edaeb9354b0dd5a5d1521a8d9936b"
+  },
+  "files_at_snapshot": {
+    "docs/governance-v2-enacted.md": "66a9b87e96540764f25c4d5e3bd238c6be50a6431691c7f2604061f40a91f052",
+    "docs/meta-metric-spec.md": "74fe8d92d033bb824aba4a19dcc2ae4f4cca5cc02bd1f827d64007c76c61fadc",
+    "docs/risk-reward-layer.md": "370a7a9ea19991ae03629ae653ee2ef7bec7fb4cad3335a840c3418ea8061f3d",
+    "harness/pool_updater.py": "5d8541f8f622f3b93f8dc21fde8f3c59dbd4d07e41e7665db6ca9412f2c2df87",
+    "pool/clusters.jsonl": "bc3667c6f70e57c1363843f7fa5019c7d2e59e57d573a59996d0447a7d0a0106",
+    "pool/pool.jsonl": "51f51a88a1cd0ee707d80843b4cc8467e28c0c0170aabb24a5b21b93a12debf0",
+    "pool/results.jsonl": "60c737517ebd35c8292c373e046efa58ed188cfdbc0c93377ec49e974cfa0fd5"
+  },
+  "fragment_ids": 17,
+  "fragment_ids_in_roster": 13,
+  "fragments": {
+    "NB-1": 10,
+    "NB-2": 13,
+    "NB-3": 2,
+    "NB-4": 1,
+    "NB-5": 1
+  },
+  "fragments_counted_as_gate_events": 0,
+  "independent_comparisons": 0,
+  "nb1_nb2_shared_ids": [
+    "325",
+    "326",
+    "337",
+    "353",
+    "487",
+    "ERD-10",
+    "EX-01",
+    "NT-42",
+    "NT-60",
+    "QI-04"
+  ],
+  "new_grades": 0,
+  "q_zero_by_reading": {
+    "FLAT": 48,
+    "NOT-RUN": 6
+  },
+  "readings": {
+    "FLAT": 415,
+    "NOT-RUN": 6,
+    "STATEMENT-MISMATCH": 1
+  },
+  "schema": "historical-ledger/1",
+  "source_commit": "ea91f118396c79199bc4e954ff6f593dbc3d37f8",
+  "source_manifest": "2339f4cac6bbe9eb88e2100758b7d6913742cf34543bbecebcdf10276a338258",
+  "source_repository": "pjrny/dynamic-discovery-flywheel",
+  "source_tree": "c4947176b76d5de9c18a905b09b9c565d89a74b3",
+  "stages": {
+    "G0": 416,
+    "G1": 6
+  },
+  "verdicts": {
+    "CONTINUE": 125,
+    "DESK": 174,
+    "DESK-REASSIGN?": 2,
+    "INCUMBENT-SKIP": 10,
+    "KILL": 33,
+    "PARK": 191,
+    "PRIOR": 65
+  },
+  "zero_verdict_q": 54
+}

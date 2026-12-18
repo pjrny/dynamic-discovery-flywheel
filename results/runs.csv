@@ -1,0 +1,3 @@
+"run_id","design_track","runner","evidence_class","cohort","framework_version","architecture_ref","governance_ref","registry_ref","method_ref","axiom_profile_ref","coverage_summary","comparison_status","report_ref","results_ref","artifact_ref"
+"native-quick-sweep-600","original_baseline","native_framework","historical_baseline","original_600","fw-2026-12-09-r2","","docs/governance-v2-enacted.md","","","","600-entry pool; 416 scored at G0","baseline_only","artifacts/quick-sweep-600-report.md","pool/qs-results/","artifacts/datasets/"
+"private-ai-600-summary","","Private AI","unscored_technical","","","","","","","","600 cases tracked: 273 unscored technical returns and 327 held or unfinished.","No qualifying independent comparisons.","results/README.md","",""

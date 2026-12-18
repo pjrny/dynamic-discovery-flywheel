@@ -1,0 +1,28 @@
+{
+  "admissions": 0,
+  "components": {
+    "architecture": "b21a388a3ca3a968ac0bebb69f8fdf152d3c987ad804756032e6db4b431168cb",
+    "crosswalk": "9715a2ba3b1b7c2ad8ea0a7d4eed78cd572d7161ca5b9115dc7f41ce69d1ccc6",
+    "framework": "8fd97f0cc24e51b101bf1c87ec35e7a80db270070e53d8c05859ec4a2ac04268",
+    "governance": "a5d19d469eee623969db46867dde59705aed38449350064098710fc517ed61ba",
+    "registry": "8b98ca1e707c3275432dc845cffcf0ccbce6d2aa45ebc046d7a7c9bbefd99479",
+    "rubric": "370a7a9ea19991ae03629ae653ee2ef7bec7fb4cad3335a840c3418ea8061f3d",
+    "taxonomy": "57517fb41334d9fcf46af0e3b4ffc7effe9938ef90372330bb9997d83402210c"
+  },
+  "contract": "ordered-review/1",
+  "files": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    "README.md": "4dc19ba5e33741c3782ea3b7db21589d4e73974b31311cca557a99ec71e67265",
+    "order_guard.py": "2e5632b68e098ef28a520e945386d2c2e255b43429c491bc4559686c42094fea",
+    "test_guard.py": "9c8295c8a3e1f35cfc33580c144953373efe38a3f33ee1fb4183ff5646fcf653"
+  },
+  "native_commit": "ea91f118396c79199bc4e954ff6f593dbc3d37f8",
+  "native_map": "3f5c9311e2ea08b54c0aa9083f9cf3407e870d41db422b54d8add63eb70af205",
+  "package": "df-order/0.1.0",
+  "parent_lab": "1c9a09f873030d88891865ebd44c7a4127fe76c313e4bebd4683ac7f51dfd5af",
+  "release": "66d6e3ba6ffc4c7568d8ac75d821e2ff6ec9384a1a1ce5df82b32b33ace6783e",
+  "schema": "order-manifest/1",
+  "scientific_q": null,
+  "scope": "generated only",
+  "version": "0.1.0"
+}

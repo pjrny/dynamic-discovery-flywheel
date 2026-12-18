@@ -1,0 +1,6 @@
+*
+!*.py
+!README.md
+!MANIFEST.json
+!.gitattributes
+!.gitignore

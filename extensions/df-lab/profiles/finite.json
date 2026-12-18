@@ -1,0 +1,13 @@
+{
+  "namespace": "finite/discrete",
+  "version": "1.0.0",
+  "domain": "Simple undirected labeled graphs with 0 through 10 vertices and at most 15 distinct non-loop edges",
+  "assumptions": [
+    "Vertices use zero-based integer indices",
+    "Edges are unordered",
+    "A matching uses each vertex at most once"
+  ],
+  "axiom_changes": [],
+  "target": "Largest cardinality then lexicographically first sorted matching",
+  "use": "development fixture only"
+}

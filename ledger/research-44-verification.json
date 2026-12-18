@@ -1,0 +1,31 @@
+{
+  "admitted": false,
+  "dependency": "ledger/research-44/README.md",
+  "evidence_class": "reported-finite-computation",
+  "id": "research-44/finite-profile-check/1",
+  "independence": "shared inputs and checking protocol",
+  "limitations": "Checks internal consistency. No re-enumeration, blind comparison, general proof or new grade.",
+  "metric": "integer counts by coefficient",
+  "original_execution": {
+    "assumption_version": null,
+    "control_version": null,
+    "evaluator_version": null,
+    "run_id": null,
+    "runtime": null,
+    "scientific_completeness": null,
+    "unknown_reason": "The published report does not pin all original execution fields."
+  },
+  "q": null,
+  "reader_context_sha256": "9aff0b35a734e2083c8f0cf1d401330b2f4d217d25ac7e6f8184915eee3f7adb",
+  "report": "ledger/research-44/finite.json",
+  "report_sha256": "237662997c20a1137181314e7cca9593fd3ffbebed490ebcf085c114ac8f8a55",
+  "schema": "public-report-companion/1",
+  "scope": {
+    "360": "six vertices",
+    "398": "order seven"
+  },
+  "source_commit": "8fbd0b66ef53a094fb26ce73c02451b3f74d64d7",
+  "stage": "report verification",
+  "status": "archived",
+  "supersedes": null
+}

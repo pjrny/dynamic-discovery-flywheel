@@ -1,0 +1,47 @@
+{
+  "attribution": "Discovery Flywheel contributors",
+  "capabilities": [
+    "read listed files"
+  ],
+  "cases": [
+    "360",
+    "398"
+  ],
+  "entry_point": "tools/check_public_evidence.py",
+  "files": {
+    "docs/cluster-map.md": "3f5c9311e2ea08b54c0aa9083f9cf3407e870d41db422b54d8add63eb70af205",
+    "docs/governance-v2-enacted.md": "66a9b87e96540764f25c4d5e3bd238c6be50a6431691c7f2604061f40a91f052",
+    "docs/ledger-exchange.md": "d777fd13f601396b2818a1f7a182d3c3c5ceff6366a36b721a7d312163500b8a",
+    "docs/risk-reward-layer.md": "370a7a9ea19991ae03629ae653ee2ef7bec7fb4cad3335a840c3418ea8061f3d",
+    "extensions/df-lab/frameworks/compatibility.json": "b6554fdb8755636c71ecc75f49cbf07d267475b643b8550a03cfa8c3a60c020e",
+    "extensions/df-lab/taxonomy/registry.json": "cc23d615087601ea56c4a0eff345fadceea0c7f005d391ec980e495a2d6c1362",
+    "ledger/cloud-open-runs/2026-12-14.json": "b1299b7ad97f633eb2a8cf48deef76706a4f91f81da1f4f217d8c8002e38bcf9",
+    "ledger/cloud-open-runs/2026-12-15.json": "69a0802e1f8dd2919eed6a76a1662d74c639a4fed5d4254f87d5ed4d1cae8142",
+    "ledger/cloud-open-runs/2026-12-16.json": "3826b8f5ee49b9181598fbbcbbf3d5b84a8795f272c1b62dbba36bea7a02b60f",
+    "ledger/cloud-open-runs/2026-12-17.json": "0b2594bd1f7a951234f58cb1bd44c0f2b604b0687f82e72de49a395ac17fe795",
+    "ledger/research-44-verification.json": "3c66ebd2299360e3cfa57903c41f6c877766ce469f9bb624714a64f9ab94778e",
+    "ledger/research-44/README.md": "d59bc4b2c79b879676bb56c2b7892200f08aeeb520d9cc757a48c446b3061323",
+    "ledger/research-44/cases.csv": "37a83e4c68a5b82795a9e1dc4d56eefc0abe89d375713a6c9849dd0b52a1926b",
+    "ledger/research-44/finite.json": "237662997c20a1137181314e7cca9593fd3ffbebed490ebcf085c114ac8f8a55",
+    "ledger/research-44/metrics.json": "1c8981a58fdd90662682d05911d3f2b117210f89c6cd1d763f606aad2b44da12",
+    "packs/finite-44/context.json": "9aff0b35a734e2083c8f0cf1d401330b2f4d217d25ac7e6f8184915eee3f7adb",
+    "pool/clusters.jsonl": "bc3667c6f70e57c1363843f7fa5019c7d2e59e57d573a59996d0447a7d0a0106",
+    "pool/pool.jsonl": "51f51a88a1cd0ee707d80843b4cc8467e28c0c0170aabb24a5b21b93a12debf0",
+    "pool/results.jsonl": "60c737517ebd35c8292c373e046efa58ed188cfdbc0c93377ec49e974cfa0fd5",
+    "portable/local-thinking-1.0.0.zip": "14fb2cd62c2027cc9b4085dd2b56f2ddfc51db8132066b8881fa200b27c94317",
+    "reports/evidence-fw-2026-12-09-r2/references.tsv": "ad72278059ba08dabacb9108f8ceb0da9d4f49b13397892914f8eee870a80a4b",
+    "reports/fw-2026-12-09-r2/cases.tsv": "93bf4ef512fce09ae72e3a10d3294aea0a3cfd31a08943f608d47b0d06737888",
+    "reports/fw-2026-12-09-r2/events.tsv": "9665773717b6bac3dbcc9e5db52400145c6498ab645a1f07435b122574802c3a",
+    "results/runs.csv": "fb0aa8d19d7f2b874ee4e6218fa75c30f1b05e3158f0599dba7e9ba89915c87f"
+  },
+  "id": "finite-44",
+  "license": "MIT",
+  "parent": null,
+  "requires": "Python 3.12 standard library",
+  "schema": "public-pack/1",
+  "source": "ledger/research-44/README.md",
+  "type": "evidence",
+  "version": "1.0.0",
+  "visibility": "public",
+  "work_limit": "one snapshot, no solver or agent calls"
+}

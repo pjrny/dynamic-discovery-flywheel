@@ -1,0 +1,19 @@
+{
+  "admissions": false,
+  "base": "fc18d12d7f2981af8aee13af464065bb820f3dd8",
+  "members": {
+    ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
+    ".gitignore": "40f1385b92d19e6300705ade9877cec0466c7fd53c6a0a12fe64ce867a4da160",
+    "README.md": "c716b6034b8f4dcb40fdcf0a2ca98c211672be8230ee8b20c7a8e421572ca4bd",
+    "check_examples.py": "64987daa795e4109222240e2a5e260ee8eb930c4141987d417e5599fc9be4112",
+    "faults.py": "8143b6eb48eef5b949e98dddb4f1c4e51aa1fe75611aeda7811ae347af43d9ac",
+    "fixtures.py": "8f21e330e37ff04af3017cf57db0a0124350cb7cf001334077e53e199d96a790",
+    "graph_check.py": "93e9b6a6fbdd9bdd78acfc84bc252acb0a9981bd408121cd403cdaf4f10cb22e",
+    "graph_claim.py": "839d4a99c9071a8a2dfee919fb0870c71a199bd5a31e5a9707cb5c87129b0e40",
+    "proposer.py": "5f9c62c9a21b669107d843c7f86feb5dffd2ebb1a260dd7b744bf0b36ac68b28",
+    "verifier.py": "8300cef322b22e0b553024d5e1c1eff50096fed17b1ac76678c589224818557c"
+  },
+  "schema": "generated-certificates/1",
+  "scope": "synthetic checks only",
+  "version": "0.1.0"
+}

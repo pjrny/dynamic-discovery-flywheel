@@ -1,0 +1,16 @@
+{
+  "admissions": 0,
+  "files": {
+    "README.md": "2ae9840a4ab970ff97e5a657206faba1066e6b84f34fcab6a5f999b59c83ed87",
+    "closed.py": "5587fd114894c7090db91fbade5d627bfd616a6818b7ddc7891551e0fc8bdee8",
+    "custody.py": "ce7a08f7d7535bf314c59352626c1b4614364b7462738017fc058579fc7bd037",
+    "enrollment.py": "938eed776613ce7109e92004d627eba48d7f4d495dd6786886bbc7514026194e",
+    "examples.py": "1ffb9acf236a3a260f88f1a683dce3f93701a0588a2c9276af2ec76cc3826869",
+    "meter.py": "e04e584162e791fbc74cdcc02ae99bb227a1f6a87b4d9daa5a87f973f395ee1b",
+    "review.py": "62f9b9653c464bfe5604b88cd35bc898cb48a35bc7b1fb2f524e97e52b6a29d3",
+    "test_enrollment.py": "ec3d06f82467f35fa28a39ecf9dfa85e71e22c671d0dfdc75ba2fdfb6b088d8f"
+  },
+  "schema": "sparse-comparison-manifest/1",
+  "scientific_q": null,
+  "version": "0.3.0"
+}

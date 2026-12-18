@@ -1,0 +1,14 @@
+{
+  "admissions": 0,
+  "files": {
+    "README.md": "c3af5c3288f525c53c7c25a2b2ee232df11609f787274a9b4ed9f24db5c46468",
+    "resume.py": "24ef9eaf63058bb398e636c5d8a33e0fbee5a38f13a8ddfd6d8e37c205422687",
+    "samples.py": "1dca8b5ee6fcd7ee5f9145d5ab8e5da52955b5e8d7f736ef61442c2f7607eff1",
+    "test_resume.py": "e8d962831c3fb3af6a2418eb09850b27145603dd29b7e336ceba384759314774"
+  },
+  "package": "df-recovery/0.1.0",
+  "schema": "recovery-manifest/1",
+  "scientific_q": null,
+  "scope": "generated receipt recovery",
+  "version": "0.1.0"
+}

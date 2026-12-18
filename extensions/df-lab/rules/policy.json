@@ -1,0 +1,30 @@
+{
+  "name": "offline-development",
+  "version": "1.0.0",
+  "capabilities": [
+    "read-public-snapshot",
+    "run-synthetic-check",
+    "refer-to-review"
+  ],
+  "external_spend": 0,
+  "hosted_models": false,
+  "external_intake": false,
+  "auto_promotion": false,
+  "scientific_q": null,
+  "locked": [
+    "G3",
+    "M6",
+    "Lean build",
+    "K3 adjudication",
+    "public submission"
+  ],
+  "hold": [
+    "unknown",
+    "unverified",
+    "control failure",
+    "budget stop",
+    "withdrawal",
+    "unknown delivery",
+    "confirmed peak"
+  ]
+}

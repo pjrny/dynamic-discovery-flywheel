@@ -1,0 +1,15 @@
+{
+  "admissions": 0,
+  "files": {
+    "README.md": "a1ef6f600e671c72168bbc467848b6d47027a67dbd0e1c4b902a88d336b6163c",
+    "review.py": "d35e34f5d1a21f7dfb9d6ff092cb194616c5e6973587a773e0f9443a7cf8e6fa",
+    "test_review.py": "01982645bddbbe51c831847d3b53f797c674312d8f92a7bf3ada10f138c50031",
+    "worker.py": "c22612dddb3af16459de589219e4c616727ecf6e7db24a131882e6e103c1c72f"
+  },
+  "launcher": "generated checks only",
+  "package": "df-review/0.1.0",
+  "schema": "review-manifest/1",
+  "scientific_q": null,
+  "scope": "local referrals for structured private evidence",
+  "version": "0.1.0"
+}

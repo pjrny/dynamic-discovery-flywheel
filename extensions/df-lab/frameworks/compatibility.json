@@ -1,0 +1,11 @@
+{
+  "assumptions": "8dc05dcabf6f5e57167314a90eac3aa7c109b4b9a1a2a2f40d8e38846a186341",
+  "controls": "d9fabaf46bf7b0cb97e71d340834e5006a2af7aa8d975978ee76e158bc45f1eb",
+  "entries": {
+    "66d6e3ba6ffc4c7568d8ac75d821e2ff6ec9384a1a1ce5df82b32b33ace6783e": "tested"
+  },
+  "implementation": "c4c65f33177c4bf96bbeb30b0e0ea8a56722c6e3b03347cea17d272d29501c8f",
+  "live": false,
+  "schema": "compatibility/1",
+  "scope": "synthetic only"
+}

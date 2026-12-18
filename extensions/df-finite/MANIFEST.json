@@ -1,0 +1,15 @@
+{
+  "admissions": 0,
+  "files": {
+    "README.md": "2403971a18e5c9ae2ee0dff4df5db74cfe7dbf52c8ef40babf1ebdfa98169c52",
+    "check.py": "ae80a41baf8dea5a092326ab7b3736644344ea3be212971ac5cc0db0867cbdef",
+    "examples.jsonl": "6fae8364f8ee528be10bbbef33e270c219ce0894e22ab87d0468d4a111f8e5d7",
+    "large_order/large_order.py": "09c520a9c0a6bc6b475f21485259f70755ccb52b7257b61bb00132e3362504be",
+    "poset/poset.py": "26e424ffb625f89b10e64079d37271b23685e2c3640c3107cb26bbeebbac6c32",
+    "spectrum/spectrum.py": "4403365222ba06242faf217dfd2170fe2d859736c214d6387bda2b3169044cac",
+    "tensor/tensor.py": "065701c80482d5a246a5803b209a4b1a2f4cea203defa7faa1dba0b068219ab2"
+  },
+  "schema": "finite-check-manifest/1",
+  "scientific_q": null,
+  "version": "1.0.0"
+}

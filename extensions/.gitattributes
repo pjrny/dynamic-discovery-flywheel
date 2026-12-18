@@ -1,0 +1,3 @@
+flywheel.py text eol=lf
+README.md text eol=lf
+kit.json text eol=lf

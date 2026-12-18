@@ -1,5 +1,15 @@
 # Discovery Flywheel
 
+[**Start here**](docs/index.md) · [Compare designs](docs/architectures/README.md) · [Browse runs](results/README.md) · [Check two examples](packs/README.md) · [Offline tools](extensions/README.md)
+
+**600 original cases · 416 IDs with native readings · 2 later bounded examples.** The [execution index](reports/evidence-fw-2026-12-09-r2/README.md) distinguishes saved output from reports and unexecuted rows. The three software adapters routed the same 600 cases. Their scores describe historical classification. No independent AI ranking or new scientific grade follows.
+
+For a read-only check with Python 3.12, run this from the repository root.
+
+~~~text
+python -I -B -S tools/check_public_evidence.py
+~~~
+
 [Open cloud runs and daily reliability counts](ledger/cloud-open-runs/README.md) | [Ledger guide](ledger/README.md)
 
 A governed, evaluator-first framework for running AI agents against open

@@ -1,0 +1,75 @@
+{
+  "architecture": "offline-read-only/1",
+  "assumptions": {
+    "360": [
+      "six labelled vertices",
+      "two colours on triples",
+      "no monochromatic four-set"
+    ],
+    "398": [
+      "order seven",
+      "alternating nonzero entries",
+      "unit row and column sums"
+    ],
+    "id": "finite-44-scope/1",
+    "parent": null
+  },
+  "claims": "No scientific admission or version equivalence",
+  "controls": {
+    "360": [
+      "20 triples",
+      "coefficient bounds",
+      "colour reversal",
+      "reported total"
+    ],
+    "398": [
+      "size",
+      "column reversal",
+      "permutation cells",
+      "product total"
+    ],
+    "id": "profile-controls/1"
+  },
+  "data": {
+    "pool": "51f51a88a1cd0ee707d80843b4cc8467e28c0c0170aabb24a5b21b93a12debf0",
+    "report": "237662997c20a1137181314e7cca9593fd3ffbebed490ebcf085c114ac8f8a55"
+  },
+  "framework": {
+    "edition": "fw-2026-12-09-r2",
+    "git": "ea91f118396c79199bc4e954ff6f593dbc3d37f8"
+  },
+  "governance": {
+    "sha256": "66a9b87e96540764f25c4d5e3bd238c6be50a6431691c7f2604061f40a91f052",
+    "source": "docs/governance-v2-enacted.md"
+  },
+  "mapping": {
+    "auto_translate": false,
+    "id": "identity-only/1",
+    "scope": "unchanged native snapshot labels"
+  },
+  "method": "bounded-distribution-consistency/1",
+  "permissions": {
+    "ledger_writes": false,
+    "model": false,
+    "network": false,
+    "process_launch": false
+  },
+  "purpose": "Check public records only",
+  "reader": "public-evidence/1.0.0",
+  "registry": {
+    "namespace": "public/native-evaluator-families",
+    "revision": "ea91f118396c79199bc4e954ff6f593dbc3d37f8",
+    "sha256": "bc3667c6f70e57c1363843f7fa5019c7d2e59e57d573a59996d0447a7d0a0106"
+  },
+  "rubric": {
+    "sha256": "370a7a9ea19991ae03629ae653ee2ef7bec7fb4cad3335a840c3418ea8061f3d",
+    "source": "docs/risk-reward-layer.md"
+  },
+  "runtime": "Python 3.12 standard library",
+  "schema": "reader-context/1",
+  "taxonomy": {
+    "sha256": "3f5c9311e2ea08b54c0aa9083f9cf3407e870d41db422b54d8add63eb70af205",
+    "source": "docs/cluster-map.md"
+  },
+  "visibility": "public records only"
+}

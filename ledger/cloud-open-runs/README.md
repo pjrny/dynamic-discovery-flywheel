@@ -2,11 +2,11 @@
 
 [Live counters](https://flywheel-overview.message-0ad.workers.dev/#loops) · [Closed days as CSV](https://flywheel-overview.message-0ad.workers.dev/api/daily.csv) · [Launch counts](launch.json) · [Errors and recovery](ERRORS.md) · [Reporting branch](https://github.com/pjrny/dynamic-discovery-flywheel/tree/reports/cloud-evaluation-43/reports/cloud)
 
-## December 2026 evaluation
+## December 2026 evaluation • stopped
 
-This section records reliability checks with generated integer lists. The worker independently calculates the expected answer, checks the reported model and usage, and permits the next related exercise after a checked success. A failure rotates the task family. Each provider receives different examples. Each completed or uncertain job stays closed across restarts. Nothing here enters a scored gate or changes a research result.
+The [research handoff](../research-44/README.md) records the synthetic queue stop. **48 exercises closed, with 28 passes and 20 holds.** The other 13,920 planned exercises stayed inactive. The table below records the original ceilings. The daily publisher can record empty days after inference stops.
 
-The staggered schedule samples counts of distinct values, odd values and multiples of three. The original 144 control IDs remain part of the 13,968 total. Each new provider set varies wording and list length. The design uses separate input sets, so counts cannot rank models or establish independent corroboration. The per-provider targets are ceilings. The run ends on completion or 21 December 2026 at 20:00 UTC.
+Every exercise used generated integer lists. Providers had different examples. The counters measure operational checks only and cannot rank providers or enter the scientific ledger. The three Solo predictions were a separate bounded pilot.
 
 | Provider | Planned checks | Free-use guard |
 |---|---:|---|

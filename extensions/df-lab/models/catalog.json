@@ -1,0 +1,47 @@
+{
+  "schema": "adapter-options/1",
+  "default": "local-operator",
+  "local": [
+    "local-operator",
+    "structural",
+    "abstain"
+  ],
+  "optional": [
+    {
+      "name": "on-device",
+      "route": "local only",
+      "enabled": false
+    },
+    {
+      "name": "ChatGPT",
+      "route": "manual",
+      "enabled": false
+    },
+    {
+      "name": "Kimi",
+      "route": "manual",
+      "enabled": false
+    },
+    {
+      "name": "Grok",
+      "route": "manual",
+      "enabled": false
+    },
+    {
+      "name": "Google Co-Scientist",
+      "route": "separate discovery or review request",
+      "enabled": false
+    },
+    {
+      "name": "Gemini",
+      "route": "reviewed file handoff",
+      "enabled": false
+    },
+    {
+      "name": "OpenRouter on Cloudflare",
+      "route": "free-only with no fallback",
+      "enabled": false
+    }
+  ],
+  "common_model_counts_as_one_lineage": true
+}
