@@ -1,0 +1,43 @@
+name: Check ledger proposals
+'on':
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+concurrency:
+  group: ledger-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  inspect:
+    if: github.repository == 'pjrny/dynamic-discovery-flywheel'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Use a pinned Node toolchain without caching
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: '24.19.0'
+          package-manager-cache: false
+          token: ''
+      - name: Inspect proposed data with the trusted base
+        shell: bash
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          MERGED: ${{ github.sha }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          [[ "$BASE" =~ ^[0-9a-f]{40}$ && "$MERGED" =~ ^[0-9a-f]{40}$ && "$NUMBER" =~ ^[1-9][0-9]*$ ]]
+          dir="$(mktemp -d "$RUNNER_TEMP/df-check.XXXXXXXX")"
+          cd "$dir"
+          git init --quiet
+          url=https://github.com/pjrny/dynamic-discovery-flywheel.git
+          git -c core.hooksPath=/dev/null fetch --no-tags --depth=1 "$url" "$BASE" "refs/pull/$NUMBER/merge"
+          git cat-file -e "$MERGED^{commit}"
+          test "$(git cat-file commit "$MERGED" | sed -n '2p')" = "parent $BASE"
+          git -c core.hooksPath=/dev/null checkout --quiet --detach "$BASE"
+          test "$(git rev-parse HEAD)" = "$BASE"
+          node modules/df-workspace/scripts/check-pr.mjs "$BASE" "$MERGED"
+          node --test modules/df-workspace/tests/{manifest,gate,pr}.test.mjs
