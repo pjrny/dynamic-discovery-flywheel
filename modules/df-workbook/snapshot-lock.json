@@ -1,0 +1,21 @@
+{
+  "schema": "df.workbook-inputs/1",
+  "native": "ea91f118396c79199bc4e954ff6f593dbc3d37f8",
+  "reference": "8194a5315ce3fa40efaef617af1cb32bbe9c47f0",
+  "edition": "fw-2026-12-09-r2",
+  "files": {
+    "pool/pool.jsonl": "51f51a88a1cd0ee707d80843b4cc8467e28c0c0170aabb24a5b21b93a12debf0",
+    "pool/clusters.jsonl": "bc3667c6f70e57c1363843f7fa5019c7d2e59e57d573a59996d0447a7d0a0106",
+    "pool/results.jsonl": "60c737517ebd35c8292c373e046efa58ed188cfdbc0c93377ec49e974cfa0fd5",
+    "pool/qs-results/qs-alg-verdicts.jsonl": "1e3c5e08a902ba91973d496a9f9674e844c9f5fe428ffcadff04f9e1a8424354",
+    "pool/qs-results/qs-desk-verdicts.jsonl": "8df403372e6bd5ffc62cc4008e7854e8e1f404ecfbd303267072ba43b022cca1",
+    "pool/qs-results/qs-enum-a-verdicts.jsonl": "adbeeccc45d8d0c26e66962faec3a82d9cfb250dabd9c758963fedc4e5a64bb1",
+    "pool/qs-results/qs-enum-b-verdicts.jsonl": "c7fcfbb3d04f280b6eacc37f9098387f25e31ac7802daf9233b7449faac83e6d",
+    "pool/qs-results/qs-opt-verdicts.jsonl": "cea6a6402e755f8cc2b6beaf6b2a379b031b9b99e8e33e670b80a76fe41863b5",
+    "pool/qs-results/qs-sdp-verdicts.jsonl": "ab849c34fa89d5cf02eea10bcb525aeb261a31ca55bd8f43ad646b5f298cedda",
+    "pool/qs-results/qs-sieve-verdicts.jsonl": "22c92494931177456d05ef1c573e39b1bdb147bf562cc98909a1b6327b5229ef",
+    "pool/qs-results/qs-sim-verdicts.jsonl": "ba6a1b0c9ff25dd550527d054f8cefdf42a417e26730a27cd2480a42e9dbdd40",
+    "pool/qs-results/qs-small-verdicts.jsonl": "3708afa2d835908fb3e60cb6e08f2b02e2bea0052e40edb63b53a2759a8745e0",
+    "reports/evidence-fw-2026-12-09-r2/references.tsv": "ad72278059ba08dabacb9108f8ceb0da9d4f49b13397892914f8eee870a80a4b"
+  }
+}

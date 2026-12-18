@@ -1,5 +1,9 @@
 # Public evidence and offline tools • first integrated release
 
+## Workbook review tools 1.11
+
+[Reconstruct the historical family table](../modules/df-workbook/README.md), verify paged operational counts and test a two-record interchange with the [Python design](architectures/python/README.md). [Proposed overlays](architectures/proposals/README.md) stay separate from the original. No scientific rows or schedules changed.
+
 [Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
 
 ## Optional intake and review tools 1.0.0

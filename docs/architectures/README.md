@@ -1,5 +1,7 @@
 # Choosing a Flywheel architecture
 
+[Independent Python rebuild](python/README.md) · [Kimi overlay and Gemini workbench proposals](proposals/README.md) · [Spreadsheet review](../../modules/df-workbook/README.md)
+
 [Field guide](../index.md) · [Compatibility](../../compatibility/README.md) · [Run evidence](../../results/README.md)
 
 Start by deciding who may see an outcome. A shared queue is useful for cooperation. An independent comparison needs separate queues and a later, read-only join.

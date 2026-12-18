@@ -1,0 +1,75 @@
+{
+  "events": [
+    {
+      "event_hash": "bb850c6baece714d6fdc711825b65dbb0b087e894281e3ea0dd8a228c52f7f4c",
+      "event_id": 1,
+      "event_type": "example",
+      "partition_name": "generated",
+      "previous_event_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record": {
+        "artifact_refs": [],
+        "evidence_class": "SYNTHETIC_CONTRACT_TEST",
+        "framework_version": "df-rebuild-0.1.0",
+        "information_set_root": "6e4a7fbca5bcfb4cd8962e5a46fdc9c494404a1a0edab396c0041632c38bb539",
+        "occurred_at": "2026-01-01T00:00:00.000Z",
+        "parent_ids": [],
+        "payload": {
+          "flag": false,
+          "step": 1,
+          "values": [
+            0,
+            1,
+            7
+          ]
+        },
+        "record_hash": "fb79edb1df59d3341092e3efda221e19e2cd6097b6e526286803f1fea5518f3a",
+        "record_id": "rec_ebb40c10944b81f6160c2eb5",
+        "record_type": "example",
+        "run_contract_digest": "7da6cc6c62db06746da6791c868ed3c1542590ec5552d6c018c1532dacad2c51",
+        "schema_version": "df-record/v1",
+        "supersedes": null
+      },
+      "record_hash": "fb79edb1df59d3341092e3efda221e19e2cd6097b6e526286803f1fea5518f3a",
+      "record_id": "rec_ebb40c10944b81f6160c2eb5"
+    },
+    {
+      "event_hash": "aecafa56598d7f928677177bfada8f49a5d0b0931cb253a649cb5b0b0f8cc0dd",
+      "event_id": 2,
+      "event_type": "example",
+      "partition_name": "generated",
+      "previous_event_hash": "bb850c6baece714d6fdc711825b65dbb0b087e894281e3ea0dd8a228c52f7f4c",
+      "record": {
+        "artifact_refs": [
+          "f16d05ec6b29248d2c61adb1e9263f78e4f7bace1b955014a2d17872cfe4064d"
+        ],
+        "evidence_class": "SYNTHETIC_CONTRACT_TEST",
+        "framework_version": "df-rebuild-0.1.0",
+        "information_set_root": "6e4a7fbca5bcfb4cd8962e5a46fdc9c494404a1a0edab396c0041632c38bb539",
+        "occurred_at": "2026-01-01T00:00:00.000Z",
+        "parent_ids": [
+          "rec_ebb40c10944b81f6160c2eb5"
+        ],
+        "payload": {
+          "flag": true,
+          "step": 2,
+          "values": [
+            0,
+            1,
+            8
+          ]
+        },
+        "record_hash": "3d316f65ab5bfdf36ba02b3557c79131afe4d82614be5ad5565149332e1e437f",
+        "record_id": "rec_c873d375cecc5f714022c2ec",
+        "record_type": "example",
+        "run_contract_digest": "7da6cc6c62db06746da6791c868ed3c1542590ec5552d6c018c1532dacad2c51",
+        "schema_version": "df-record/v1",
+        "supersedes": "rec_ebb40c10944b81f6160c2eb5"
+      },
+      "record_hash": "3d316f65ab5bfdf36ba02b3557c79131afe4d82614be5ad5565149332e1e437f",
+      "record_id": "rec_c873d375cecc5f714022c2ec"
+    }
+  ],
+  "head": "aecafa56598d7f928677177bfada8f49a5d0b0931cb253a649cb5b0b0f8cc0dd",
+  "software": "0.1.0",
+  "synthetic": true
+}
