@@ -1,0 +1,31 @@
+{
+  "schema": "df.workspace-sources/1",
+  "runner": {
+    "LICENSE": "e8162ec6630ae651cf4ae2c7f21ec149cf339f35e8bfc64ecf35c57d96c82652",
+    "modules/df-core/core.mjs": "4eade98eb5d199ec7172d602cb6ad4d0714e3d7975422413ef2826872406454e",
+    "modules/df-session/canonical.mjs": "ef39e53e35b34d9aa6203e6419b8327831d51e5d9de061b98359ee30efed83b3",
+    "modules/df-variants/adapters/custom-plugin-loader.mjs": "9f740bb72a33aea9b30abffabb600063aa3e671bb6a307efc8a2eeb9ccb662f1",
+    "modules/df-variants/adapters/dfv1-fixed.mjs": "32b63e673385e321e09585f71660e054ba9909ba9a3ead484200523a6b31764c",
+    "modules/df-variants/adapters/family-foundation-backprop.mjs": "978ec4926db24eb17e0a0410d322cf71dd7e7589cc7f6e125485db42a3bd143c",
+    "modules/df-variants/adapters/fdf-adaptive.mjs": "6812a0ba9e815557b0dc9ebc630c3f800654c791ce31b3cde61d982a6814a102",
+    "modules/df-variants/adapters/paper-axiom-conditional.mjs": "1d67ebddc1ec836fe10a76a12483449b0d3d81e6d891587a4642c9bfbe265393",
+    "modules/df-variants/adapters/v2-loo-eb-canary.mjs": "d3de8501b6e20128784388b9bc3f318db40d8eb63d858b58c7976ae62c7e7a30",
+    "modules/df-variants/engine/rational-splitter.mjs": "8410f259e9b0cef8a880fe9bd725c6879d1db83bc20b96dde06b128daf92e938",
+    "modules/df-variants/engine/replay.mjs": "731039f4354aa428d7fe36d3289ad0cb90c9c899867f790a369395bb6c9818a3",
+    "modules/df-workspace/templates/runner/README.md": "13d8ea7bf31b8505bc128a66eed4945ca526f9594a9f6b86b751f819bb7e8817",
+    "modules/df-workspace/templates/runner/ddf.mjs": "0e2eeb3c49ee7bc1245c495b0ba371efd26dfa45c0bff6f959bd91aa7ab82757",
+    "modules/df-workspace/templates/runner/docs/SCOPE.md": "20efd71c791445ae040f7437a5302a23ad0edc12497a27de8d812b58623a8d52",
+    "modules/df-workspace/templates/runner/harness/check.py": "62bd1f4f3d81afcb4d7f9a8077de028e9dd52cd8a400282d5d4f515f6ef626a5",
+    "modules/df-workspace/templates/runner/methods/README.md": "2ba4c39090bcafa3f3ae3f944991763374cb54ca69bff06316a59f60d5ad014d",
+    "pool/clusters.jsonl": "bc3667c6f70e57c1363843f7fa5019c7d2e59e57d573a59996d0447a7d0a0106",
+    "pool/pool.jsonl": "51f51a88a1cd0ee707d80843b4cc8467e28c0c0170aabb24a5b21b93a12debf0",
+    "state/completeness-tags.jsonl": "725da3742886c872f078bc34e11338dd81f3ece0c904a98089165c1ea139b9f1"
+  },
+  "builder": {
+    "modules/df-variants/adapters/test-canary.mjs": "259e11d9c848b48d58729dc2752faa8f0bf4ec8ae01829c4d1fe9c0e9c90a782",
+    "modules/df-variants/adapters/test-forks.mjs": "4c402fc9be31919c71c1016ce57d872f02eca98422fc93c4332beaea46777185",
+    "modules/df-workspace/templates/builder/builder-docs/adrs/001-separation.md": "6ee2ea5143550913d8c5cefe05d4e8efbe556e5f48a78bdd8acf882e12edc3a7",
+    "modules/df-workspace/templates/builder/docs/research/README.md": "8ecc9692d9760aab0543b21b195e6fbd9bd84ce44cc1df9b1f0a11d321d53fd5",
+    "modules/df-workspace/templates/builder/tests/replay.test.mjs": "392fcc16211150aefdc15dc24a1c0e384e1156c3ff1093c935a914f41a2d545b"
+  }
+}

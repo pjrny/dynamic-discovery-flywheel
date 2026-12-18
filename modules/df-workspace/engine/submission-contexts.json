@@ -1,0 +1,35 @@
+{
+  "schema": "ddf-submission-contexts/v1",
+  "contexts": [
+    {
+      "manifest_sha256": "1e49db85c09d45d2ae6d6afbba39578fe23f945c6d50cfc6f2c0a6a75ed116bd",
+      "trust": {
+        "schema": "ddf-public-review/v1",
+        "context_sha256": "ac9b795dcf7bea6c8ceaf44b26308addeb8e70f251aa6403f4397a4a79d472af",
+        "outputs": {
+          "exchange.jsonl": "8cbc2a61b2cdb4e174a37bf859ac485bac4d235e4abf8508c605479f181b9234"
+        },
+        "evidence_class": "control",
+        "independence": null
+      },
+      "members": [
+        [
+          "SYN-001",
+          "ENUM",
+          "exact"
+        ]
+      ]
+    }
+  ],
+  "example": {
+    "pool_id": "SYN-001",
+    "verdict": "PARK",
+    "q": 0.5,
+    "completeness_tag": "bound",
+    "margin_statistic": null,
+    "margin_threshold": null,
+    "evaluator_family": "ENUM",
+    "framework_version": "fw-2026-12-09-r2",
+    "artefact_ref": "modules/df-workspace/engine/submission-contexts.json"
+  }
+}

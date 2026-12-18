@@ -2,6 +2,10 @@
 
 [Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
 
+## Workspace separation 1.0.0
+
+[Role-specific exports and static review](../modules/df-workspace/README.md) isolate 211 historical files from coordinator and builder copies. Generated controls remain outside the scientific ledger.
+
 ## Domain packs 1.0.0
 
 [Offline loader and controls](../modules/df-packs/README.md) verify the original title roster and separate proposed inputs. Historical scores and decisions are unchanged.
