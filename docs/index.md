@@ -36,3 +36,7 @@ For example, find entry **398** in the case index. Its original family is DESK a
 - [Research 44](https://github.com/pjrny/dynamic-discovery-flywheel/tree/8fbd0b66ef53a094fb26ce73c02451b3f74d64d7/ledger/research-44) supplies the three routing columns and two bounded examples. The [public run index](https://github.com/pjrny/dynamic-discovery-flywheel/tree/0bd52996c849999a817e7643c66f7f6d0b08dd9e/results) records earlier coverage separately.
 
 Keep this checkout away from blind participants. It contains historical outcomes. Share a separately prepared, permitted packet for any future prospective study. See the [release notes](release-notes.md) for boundaries and integrity checks.
+
+## Compare offline variants
+
+[Five adapters](../modules/df-variants/README.md) cover fixed and adaptive scheduling, conditional forks, finite rewrite checks and an advisory canary.

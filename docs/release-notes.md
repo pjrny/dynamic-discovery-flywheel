@@ -2,6 +2,10 @@
 
 [Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
 
+## Offline variants 1.0.0
+
+[Variant adapters](../modules/df-variants/README.md) add checked-prefix recovery, ordered schedule replay, finite control checks and a development-only statistical monitor. The original inputs, governance and ledgers are unchanged.
+
 ## Offline review sessions 1.0.0
 
 The [session module](../modules/df-session/README.md) connects portable profiles to a sealed event log, restricted JSON interchange, control receipts and an experimental structural mapping test. The walkthrough is synthetic and leaves the original ledger unchanged.
