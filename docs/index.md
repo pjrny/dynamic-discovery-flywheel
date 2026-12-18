@@ -40,3 +40,7 @@ Keep this checkout away from blind participants. It contains historical outcomes
 ## Compare offline variants
 
 [Five adapters](../modules/df-variants/README.md) cover fixed and adaptive scheduling, conditional forks, finite rewrite checks and an advisory canary.
+
+## Compare policies and review evidence
+
+[Offline governance](../modules/df-governance/README.md) connects frozen profiles, stopping decisions, method references and a review log.

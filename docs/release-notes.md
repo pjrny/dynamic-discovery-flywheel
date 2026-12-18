@@ -2,6 +2,10 @@
 
 [Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
 
+## Offline governance 1.0.0
+
+[Decision checks](../modules/df-governance/README.md) bind the original rules and reviewed contexts to a separate journal. All activation flags remain zero.
+
 ## Offline variants 1.0.0
 
 [Variant adapters](../modules/df-variants/README.md) add checked-prefix recovery, ordered schedule replay, finite control checks and a development-only statistical monitor. The original inputs, governance and ledgers are unchanged.

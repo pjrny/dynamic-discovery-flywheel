@@ -1,0 +1,43 @@
+{
+  "schema": "df.method-skeletons/1",
+  "version": "1.0.0",
+  "kind": "inert-descriptors",
+  "methods": [
+    {"id":"M1","role":"evolutionary program search","scope":"proposal","check":"exact-evaluator"},
+    {"id":"M2","role":"verifier-guided formal reasoning","scope":"lookup-only","check":"statement-fidelity"},
+    {"id":"M3","role":"neural symbolic search","scope":"deferred","check":"pattern-reference"},
+    {"id":"M4","role":"model proposals with human filtering","scope":"proposal","check":"independent-filter"},
+    {"id":"M5","role":"conjecture mining from tables","scope":"proposal","check":"held-out-data"},
+    {"id":"M6","role":"self-modifying proposer","scope":"locked","check":"no-execution"},
+    {"id":"M7","role":"equality saturation and rule synthesis","scope":"evaluator-only","check":"exact-evaluator"}
+  ],
+  "components": [
+    {"id":"EBBI","series":"NB-1","scope":"allocation","max_standard_deviation":true,"beta_quantile_gamma":0.025,"random_injection":true},
+    {"id":"disagreement-detector","series":"NB-2","scope":"paired-evaluator","controls_first":true},
+    {"id":"witness-first","series":"NB-3","scope":"cost-order","cheap_first":true},
+    {"id":"GE-DSL-transcription","series":"NB-4","scope":"parameter-transcription","evolution":false},
+    {"id":"equality-saturation","series":"NB-5","scope":"evaluator-only","method":"M7"},
+    {"id":"predictor-actor","series":null,"scope":"declared-information-only","preregister":true}
+  ],
+  "solvers": [
+    {"id":"Clarabel","version":"0.11.1","families":["SDP"],"forms":["psd","non-psd","bootstrap-shadow"],"purposes":["record"],"interface":"direct"},
+    {"id":"SCS","version":"3.3.2","families":["SDP"],"forms":["non-psd"],"purposes":["cross-check"],"interface":"direct"},
+    {"id":"HiGHS","version":null,"families":["OPT","SDP"],"forms":["lp","milp"],"purposes":["cross-check","record"],"record_family":"OPT","interface":"local"}
+  ],
+  "tier1": [
+    {"id":"finite","families":["ENUM","DP"],"guard":"finite-coverage"},
+    {"id":"range","families":["SIEVE"],"guard":"range-coverage"},
+    {"id":"optimization","families":["OPT"],"guard":"bound-evidence"},
+    {"id":"numeric","families":["SIM","GRAPHON"],"guard":"sampling-scope"},
+    {"id":"algebra","families":["ALG"],"guard":"exact-arithmetic"},
+    {"id":"conic","families":["SDP"],"guard":"cone-and-residual"},
+    {"id":"correction","families":["QEC"],"guard":"simulation-scope"},
+    {"id":"topology","families":["TDA"],"guard":"persistence-scope"}
+  ],
+  "tier2": [
+    {"id":"paired-observations","component":"disagreement-detector","guard":"distinct-evaluators"},
+    {"id":"cost-order","component":"witness-first","guard":"order-before-results"},
+    {"id":"transcription","component":"GE-DSL-transcription","guard":"fixed-parameter-list"}
+  ],
+  "locks": {"execution":false,"proof_mode":false,"m6":false,"promotion":false,"activation":false,"certification":false}
+}
