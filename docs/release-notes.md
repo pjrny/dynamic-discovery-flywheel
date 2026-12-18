@@ -2,6 +2,10 @@
 
 [Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
 
+## Offline review sessions 1.0.0
+
+The [session module](../modules/df-session/README.md) connects portable profiles to a sealed event log, restricted JSON interchange, control receipts and an experimental structural mapping test. The walkthrough is synthetic and leaves the original ledger unchanged.
+
 ## Portable domain pack 1.0.0
 
 The [domain builder](../modules/df-domain/README.md) packages the original roster and inert review metadata. Node and standalone Python produce the same receipt. A fixed versus adaptive preview checks the input digest and the single changed setting. No results, eligibility decisions or original files change.
