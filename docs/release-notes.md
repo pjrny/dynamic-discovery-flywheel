@@ -2,6 +2,10 @@
 
 [Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
 
+## Portable domain pack 1.0.0
+
+The [domain builder](../modules/df-domain/README.md) packages the original roster and inert review metadata. Node and standalone Python produce the same receipt. A fixed versus adaptive preview checks the input digest and the single changed setting. No results, eligibility decisions or original files change.
+
 ## Offline review controller 1.0.0
 
 The [optional controller](../modules/df-core/README.md) adds a single-writer review journal, guard checks, a versioned directional mapping, profile previews and a synthetic handoff example. The operating examples cover Node.js and Python interoperability, aggregate-only V8 output and a disabled reporting boundary. No provider is activated. The underlying ledger and earlier toolkit remain unchanged.

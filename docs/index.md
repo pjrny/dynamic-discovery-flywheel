@@ -5,6 +5,7 @@
 | I want to… | Start here | What I can learn |
 |---|---|---|
 | Understand the rules | [Mathematics and governance](knowledge/README.md) | How evidence changes a belief, which checks can stop a run and when a number stays unscored |
+| Transfer the original roster | [Make a verified domain pack](../modules/df-domain/README.md) | Reproduce the same seven files and check all 600 IDs in Node or Python |
 | Try the offline review controller | [First run and examples](../modules/df-core/README.md) | Check the original roster, preview variants, validate a blind handoff and inspect a dependent scheduling change |
 | Choose a design | [Architecture guide](architectures/README.md) | What each design can actually do and what evidence it can see |
 | Find a problem | [600-case index](../reports/fw-2026-12-09-r2/cases.tsv) | Original family, tier, verdict and event count |
