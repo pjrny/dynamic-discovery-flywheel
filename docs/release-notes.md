@@ -2,6 +2,10 @@
 
 [Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
 
+## Optional intake and review tools 1.0.0
+
+[Check problem batches, method cards, simulator records and finite premises](../modules/df-overlays/README.md) before review. Per-run files, paged counters and scoped exposure checks keep submissions separate. Generated controls exercise ordered evidence and escalation. The original roster, native gates and run history are unchanged.
+
 ## Stateless role gateway 1.0.0
 
 [Role routing and exact structural checks](../modules/df-gateway/README.md) use generated responses to exercise seven stages. The module starts no jobs. No new scientific observations or private packs are included.

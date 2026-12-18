@@ -4,6 +4,7 @@
 
 | I want to… | Start here | What I can learn |
 |---|---|---|
+| Check a proposed problem batch, method or premise | [Intake and review tools](../modules/df-overlays/README.md) | Check a separate file against its original context, review ordered returns and identify failed controls |
 | Validate a one-turn role proposal | [Role gateway](../modules/df-gateway/README.md) | Check anonymous inputs, permissions, cost limits and replay without calling a model |
 | Verify a receipt after restart | [Execution kernel](../modules/df-kernel/README.md) | Test interpreter profiles, a pinned return and a durable checkpoint |
 | Prepare separate workspaces | [Runner and builder](../modules/df-workspace/README.md) | Verify the historical exclusion boundary and check data-only proposals |
