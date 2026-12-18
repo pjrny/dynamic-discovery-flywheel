@@ -1,0 +1,82 @@
+{
+  "schema": "ddf-providers/v1",
+  "budget_usd": 0,
+  "max_requests": 20,
+  "max_tokens": 1024,
+  "timeout_ms": 4000,
+  "shadow": false,
+  "roles": {
+    "blinder": {
+      "kind": "local_llamacpp",
+      "base": "http://127.0.0.1:8080/v1",
+      "model": "fixture-local",
+      "endpoint": null,
+      "secret_ref": null,
+      "family": "82a48e04a4197353fbbd44c399d1cbd03ebc43411a324caae8cb919697d50631",
+      "checkpoint": "2cd2cd66ef26fc17fb8f995bc68fd3baa18932cbd1509d84a49cd858d346d853",
+      "provider": "7334455b29ee14ab36dfdce3a31ad12033377f082b4ba37f3821562737d059c8",
+      "allow_abliterated": false,
+      "must_differ_family_from": null
+    },
+    "solver": {
+      "kind": "local_llamacpp",
+      "base": "http://127.0.0.1:8080/v1",
+      "model": "fixture-local",
+      "endpoint": null,
+      "secret_ref": null,
+      "family": "82a48e04a4197353fbbd44c399d1cbd03ebc43411a324caae8cb919697d50631",
+      "checkpoint": "2cd2cd66ef26fc17fb8f995bc68fd3baa18932cbd1509d84a49cd858d346d853",
+      "provider": "7334455b29ee14ab36dfdce3a31ad12033377f082b4ba37f3821562737d059c8",
+      "allow_abliterated": false,
+      "must_differ_family_from": null
+    },
+    "forensic_auditor": {
+      "kind": "local_llamacpp",
+      "base": "http://127.0.0.1:8080/v1",
+      "model": "fixture-local",
+      "endpoint": null,
+      "secret_ref": null,
+      "family": "82a48e04a4197353fbbd44c399d1cbd03ebc43411a324caae8cb919697d50631",
+      "checkpoint": "2cd2cd66ef26fc17fb8f995bc68fd3baa18932cbd1509d84a49cd858d346d853",
+      "provider": "7334455b29ee14ab36dfdce3a31ad12033377f082b4ba37f3821562737d059c8",
+      "allow_abliterated": false,
+      "must_differ_family_from": null
+    },
+    "blind_matcher": {
+      "kind": "local_llamacpp",
+      "base": "http://127.0.0.1:8080/v1",
+      "model": "fixture-local",
+      "endpoint": null,
+      "secret_ref": null,
+      "family": "82a48e04a4197353fbbd44c399d1cbd03ebc43411a324caae8cb919697d50631",
+      "checkpoint": "2cd2cd66ef26fc17fb8f995bc68fd3baa18932cbd1509d84a49cd858d346d853",
+      "provider": "7334455b29ee14ab36dfdce3a31ad12033377f082b4ba37f3821562737d059c8",
+      "allow_abliterated": false,
+      "must_differ_family_from": null
+    },
+    "paper_forensics": {
+      "kind": "local_llamacpp",
+      "base": "http://127.0.0.1:8080/v1",
+      "model": "fixture-local",
+      "endpoint": null,
+      "secret_ref": null,
+      "family": "82a48e04a4197353fbbd44c399d1cbd03ebc43411a324caae8cb919697d50631",
+      "checkpoint": "2cd2cd66ef26fc17fb8f995bc68fd3baa18932cbd1509d84a49cd858d346d853",
+      "provider": "7334455b29ee14ab36dfdce3a31ad12033377f082b4ba37f3821562737d059c8",
+      "allow_abliterated": false,
+      "must_differ_family_from": null
+    },
+    "analytic_reviewer": {
+      "kind": "local_llamacpp",
+      "base": "http://127.0.0.1:8080/v1",
+      "model": "fixture-local",
+      "endpoint": null,
+      "secret_ref": null,
+      "family": "82a48e04a4197353fbbd44c399d1cbd03ebc43411a324caae8cb919697d50631",
+      "checkpoint": "2cd2cd66ef26fc17fb8f995bc68fd3baa18932cbd1509d84a49cd858d346d853",
+      "provider": "7334455b29ee14ab36dfdce3a31ad12033377f082b4ba37f3821562737d059c8",
+      "allow_abliterated": false,
+      "must_differ_family_from": null
+    }
+  }
+}

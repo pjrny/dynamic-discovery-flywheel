@@ -4,6 +4,7 @@
 
 | I want to… | Start here | What I can learn |
 |---|---|---|
+| Validate a one-turn role proposal | [Role gateway](../modules/df-gateway/README.md) | Check anonymous inputs, permissions, cost limits and replay without calling a model |
 | Verify a receipt after restart | [Execution kernel](../modules/df-kernel/README.md) | Test interpreter profiles, a pinned return and a durable checkpoint |
 | Prepare separate workspaces | [Runner and builder](../modules/df-workspace/README.md) | Verify the historical exclusion boundary and check data-only proposals |
 | Review domain inputs | [Domain packs](../modules/df-packs/README.md) | Reconstruct the original pool, check five fixed control pairs and inspect separate review questions |
