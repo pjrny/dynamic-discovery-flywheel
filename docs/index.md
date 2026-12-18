@@ -4,6 +4,7 @@
 
 | I want to… | Start here | What I can learn |
 |---|---|---|
+| Review domain inputs | [Domain packs](../modules/df-packs/README.md) | Reconstruct the original pool, check five fixed control pairs and inspect separate review questions |
 | Understand the rules | [Mathematics and governance](knowledge/README.md) | How evidence changes a belief, which checks can stop a run and when a number stays unscored |
 | Coordinate offline review | [Start an encrypted session](../modules/df-session/README.md) | Pass typed evidence through four distinct roles, then review proposed changes after closure |
 | Transfer the original roster | [Make a verified domain pack](../modules/df-domain/README.md) | Reproduce the same seven files and check all 600 IDs in Node or Python |

@@ -2,6 +2,10 @@
 
 [Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
 
+## Domain packs 1.0.0
+
+[Offline loader and controls](../modules/df-packs/README.md) verify the original title roster and separate proposed inputs. Historical scores and decisions are unchanged.
+
 ## Offline governance 1.0.0
 
 [Decision checks](../modules/df-governance/README.md) bind the original rules and reviewed contexts to a separate journal. All activation flags remain zero.
