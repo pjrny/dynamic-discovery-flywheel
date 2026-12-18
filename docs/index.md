@@ -4,6 +4,7 @@
 
 | I want to… | Start here | What I can learn |
 |---|---|---|
+| Verify a receipt after restart | [Execution kernel](../modules/df-kernel/README.md) | Test interpreter profiles, a pinned return and a durable checkpoint |
 | Prepare separate workspaces | [Runner and builder](../modules/df-workspace/README.md) | Verify the historical exclusion boundary and check data-only proposals |
 | Review domain inputs | [Domain packs](../modules/df-packs/README.md) | Reconstruct the original pool, check five fixed control pairs and inspect separate review questions |
 | Understand the rules | [Mathematics and governance](knowledge/README.md) | How evidence changes a belief, which checks can stop a run and when a number stays unscored |

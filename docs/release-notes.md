@@ -2,6 +2,10 @@
 
 [Field guide](index.md) · [Knowledge notes](knowledge/README.md) · [Evidence pack](../packs/README.md) · [Offline software](../portable/README.md)
 
+## Execution kernel 1.0.0
+
+[Interpreter and receipt checks](../modules/df-kernel/README.md) bind a local smoke test to the existing public format fixture. Optional placement transports stay separate from the control. No operator materials or new scientific observations are included.
+
 ## Workspace separation 1.0.0
 
 [Role-specific exports and static review](../modules/df-workspace/README.md) isolate 211 historical files from coordinator and builder copies. Generated controls remain outside the scientific ledger.
