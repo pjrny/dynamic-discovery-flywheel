@@ -1,5 +1,9 @@
 # Public evidence and offline tools • first integrated release
 
+## Archive review
+
+[Compare return records and report transfer errors](../modules/df-reconcile/README.md). The [public lineage](build-history.md) traces modules to commits. This release changes no original result, grade or queue.
+
 ## Workbook review tools 1.11
 
 [Reconstruct the historical family table](../modules/df-workbook/README.md), verify paged operational counts and test a two-record interchange with the [Python design](architectures/python/README.md). [Proposed overlays](architectures/proposals/README.md) stay separate from the original. No scientific rows or schedules changed.

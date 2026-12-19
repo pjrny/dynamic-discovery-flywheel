@@ -1,5 +1,7 @@
 # A field guide to the Discovery Flywheel
 
+[Trace public builds and registries](build-history.md) · [Reconcile archived runs](../modules/df-reconcile/README.md)
+
 [Review all 600 original entries by family](../modules/df-workbook/README.md) · [Python record interfaces](architectures/python/README.md) · [Kimi and workbench boundaries](architectures/proposals/README.md)
 
 **Start with one question.** Are you looking for the original claim, a record of what happened, or a way to check the result? Those live in different places.
